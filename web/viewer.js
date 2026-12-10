@@ -401,7 +401,7 @@ function renderCard() {
     card.innerHTML = undo + (focus
       ? `<p class="card-section">System</p><h2>${esc(focus.name)}</h2><p class="card-about">${esc(focus.about)}</p>`
         + `<p class="card-model">${focus.set.size} parts lit, the rest of the engine ghosted. Click a lit part for its details.</p>`
-      : '<p class="card-empty">Click a part of the engine, or find one by name or part number.</p>');
+      : '<p class="card-empty">Click a part of the engine, or find one by name or part number in the search bar.</p>');
     return;
   }
   const info = data.parts[selected];
@@ -494,7 +494,7 @@ function showResults() {
     || '<li><button type="button" disabled>Nothing found</button></li>';
   found.hidden = !find.value.trim();
 }
-find.addEventListener('input', () => { results = search(find.value); active = 0; showResults(); });
+find.addEventListener('input', () => { results = search(find.value); active = 0; showResults(); filterIndex(find.value); });
 find.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowDown') { active = Math.min(active + 1, results.length - 1); showResults(); e.preventDefault(); }
   if (e.key === 'ArrowUp') { active = Math.max(active - 1, 0); showResults(); e.preventDefault(); }
@@ -510,9 +510,56 @@ document.addEventListener('click', (e) => { if (!e.target.closest('.search')) fo
 function choose(r) {
   found.hidden = true;
   find.value = '';
+  filterIndex('');
   reveal(r.pid);
   select(r.pid, { zoom: true });
+  $('viewer').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
+
+/* ---------------- the parts index: folders, filtered by the search bar ---------------- */
+
+const indexSections = [...document.querySelectorAll('.index-section')];
+const findCount = $('find-count');
+let openBefore = null;        // the folder that was open before a filter, to put back after
+
+function filterIndex(q) {
+  q = q.trim().toLowerCase();
+  const on = q.length >= 2;
+  if (on && openBefore === null) openBefore = indexSections.find((d) => d.open) || false;
+  let total = 0;
+  for (const d of indexSections) {
+    let n = 0;
+    for (const tr of d.querySelectorAll('tbody tr')) {
+      const hit = !on || tr.textContent.toLowerCase().includes(q);
+      tr.hidden = !hit;
+      if (hit) n++;
+    }
+    const count = d.querySelector('summary .n');
+    count.textContent = on ? `${n} of ${count.dataset.total} parts` : `${count.dataset.total} parts`;
+    if (on) {
+      d.removeAttribute('name');           // let every folder with a match open at once
+      d.open = n > 0;
+      d.hidden = n === 0;
+    } else {
+      d.hidden = false;
+      d.open = false;
+    }
+    total += n;
+  }
+  if (!on) {
+    for (const d of indexSections) d.setAttribute('name', 'index');
+    if (openBefore) openBefore.open = true;
+    openBefore = null;
+  }
+  $('index-none').hidden = !on || total > 0;
+  findCount.hidden = !on;
+  findCount.textContent = total ? `${total} in the parts index ↓` : 'none in the parts index';
+}
+// a part link clicked twice in a row still finds the part (the hash does not change the second time)
+document.querySelector('.parts-index').addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.hash === location.hash) { e.preventDefault(); applyHash(); }
+});
 function reveal(pid) {
   const p = parts[pid];
   if (!p) return;

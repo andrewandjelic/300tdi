@@ -32,7 +32,7 @@ REPO = pathlib.Path(os.environ.get("ENGINE_REPO", "D:/Coding Projects/300tdi"))
 
 KEEP = ["*.py", "*.md", "*.json", "*.txt", "*.csv", "*.fsass", "*.fs"]
 SKIP_DIRS = {"__pycache__", "reference", "animation", "web", ".pytest_cache"}
-SKIP = [".explode_hulls.pkl"]
+SKIP = [".explode_cache.pkl"]
 # Words that must never reach the public repo (personal details, local paths), one per line, kept in
 # tools/.private_words, which is never copied; every copied file is checked for them before a commit.
 PRIVATE_FILE = pathlib.Path(__file__).with_name(".private_words")

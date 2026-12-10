@@ -4,4 +4,4 @@
 *.stp
 *.3mf
 __pycache__/
-.explode_hulls.pkl
+.explode_cache.pkl

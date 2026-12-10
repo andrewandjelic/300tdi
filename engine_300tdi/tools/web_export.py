@@ -328,8 +328,10 @@ def write_index(page, doc):
     html = []
     for s in doc["sections"]:
         lids = [lid for lid, l in doc["lines"].items() if any(p["line"] == lid and p["section"] == s["id"] for p in doc["parts"].values())]
-        html.append(f'<section class="index-section" id="section-{s["id"]}">')
-        html.append(f'<h3>{e(s["name"].capitalize())}</h3>')
+        # one folder per section, all closed; the shared name lets only one be open at a time
+        html.append(f'<details class="index-section" id="section-{s["id"]}" name="index">')
+        html.append(f'<summary><h3>{e(s["name"].capitalize())}</h3>'
+                    f'<span class="n" data-total="{len(lids)}">{len(lids)} parts</span></summary>')
         if s.get("about"):
             html.append(f'<p>{e(s["about"])}</p>')
         html.append('<table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>')
@@ -341,7 +343,7 @@ def write_index(page, doc):
             applies = "".join(f'<small>{e(x)}</small>' for x in (l["note"], l["applies"]) if x)
             html.append(f'<tr><td><a href="{e(link)}">{e(l["name"])}</a>{applies}</td><td>{e(l["number"])}{older}</td>'
                         f'<td>{e(l["qty"])}</td><td>{e(l["about"])}</td></tr>')
-        html.append("</tbody></table></section>")
+        html.append("</tbody></table></details>")
     text = page.read_text(encoding="utf-8")
     a, b = text.index(INDEX_START) + len(INDEX_START), text.index(INDEX_END)
     page.write_text(text[:a] + "\n" + "\n".join(html) + "\n    " + text[b:], encoding="utf-8")

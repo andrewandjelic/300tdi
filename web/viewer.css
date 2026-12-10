@@ -1,6 +1,17 @@
 /* The 300Tdi page: the site's own type and colours (styles.css), a full-width 3D stage with a
    details panel beside it, and a plain parts index below. */
 
+/* the search bar stays at the top of the window as the page scrolls */
+:root { --bar: 3.5rem; scroll-padding-top: var(--bar); }   /* this file is only on the engine page */
+.find-bar {
+  position: sticky; top: 0; z-index: 20; height: var(--bar); box-sizing: border-box;
+  background: var(--paper); border-block: 1px solid var(--rule);
+}
+.find-bar .search { display: flex; align-items: center; gap: 0.75rem; height: 100%; }
+.find-bar .search label { margin: 0; white-space: nowrap; }
+.find-box { position: relative; flex: 1; max-width: 32rem; }
+.find-count { font-size: 0.875rem; white-space: nowrap; }
+
 .engine-intro { padding-block: 2.5rem 1.75rem; }
 .engine-intro h1 { max-width: none; font-size: clamp(1.875rem, 1.2rem + 2.4vw, 2.75rem); line-height: 1.12; letter-spacing: -0.01em; }
 .engine-intro .lede { max-width: 46rem; margin-top: 0.9rem; color: var(--ink-2); font-size: 1.125rem; }
@@ -10,7 +21,7 @@
 .viewer {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 23rem;
-  height: min(calc(100vh - 4rem), 56rem);
+  height: min(calc(100vh - var(--bar)), 56rem);
   min-height: 34rem;
   border-block: 1px solid var(--rule);
 }
@@ -123,9 +134,25 @@
 .parts-index, .about { padding-block: 3rem 0; }
 .parts-index h2, .about h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
 .parts-index > .section-intro { color: var(--ink-2); margin-bottom: 1rem; }
-.index-section { padding-top: 1.75rem; }
-.index-section h3 { font-size: 1.1875rem; margin-bottom: 0.4rem; }
+.index-none { color: var(--ink-2); margin-top: 1rem; }
+.index-section { border-bottom: 1px solid var(--rule); }
+.index-section:first-of-type { border-top: 1px solid var(--rule); }
+.index-section > summary {
+  display: flex; align-items: baseline; gap: 0.75rem;
+  padding: 0.8rem 0; cursor: pointer; list-style: none;
+}
+.index-section > summary::-webkit-details-marker { display: none; }
+.index-section > summary::before {
+  content: ""; flex: none; width: 0.45rem; height: 0.45rem; margin-right: 0.2rem;
+  border-right: 2px solid var(--ink-2); border-bottom: 2px solid var(--ink-2);
+  transform: translateY(-0.1rem) rotate(-45deg); transition: transform 0.15s;
+}
+.index-section[open] > summary::before { transform: translateY(-0.25rem) rotate(45deg); }
+.index-section > summary:hover h3 { color: var(--link); }
+.index-section h3 { font-size: 1.1875rem; margin: 0; }
+.index-section summary .n { color: var(--ink-2); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .index-section > p { max-width: 50rem; color: var(--ink-2); margin-bottom: 0.9rem; }
+.index-section > .parts-table { margin-bottom: 1.25rem; }
 .parts-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.45; }
 .parts-table th { text-align: left; font-size: 0.8125rem; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--rule); padding: 0.35rem 0.75rem 0.35rem 0; }
 .parts-table td { vertical-align: top; border-bottom: 1px solid var(--rule); padding: 0.5rem 0.75rem 0.5rem 0; }
@@ -148,7 +175,9 @@
   .parts-table td { border: 0; padding: 0; width: auto !important; text-align: left !important; }
   .parts-table td:nth-child(3) { display: none; }
   .parts-table td:nth-child(4) { grid-column: 1 / -1; margin-top: 0.2rem; }
+  .find-bar .search label { display: none; }
 }
+.parts-table tr[hidden] { display: none; }
 
 /* hidden parts: listed in the panel, each with its own Show button */
 .hidden-parts { border: 0; padding: 0; margin: 0; }

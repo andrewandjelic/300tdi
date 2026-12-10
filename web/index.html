@@ -38,6 +38,17 @@
   </nav>
 </header>
 
+<div class="find-bar" role="search">
+  <div class="wrap search">
+    <label for="find">Find a part</label>
+    <div class="find-box">
+      <input id="find" type="search" placeholder="Name or part number, e.g. piston or ERR3339" autocomplete="off" spellcheck="false" aria-controls="found">
+      <ul id="found" class="found" hidden></ul>
+    </div>
+    <a id="find-count" class="find-count" href="#index" hidden></a>
+  </div>
+</div>
+
 <main id="main">
 
   <section class="engine-intro wrap">
@@ -63,17 +74,12 @@
       <p class="hint">Drag to turn · right-drag or two fingers to move · scroll or pinch to zoom</p>
     </div>
     <aside class="panel" aria-label="Part details">
-      <div class="search">
-        <label for="find">Find a part</label>
-        <input id="find" type="search" placeholder="Name or part number" autocomplete="off" spellcheck="false">
-        <ul id="found" class="found" hidden></ul>
-      </div>
       <fieldset class="systems">
         <legend>Systems</legend>
         <ul id="systems"></ul>
       </fieldset>
       <div id="card" class="card" aria-live="polite">
-        <p class="card-empty">Click a part of the engine, or find one by name or part number.</p>
+        <p class="card-empty">Click a part of the engine, or find one by name or part number in the search bar.</p>
       </div>
       <fieldset class="hidden-parts" id="hidden-box" hidden>
         <legend>Hidden</legend>
@@ -89,10 +95,11 @@
 
   <section id="index" class="wrap parts-index">
     <h2>Parts index</h2>
-    <p class="section-intro">Every catalogue part drawn so far, section by section. Click a name to find it on the model.</p>
+    <p class="section-intro">Every catalogue part drawn so far, section by section. Open a section to see its parts, or type in the search bar to filter them all. Click a name to find it on the model.</p>
+    <p id="index-none" class="index-none" hidden>No part in the index matches that.</p>
     <!-- parts index: written by engine_300tdi/tools/web_export.py -->
-<section class="index-section" id="section-1">
-<h3>Block</h3>
+<details class="index-section" id="section-1" name="index">
+<summary><h3>Block</h3><span class="n" data-total="19">19 parts</span></summary>
 <p>The cylinder block is the engine&#x27;s backbone: an iron casting that forms the four cylinders and the water jacket around them. The bores are 90.47 mm across and the stroke is 97 mm, which gives 2495 cc. The block carries the crankshaft in five main bearings and the camshaft in four bearings of its own, and drillings through it carry oil to the bearings. The head bolts on top, the timing gear housing at the front, the flywheel housing at the back and the sump underneath. The parts in this section complete the casting: main bearing caps and dowels, plugs that close casting holes and drillings, the rear crankshaft seal and the breather cover.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ERR6242">Cylinder block with its five main caps</a></td><td>ERR6242<small>replaces ERR1919</small></td><td>1</td><td>The cylinder block is the iron casting at the heart of the engine. It forms the four cylinders and the water jacket around them, and carries the crankshaft in five main bearings. The main caps are machined in place with the block, so the two are supplied together as a matched set.</td></tr>
@@ -114,9 +121,9 @@
 <tr><td><a href="#ERR2026">Gasket, cylinder block side cover</a></td><td>ERR2026</td><td>1</td><td>The gasket seals the breather cover to the side of the block, so oil cannot seep out at the joint.</td></tr>
 <tr><td><a href="#ERR874">Baffle, oil separator, side cover</a></td><td>ERR874</td><td>1</td><td>A baffle behind the breather cover that works as an oil separator. Crankcase gases have to pass round it, and oil droplets carried in them collect on it and drain back into the engine.</td></tr>
 <tr><td><a href="#79027">Bolt, M8 x 25</a></td><td>79027</td><td>1</td><td>An M8 x 25 bolt listed with the breather cover parts.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-2">
-<h3>Crank and pistons</h3>
+</tbody></table></details>
+<details class="index-section" id="section-2" name="index">
+<summary><h3>Crank and pistons</h3><span class="n" data-total="23">23 parts</span></summary>
 <p>The crankshaft, connecting rods and pistons turn the push of burning fuel into rotation. On each power stroke the piston is driven down, its connecting rod pushes on a crankpin, and the crankshaft, running in five main bearings, turns. The four cylinders fire in the order 1, 3, 4, 2, so there is a power stroke every half turn. At the back, the flywheel smooths out the pulses and carries the clutch; at the front, the pulley drives the auxiliary belt.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ERR2112">Crankshaft</a><small>ERR2112: to VIN 6A764257 (2006); LEF500040: from VIN 6A764257 (2006); LR018701: from VIN 6A764257 (2006)</small></td><td>ERR2112 / LEF500040 / LR018701</td><td>1</td><td>The crankshaft turns the up-and-down movement of the pistons into rotation. It runs in five main bearings, and the connecting rods turn on its four crankpins. The flywheel bolts to its rear end, and the timing belt gear and the pulley fit on its front nose.</td></tr>
@@ -142,9 +149,9 @@
 <tr><td><a href="#568431">Ring gear, flywheel</a></td><td>568431</td><td>1</td><td>The ring gear is the toothed ring round the flywheel&#x27;s edge. The starter motor&#x27;s pinion meshes with it to turn the engine over. It is a shrink fit on the flywheel, so a worn ring can be replaced on its own.</td></tr>
 <tr><td><a href="#502116">Clutch cover dowel in the flywheel</a></td><td>502116</td><td>3</td><td>Three dowels in the flywheel&#x27;s face locate the clutch cover, so it sits centred on the flywheel and the assembly stays in balance.</td></tr>
 <tr><td><a href="#ERR4574">Bolt, flywheel to crankshaft</a></td><td>ERR4574</td><td>8</td><td>Eight bolts that hold the flywheel to the rear end of the crankshaft.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-3">
-<h3>Valve gear</h3>
+</tbody></table></details>
+<details class="index-section" id="section-3" name="index">
+<summary><h3>Valve gear</h3><span class="n" data-total="34">34 parts</span></summary>
 <p>The valve gear opens and closes the eight valves, two per cylinder, in time with the pistons. The camshaft sits in the block and is driven by the timing belt at half crankshaft speed. Each cam lobe lifts a roller tappet, which pushes a push rod up to a rocker on a shaft above the head. The rocker tips and pushes its valve open against the valve spring, which closes it again as the lobe passes. Extra lobes on the camshaft also work the brake vacuum pump and the fuel lift pump.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ETC8442">Camshaft bearing, front</a></td><td>ETC8442</td><td>1</td><td>The front camshaft bearing is a bush pressed into the block. The front journal of the camshaft turns in it on a film of oil. It is a different part from the three bearings further back.</td></tr>
@@ -181,9 +188,9 @@
 <tr><td><a href="#ERR4687">Stud, rocker shaft</a></td><td>ERR4687</td><td>3</td><td>Studs in the cylinder head that hold three of the five rocker shaft pedestals, each with a nut.</td></tr>
 <tr><td><a href="#FB108101L">Bolt, M8 x 50, flanged</a></td><td>FB108101L</td><td>2</td><td>Flanged M8 bolts that hold the other two rocker shaft pedestals to the cylinder head.</td></tr>
 <tr><td><a href="#FN108046">Nut, M8, flanged</a></td><td>FN108046<small>replaces FN108047L</small></td><td>3</td><td>Flanged M8 nuts on the rocker pedestal studs.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-4">
-<h3>Head</h3>
+</tbody></table></details>
+<details class="index-section" id="section-4" name="index">
+<summary><h3>Head</h3><span class="n" data-total="28">28 parts</span></summary>
 <p>The cylinder head closes the top of the cylinders. It is an aluminium casting with the inlet and exhaust ports, the valve seats and guides, coolant passages, and the bores for the injectors and glow plugs. Because the engine is direct injection, the combustion chamber is the bowl in each piston, so the head&#x27;s bottom face is flat. The head gasket seals it to the block and eighteen bolts clamp it down. On top, the rocker gear sits under the rocker cover, which carries the oil filler cap.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#LDF500180">Cylinder head</a></td><td>LDF500180<small>replaces ERR5027</small></td><td>1</td><td>The cylinder head is an aluminium casting that closes the top of the four cylinders. It carries the valves with their guides and seats, the inlet and exhaust ports, the injectors and glow plugs, and coolant passages that keep it cool. The rocker gear sits on top under the rocker cover.</td></tr>
@@ -214,9 +221,9 @@
 <tr><td><a href="#FN108046">Nut, M8, flanged</a></td><td>FN108046<small>replaces FN108047L</small></td><td>4</td><td>Flanged M8 nuts on the injector clamp studs. Tightening one pulls its clamp down onto the injector.</td></tr>
 <tr><td><a href="#ERR3468">Roll pin</a></td><td>ERR3468</td><td>4</td><td>A roll pin is a split spring-steel pin that holds by pressing outward against its hole. One is fitted at each injector clamp.</td></tr>
 <tr><td><a href="#ERR4621">Washer, sealing, injector to cylinder head</a></td><td>ERR4621</td><td>4</td><td>A sealing washer between each injector and the cylinder head. It seals in the combustion pressure, and it is normally renewed whenever the injector is taken out.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-5">
-<h3>Timing case</h3>
+</tbody></table></details>
+<details class="index-section" id="section-5" name="index">
+<summary><h3>Timing case</h3><span class="n" data-total="43">43 parts</span></summary>
 <p>The timing case at the front of the engine holds the toothed belt that turns the camshaft and the injection pump in step with the crankshaft, both at half engine speed. The timing gear housing bolts to the block and carries the oil pump, the front oil seals, the belt&#x27;s tensioner and idler, and the injection pump on its back face. The camshaft and pump gears bolt to their hubs through slotted holes, so the valve and injection timing can be set exactly whenever a belt is fitted. The front cover closes the dry belt case against dirt and water and also carries the bearing for the cooling fan&#x27;s pulley.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#LHH100660">Crankshaft timing gear</a><small>from VIN VA117354 (1997)</small></td><td>LHH100660<small>replaces ERR4707</small></td><td>1</td><td>The toothed gear on the front of the crankshaft that drives the timing belt. The belt carries its turning to the camshaft and the injection pump, so this gear is where the timing of both starts.</td></tr>
@@ -262,9 +269,9 @@
 <tr><td><a href="#ERR3545">Injection pump timing gear</a><small>Same part number as the camshaft&#x27;s</small></td><td>ERR3545</td><td>1</td><td>The toothed gear on the injection pump&#x27;s shaft, turned by the timing belt at half engine speed. It is the same part as the camshaft gear and bolts to the pump&#x27;s hub with three screws, so the pump timing can be set when a belt is fitted.</td></tr>
 <tr><td><a href="#ERR2216">Plate, pulley retaining</a></td><td>ERR2216</td><td>1</td><td>A plate that sits over the injection pump gear under its three screws, clamping the gear evenly to the pump&#x27;s hub.</td></tr>
 <tr><td><a href="#FS108161L">Screw, M8 x 16, flanged</a></td><td>FS108161L</td><td>3</td><td>The three flanged screws that clamp the injection pump gear and its retaining plate to the pump&#x27;s hub.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-6">
-<h3>Oil system</h3>
+</tbody></table></details>
+<details class="index-section" id="section-6" name="index">
+<summary><h3>Oil system</h3><span class="n" data-total="40">40 parts</span></summary>
 <p>The oil system keeps a film of oil between all the moving parts and carries heat away from them. A rotor pump on the crankshaft draws oil from the sump through the pick-up pipe&#x27;s strainer, and a relief valve limits the pressure it can build. The oil passes through the filter adaptor, where it is filtered and, once warm, sent through the oil cooler, then into the main gallery to the bearings, camshaft and valve gear. Jets spray oil under the pistons to cool them, and the oil then drains back to the sump. A pressure switch lights a warning lamp if the pressure falls too low.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ERR4664">Timing gear housing (the catalogue&#x27;s inner timing belt cover), with the oil pump&#x27;s cover plate and its seven screws</a></td><td>ERR4664</td><td>1</td><td>The large casting bolted to the front of the cylinder block behind the timing belt. It holds the oil pump, which the crankshaft drives, and the front oil seals of the crankshaft and camshaft. The belt&#x27;s tensioner and idler are mounted on it, and the injection pump bolts to its back face.</td></tr>
@@ -307,9 +314,9 @@
 <tr><td><a href="#ERR1653">Gasket, external drain pipe</a></td><td>ERR1653</td><td>1</td><td>The gasket that seals the breather drain pipe to the cylinder block.</td></tr>
 <tr><td><a href="#ERR1094">Breather drain pipe on the outside of the block</a></td><td>ERR1094</td><td>1</td><td>A drain pipe on the outside of the cylinder block that returns oil to the crankcase. It is part of the crankcase breather system, which lets out the gases that leak past the piston rings.</td></tr>
 <tr><td><a href="#FS108207L">Bolt, M8 x 20, flanged</a></td><td>FS108207L</td><td>2</td><td>The two flanged bolts that hold the breather drain pipe to the cylinder block.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-7">
-<h3>Cooling</h3>
+</tbody></table></details>
+<details class="index-section" id="section-7" name="index">
+<summary><h3>Cooling</h3><span class="n" data-total="32">32 parts</span></summary>
 <p>The cooling system carries heat away from the cylinders and the head and holds the engine at a steady working temperature. The belt-driven water pump pushes coolant through the water jackets in the block and head. While the engine is cold the thermostat stays shut and coolant returns to the pump through the bypass hose, so the engine warms quickly. Once warm, the thermostat opens and sends hot coolant out through its elbow to the radiator, and the fan on its viscous coupling draws air through the radiator when needed. Sensors report the coolant temperature to the vehicle&#x27;s electrical system.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ERR2081">Temperature sensor</a></td><td>ERR2081</td><td>1</td><td>A coolant temperature sensor screwed into the cylinder head. It reports the temperature of the coolant in the head to the vehicle&#x27;s electrical system.</td></tr>
@@ -344,9 +351,9 @@
 <tr><td><a href="#ERR3490">Gasket, thermostat housing</a></td><td>ERR3490</td><td>1</td><td>The gasket that seals the thermostat housing to the engine.</td></tr>
 <tr><td><a href="#FS108256">Bolt, M8 x 25, flanged</a></td><td>FS108256<small>replaces FS108257L</small></td><td>4</td><td>The four flanged bolts that hold the thermostat housing to the engine.</td></tr>
 <tr><td><a href="#AMR1425">Temperature sensor, green</a><small>AMR1425: VIN XA159807 to 6A999999 (1999 to 2006); AMR3321: VIN MA939976 to WA159806 (1995 to 1998)</small></td><td>AMR1425 / AMR3321</td><td>1</td><td>A coolant temperature sensor screwed into the thermostat housing. It reports the temperature of the coolant leaving the engine to the vehicle&#x27;s electrical system.</td></tr>
-</tbody></table></section>
-<section class="index-section" id="section-8">
-<h3>Fuel</h3>
+</tbody></table></details>
+<details class="index-section" id="section-8" name="index">
+<summary><h3>Fuel</h3><span class="n" data-total="25">25 parts</span></summary>
 <p>The fuel system puts diesel into each cylinder in the right amount and at the right moment. The lift pump on the side of the block draws fuel from the tank and pushes it through the filter to the Bosch VE injection pump. Driven by the timing belt, the injection pump raises the fuel to high pressure and sends it to each injector in turn through four steel pipes. The throttle linkage sets the pump&#x27;s governor, the boost compensator adds fuel as turbo boost rises, and the stop solenoid cuts the fuel to stop the engine. Fuel that is not injected returns to the tank, along with the small leak-off from the injectors.</p>
 <table class="parts-table"><thead><tr><th>Part</th><th>Part number</th><th>Fitted</th><th>What it does</th></tr></thead><tbody>
 <tr><td><a href="#ERR5057">Fuel lift pump with its insulating block</a></td><td>ERR5057</td><td>1</td><td>A mechanical diaphragm pump on the side of the block, worked by the camshaft through its arm. It draws diesel from the tank and pushes it through the fuel filter to the injection pump. Its hand priming lever is used to pump out air after the fuel system has been opened.</td></tr>
@@ -374,7 +381,7 @@
 <tr><td><a href="#ERR1304">Washer, sealing</a></td><td>ERR1304</td><td>8</td><td>Sealing washers for the spill return pipe&#x27;s banjo fittings, one each side of each banjo.</td></tr>
 <tr><td><a href="#STC1738">Pipe clip</a></td><td>STC1738</td><td>2</td><td>Clips that hold the high pressure pipes to each other. Tying the pipes together stops them vibrating, which could otherwise crack them.</td></tr>
 <tr><td><a href="#STC1739">Pipe clip</a></td><td>STC1739</td><td>2</td><td>A second type of clip that holds the high pressure pipes together and stops them vibrating.</td></tr>
-</tbody></table></section>
+</tbody></table></details>
     <!-- end of parts index -->
   </section>
 
