@@ -264,7 +264,7 @@ injection-pump;9;;duplicate;;;;second listing of ref 4
 thermostat-housing;900;;duplicate;;;;second listing of ref 1
 
 # ---- 9 manifolds and turbo ----------------------------------------------------------------------
-manifolds;1;;check;inlet manifold;1;Inlet manifold;a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated
+manifolds;1;;check;inlet manifold;1;Inlet manifold;a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10
 manifolds;2;;;inlet manifold drain plug;1;Drain plug in the inlet manifold's rear end;
 manifolds;3;;;inlet manifold core plug;1;Core plug in the inlet manifold's rear end;
 manifolds;4;;;inlet manifold drain plug washer;1;Copper washer under the drain plug;

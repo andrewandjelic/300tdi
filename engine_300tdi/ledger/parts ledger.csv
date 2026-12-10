@@ -290,7 +290,7 @@
 4,head,injectors-pipes,14,ERR4621,,"Washer, sealing, injector to cylinder head",4,,modelled,injector washer ?,4 of 4,
 8,fuel,injectors-pipes,15,DCP7384L,,Cable clip,1,,missing,,,
 8,fuel,injectors-pipes,900,ERR1304,,"Washer, sealing",8,,duplicate,,,second listing of ref 9
-9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,"modelled, to check",inlet manifold,1 of 1,"a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated"
+9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,"modelled, to check",inlet manifold,1 of 1,"a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10"
 9,"manifolds, turbo and breather",manifolds,2,ETC5577,,Drain plug in the inlet manifold's rear end,1,,modelled,inlet manifold drain plug,1 of 1,
 9,"manifolds, turbo and breather",manifolds,3,524765,,Core plug in the inlet manifold's rear end,1,,modelled,inlet manifold core plug,1 of 1,
 9,"manifolds, turbo and breather",manifolds,4,ERR894,,Copper washer under the drain plug,1,,modelled,inlet manifold drain plug washer,1 of 1,

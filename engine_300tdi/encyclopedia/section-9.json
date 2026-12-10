@@ -1,9 +1,9 @@
 {
  "sections": {
-  "9": "The manifolds carry air in and exhaust out, and the turbocharger between them uses the exhaust to push more air in. The exhaust manifold is three pieces: two cast pipes from the end cylinders push into the turbo's turbine housing, which is cast as the middle of the manifold and bolts straight onto the two middle exhaust ports. The exhaust spins the turbine wheel and leaves through the elbow to the down pipe; on the same shaft, the compressor wheel at the back draws air from the air filter and blows it through the intercooler into the inlet manifold above, a ribbed aluminium box on four runners. A wastegate lets some exhaust bypass the turbine when boost is high, and a thin pipe takes the boost pressure to the injection pump, which adds fuel to match. The turbo's bearings get oil through a braided pipe from the block and drain back into it. On this engine the EGR is blanked off, and an exhaust temperature probe sits in the blanking plate. The crankcase breather (cyclone and hoses) is still to come."
+  "9": "The manifolds carry air in and exhaust out, and the turbocharger between them uses the exhaust to push more air in. The exhaust manifold is three pieces: two cast pipes from the end cylinders push into the turbo's turbine housing, which is cast as the middle of the manifold and bolts straight onto the two middle exhaust ports. The exhaust spins the turbine wheel and leaves through the elbow to the down pipe; on the same shaft, the compressor wheel at the back draws air from the air filter and blows it through the intercooler into the inlet manifold above: a finned aluminium box that stands outboard of the head on two legs of two runners each. A wastegate lets some exhaust bypass the turbine when boost is high, and a thin pipe takes the boost pressure to the injection pump, which adds fuel to match. The turbo's bearings get oil through a braided pipe from the block and drain back into it. On this engine the EGR is blanked off, and an exhaust temperature probe sits in the blanking plate. The crankcase breather (cyclone and hoses) is still to come."
  },
  "lines": {
-  "manifolds;1": "The inlet manifold: a cast aluminium box along the head with four runners down to the inlet ports. Air from the intercooler comes in through the round spigot at the front.",
+  "manifolds;1": "The inlet manifold: a cast aluminium box that stands outboard of the head, above the exhaust, with fins along its top and the Land Rover badge cast in the middle. Two legs, each two runners joined by a web, carry the air down to the head's two pairs of inlet ports. Air from the intercooler comes in through the round spigot at its front end.",
   "manifolds;2": "A drain plug at the bottom of the inlet manifold's rear end, for oil mist and water that collect in the box.",
   "manifolds;3": "A core plug that closes the hole left in the inlet manifold's rear end by the casting core.",
   "manifolds;4": "The copper washer that seals the inlet manifold's drain plug.",
@@ -42,7 +42,7 @@
   "turbocharger;19": "The two socket screws that hold the EGR blanking plate."
  },
  "notes": {
-  "manifolds;1": "Drawn solid (no inside passages beyond the ports and the spigot). The plain oval on its side stands for the cast LAND ROVER badge. Its front spigot leans outboard to clear the dipstick's handle.",
+  "manifolds;1": "Redrawn in section 9 v2 from seller photos of the part (ERR3481, cast number HRC2636) and photos of engines; its sizes are read off the photos, give or take 10 mm. Drawn solid, with no passages inside beyond the ports and the spigot. The plain oval on top stands for the cast badge. Each leg's flange has a hole at the top for the long bolt and an open slot at the bottom, so the manifold drops onto the stud. The round pad under the front end is where an EGR valve fits; on this engine it stays blank.",
   "manifolds;9": "The route over the rocker cover and down past the injector pipes is an estimate; it ends in a short hose on the compensator's connection.",
   "manifolds;15": "The catalogue calls it the exhaust manifold's heat shield, but the manual takes it off the rear of the inlet manifold, so that is where it is drawn.",
   "manifolds;17": "Which of the catalogue's LH and RH pipes is the rear one is read off its drawing.",
@@ -50,7 +50,8 @@
   "turbocharger;5": "Not drawn: they sit on the down pipe, which is not in the model.",
   "turbocharger;11": "Its route round the turbo is an estimate.",
   "turbocharger;16": "It goes into the hex-plugged hole low on the block's skirt, which earlier versions of the block drew with a plug. That this is the feed's hole is a reading of the catalogue and photos, not seen on an engine.",
-  "turbocharger;17": "The owner's engine has its EGR blanked off with this plate, with his exhaust temperature probe fitted in it."
+  "turbocharger;17": "The owner's engine has its EGR blanked off with this plate, with his exhaust temperature probe fitted in it.",
+  "turbocharger;3": "Drawn above the compressor, as the owner's photo of his turbo shows; the angle of its rod and its bracket are estimates."
  },
  "parts": {
   "turbine housing": "The turbo's hot side, cast as the middle of the exhaust manifold: it bolts to the two middle exhaust ports, takes the two end pipes, and wraps the exhaust round the turbine wheel in a snail-shaped scroll before it leaves through the elbow to the down pipe.",
@@ -62,7 +63,7 @@
   "turbo clamp bolt": "One of four bolts that clamp the bearing housing to the turbine housing.",
   "turbo clamp plate": "One of four plates that hold the bearing housing's flange against the turbine housing.",
   "wastegate lever": "The lever on the wastegate's shaft. The actuator's rod pulls it to open the wastegate flap inside the turbine housing.",
-  "wastegate actuator bracket": "The bracket that holds the wastegate actuator on the turbo.",
+  "wastegate actuator bracket": "The bracket that holds the wastegate actuator above the compressor. It bolts to a boss on the bearing housing.",
   "wastegate actuator bracket bolt": "The bolt that holds the wastegate actuator's bracket on the turbo.",
   "wastegate actuator rod": "The rod from the actuator's diaphragm to the wastegate lever.",
   "wastegate end yoke pin": "The pin through the end yoke and the wastegate lever.",

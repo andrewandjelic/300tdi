@@ -119,7 +119,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 | 8 fuel | High pressure pipe, cylinder 4 | STC1697 | 1 | injector pipe 4 | see cylinder 1 |
 | 8 fuel | Pipe clip | STC1738 | 2 | pipe clip [12] | where the clips sit is an estimate |
 | 8 fuel | Pipe clip | STC1739 | 2 | pipe clip [34] | where the clips sit is an estimate |
-| 9 manifolds, turbo and breather | Inlet manifold | ERR3481 | 1 | inlet manifold | a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated |
+| 9 manifolds, turbo and breather | Inlet manifold | ERR3481 | 1 | inlet manifold | a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10 |
 | 9 manifolds, turbo and breather | Inlet manifold nut, M8 flanged | FN108041L / FN108046 | 2 | inlet manifold nut ? / inlet manifold washer ? | drawn as a plain nut on a washer in place of the flanged nut |
 | 9 manifolds, turbo and breather | Boost pipe to the injection pump | ERR4699 | 1 | boost pipe / boost pipe hose | from a banjo on top of the inlet manifold, over the rocker cover and down to the boost compensator, joined to its connection by a short hose; the route is an estimate |
 | 9 manifolds, turbo and breather | Exhaust manifold nut, M10 | FY110046 | 7 | exhaust manifold nut ? / exhaust manifold washer ? | drawn as a plain nut on a washer in place of the flanged nyloc nut |
@@ -140,7 +140,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 
 ## Model parts with no catalogue line
 
-- exhaust temperature probe (09 manifolds/v1)
+- exhaust temperature probe (09 manifolds/v2)
 - fuel feed pipe end (08 fuel/v2)
 - jacket plug 1 (01 block/v13)
 - jacket plug 2 (01 block/v13)
@@ -465,7 +465,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 
 | diagram | ref | part | number | older numbers | qty | applies to | status | drawn | remark |
 |---|---|---|---|---|---|---|---|---|---|
-| manifolds | 1 | Inlet manifold | ERR3481 |  | 1 |  | modelled, to check | 1 of 1 | a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated |
+| manifolds | 1 | Inlet manifold | ERR3481 |  | 1 |  | modelled, to check | 1 of 1 | a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10 |
 | manifolds | 2 | Drain plug in the inlet manifold's rear end | ETC5577 |  | 1 |  | modelled | 1 of 1 |  |
 | manifolds | 3 | Core plug in the inlet manifold's rear end | 524765 |  | 1 |  | modelled | 1 of 1 |  |
 | manifolds | 4 | Copper washer under the drain plug | ERR894 |  | 1 |  | modelled | 1 of 1 |  |

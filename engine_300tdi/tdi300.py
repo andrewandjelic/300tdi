@@ -456,3 +456,14 @@ INLET_PLENUM = (-232.0, 195.0, 104.0, 174.0, 362.0, 432.0)   # [P+E] the inlet m
 INLET_NECK = (228.0, 210.0, 405.0, 62.0)  # [P+E] its intake spigot: X of its end, Y, height above the crank, outside diameter: outboard of the dipstick's handle (his photo from above)
 TURBO_OIL_FEED_AT = (47.2, 28.3)        # [P] X, height: the turbo's oil feed adaptor goes into the hex-plugged hole on the skirt (block v3 to v12's "gallery plug"; block v13 leaves the plug out). A reading, not a sighting
 TURBO_OIL_DRAIN_AT = (1.0, 89.5)        # [P] X, height: the drain pipe's adaptor goes into the middle of the two-bolt boss on the ledge (block's TURBO_DRAIN)
+
+# ---- manifolds and turbo, section 9 v2 (2026-12-10) -------------------------------------------------
+# v1 drew the inlet manifold as a narrow box against the head on four thin runners. Four seller photos of
+# ERR3481 (casting HRC2636; scaled by the flanges' port spacing), the catalogue drawing and a photo of a
+# clean engine show a wide box with lengthwise fins and the oval badge on TOP, standing outboard of the
+# head over the exhaust, on two legs; each leg is two runners rising at a slant from a twin-port flange
+# (a hole at its top for the M8 x 85 bolt, an open slot at its bottom for the stud). The intake spigot
+# points forward out of the front end. His own photo of the turbo shows the wastegate can above the
+# compressor, not under it.
+INLET_BOX_V2 = (-212.0, 198.0, 120.0, 234.0, 376.0, 442.0)   # [P+E] the box: X from, to; Y from, to; height from, to (above the crank). About 410 long and 114 wide on top (photos from above, +/- 10); its side 40 to 50 tall in a photo square to the flanges, and the runners rise about 55 from the ports to its bottom
+INLET_SPIGOT_V2 = (232.0, 190.0, 414.0, 51.0)  # [P+E] intake spigot out of the box's front end along +X: X of its end, Y, height above the crank, outside diameter (a 40-60 mm hose clip on it in the clean engine photo)
