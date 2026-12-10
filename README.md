@@ -91,3 +91,10 @@ with no separate deploy.
 normals, simplified and meshopt-compressed by [gltfpack](https://github.com/zeux/meshoptimizer),
 10 million triangles down to 1.5 million and 5 MB in all. The page uses
 [three.js](https://threejs.org/) (MIT licence, in `web/lib/`) and makes no requests to other sites.
+
+## Licence
+
+MIT: use, copy and change anything here, as long as the copyright notice in [LICENSE](LICENSE)
+comes along. That covers the code, the model, the text and the page. It does not cover Land Rover's
+part numbers and names, which are facts from their catalogue, or three.js in `web/lib/`, which has
+its own MIT licence alongside it.
