@@ -1,0 +1,1573 @@
+{
+ "name": "300Tdi crank train v5",
+ "parts": [
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 1 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 1 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 1 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 1 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 2 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 2 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 2 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end bolt 2 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 1 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 1 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 1 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 1 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 2 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 2 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 2 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end nut 2 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3d41",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell lower cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell lower cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell lower cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell lower cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell upper cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell upper cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell upper cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/big-end shell upper cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 1 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 1 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 1 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 1 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 2 cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 2 cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 2 cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/circlip 2 cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/clutch dowel 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/clutch dowel 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/clutch dowel 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cap cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cap cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cap cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cap cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/con rod cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/crank key 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/crank key 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/crank pulley.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/crankshaft.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel bolt 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a5a3c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel dowel.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/flywheel.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/gudgeon pin cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/gudgeon pin cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/gudgeon pin cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/gudgeon pin cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 1 lower.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 1 upper.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 2 lower.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 2 upper.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 3 lower.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 3 upper.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 4 lower.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 4 upper.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 5 lower.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/main shell 5 upper.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/mud flinger.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/oil ring cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/oil ring cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/oil ring cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/oil ring cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/piston cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/piston cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/piston cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/piston cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/pulley bolt.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/pulley washer.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/second ring cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/second ring cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/second ring cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/second ring cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/small-end bush cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/small-end bush cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/small-end bush cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/small-end bush cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/spigot bush.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/starter ring gear.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/thrust washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/thrust washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/top ring cyl 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/top ring cyl 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/top ring cyl 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/02 crank and pistons/v5/top ring cyl 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  }
+ ]
+}

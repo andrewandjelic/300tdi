@@ -37,6 +37,8 @@ GROUP_KIND = {"gasket-kits": "not a part", "engine-short": "not a part", "engine
               "air-conditioning-compressor": "outside", "air-conditioning-idlers": "outside"}
 GROUP_REMARK = {"air-conditioning-compressor": "air conditioning: left out at the owner's wish (2026-12-07)",
                 "air-conditioning-idlers": "air conditioning: left out at the owner's wish (2026-12-07)"}
+# a section built in stages: only these of its groups are drawn so far; its other groups' lines stay "to do"
+GROUPS_BUILT = {10: {"alternator", "power-steering-pump"}}
 ORDER = ("modelled", "modelled, to check", "partly", "missing", "to do", "unclear", "variant", "duplicate", "outside the plan", "not a part")
 
 
@@ -109,7 +111,7 @@ def build():
         elif found:
             status = f"partly ({len(found)} of {want})"
         else:
-            status = "missing" if section in built else "to do"
+            status = "missing" if section in built and (section not in GROUPS_BUILT or group in GROUPS_BUILT[section] or m["patterns"]) else "to do"
         applies = "; ".join(dict.fromkeys(f"{e[0]}: {e[4]}" if len(current) > 1 else e[4] for e in current if e[4]))
         rows.append(dict(section=section, group=group, ref=ref, numbers=" / ".join(dict.fromkeys(e[0] for e in current)),
                          older=" / ".join(dict.fromkeys(older)), name=m["name"] or current[0][1], qty="as required" if qty == "X" else qty,
@@ -157,7 +159,7 @@ def write_md(rows, loose, parts, built):
          "| modelled, to check | drawn, but something about it is a choice or disagrees with the catalogue (see the remark) |",
          "| partly | some of them are drawn |",
          "| missing | belongs to a section that is built, and is not drawn |",
-         "| to do | belongs to a section not built yet |",
+         "| to do | belongs to a section not built yet (or, in section 10, to a part of it not built yet) |",
          "| unclear | not settled what this catalogue line is |",
          "| variant | only on some engines (air conditioning, early or late designs) |",
          "| duplicate | the catalogue lists the same place twice |",
@@ -166,7 +168,7 @@ def write_md(rows, loose, parts, built):
          "## Totals", "", "| section | places | " + " | ".join(ORDER) + " |", "|---|---|" + "---|" * len(ORDER)]
     for s in list(range(1, 11)) + [0]:
         mine = [r for r in rows if r["section"] == s]
-        mark = "" if s == 0 else (" (built)" if s in built else " (not built)")
+        mark = "" if s == 0 else ((" (partly built)" if s in GROUPS_BUILT else " (built)") if s in built else " (not built)")
         t.append(f"| {s or ''} {SECTIONS[s]}{mark} | {len(mine)} | " + " | ".join(str(sum(key(r['status']) == o for r in mine) or "") for o in ORDER) + " |")
     t.append(f"| all | {len(rows)} | " + " | ".join(str(sum(key(r['status']) == o for r in rows) or "") for o in ORDER) + " |")
     t += ["", f"The model has {len(parts)} part files; {len(parts) - len(loose)} of them stand for a catalogue line.", ""]

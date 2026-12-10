@@ -272,12 +272,12 @@ coolant-pump;1;;;coolant pump|coolant pump rotor;2;Water pump;drawn as two parts
 coolant-pump;2;;;coolant pump gasket;1;;
 coolant-pump;3;;;coolant pump bolt ?;5;;
 coolant-pump;4;;check;bypass pipe stub 1;1;;drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe
-coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate
+coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate
 coolant-pump;6;;;coolant pump long bolt ?;3;;through the pump's arm, the housing and the P gasket into the block
 coolant-pump;7;;;;;;hose bracket: not drawn, nothing shows where it sits
-coolant-pump;8;10;;;;;the tensioner's stud: with the ancillary belt in section 10
-coolant-pump;9;10;;;;;ancillary belt tensioner: section 10 (its pad on the pump housing is drawn)
-coolant-pump;10;10;;;;;the tensioner's nut: section 10
+coolant-pump;8;10;;belt tensioner stud;1;;
+coolant-pump;9;10;check;belt tensioner body|belt tensioner arm|belt tensioner pulley|belt tensioner pulley bolt;4;Ancillary belt tensioner;drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm
+coolant-pump;10;10;;belt tensioner stud nut;1;;
 coolant-pump;11;;;P gasket;1;;
 coolant-pump;12;;check;pump housing stud;1;;drawn at the lower end of the P gasket's leg; where it really sits is an estimate
 coolant-pump;13;;check;pump housing bolt;1;;where it sits is an estimate
@@ -291,7 +291,7 @@ cooling-fan-belt;1;;check;fan;1;;eleven blades counted on the catalogue's drawin
 cooling-fan-belt;2;;check;viscous coupling;1;;sizes are estimates; its nut is drawn M20, the real one is bigger
 cooling-fan-belt;3;;;fan pulley;1;;
 cooling-fan-belt;4;;;fan pulley bolt ?;4;;
-cooling-fan-belt;5;10;;;;;the ancillary belt: section 10, with the alternator and the power steering pump it also runs round
+cooling-fan-belt;5;10;check;ancillary belt;1;Ancillary drive belt, 7PK1580;the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165)
 cooling-fan-belt;6;;;fan bolt ?;4;;drawn as hexagon bolts (the catalogue also lists socket screws)
 thermostat-housing;1;;check;thermostat housing;1;;the version without air conditioning; its shape beyond the catalogue's drawing and its place on the head's front end are estimates
 thermostat-housing;2;;;thermostat;1;;
@@ -336,3 +336,19 @@ injectors-pipes;8;;;spill banjo bolt ?;4;;
 injectors-pipes;9;;;spill washer ?;8;;
 injectors-pipes;11;;check;pipe clip [12];2;;where the clips sit is an estimate
 injectors-pipes;12;;check;pipe clip [34];2;;where the clips sit is an estimate
+
+# ---- 10 ancillaries and mounts (alternator, power steering pump, belt and tensioner so far) ---------------------
+alternator;1;;check;alternator stator|alternator drive end bracket|alternator slip ring end bracket|alternator fan|alternator shaft|alternator output stud|alternator pulley nut;7;Alternator, Lucas A127;drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing
+alternator;2;;;alternator bolt;1;;the long bolt through both feet into the pump housing's boss
+alternator;3;;;;;;the second fixing (M8 x 30): not drawn, where it goes is not known
+alternator;4;;;alternator bolt nut;1;;
+alternator;5;;check;alternator heat shield;1;;where it sits is a guess
+alternator;6;;;;;;terminal nuts and washers: not drawn
+alternator;7;;;;;;terminal nut: not drawn
+alternator;900;;;alternator pulley;1;;the later 49 mm pulley, which goes with the 1580 mm belt
+power-steering-pump;1;;check;power steering pump|power steering pump shaft|power steering outlet union;3;Power steering pump;drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing
+power-steering-pump;2;;check;power steering pump bracket;1;;shape is an estimate
+power-steering-pump;3;;;power steering pump bolt ?;3;;
+power-steering-pump;4;;;power steering bracket bolt ?;;;three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check
+power-steering-pump;5;;;power steering pump pulley;1;;a smooth pressed-steel cup: the belt's back drives it
+power-steering-pump;6;;;power steering pulley bolt ?;3;;

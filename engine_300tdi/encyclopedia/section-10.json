@@ -1,0 +1,50 @@
+{
+ "sections": {
+  "10": "The ancillaries are the machines the engine drives beside itself, plus the brackets that carry them and hold the engine in the vehicle. So far the model has the front of this section: the alternator, the power steering pump and the ribbed belt that drives them. One seven-rib belt runs from the crankshaft pulley round the fan pulley, the water pump, the alternator and the power steering pump, and an automatic tensioner keeps it tight. The steering pump's pulley and the tensioner's pulley are smooth and run on the belt's flat back. The starter motor, the vacuum pump, the flywheel housing and the lifting brackets are still to come."
+ },
+ "lines": {
+  "coolant-pump;8": "The stud the belt tensioner is held on, screwed into the round pad on the water pump housing.",
+  "coolant-pump;9": "The automatic tensioner for the ancillary belt. A spring inside its round body turns the arm, and the smooth pulley on the arm presses on the back of the belt, so the belt stays tight as it stretches and wears without any adjusting.",
+  "coolant-pump;10": "The nut that holds the belt tensioner on its stud.",
+  "cooling-fan-belt;5": "The ancillary drive belt: one ribbed (poly-V) belt with seven ribs that the crankshaft pulley uses to turn the fan, the water pump, the alternator and the power steering pump. Later engines use a 1580 mm belt with a 49 mm alternator pulley; engines before number 16L25165 had a 1595 mm belt with a 61 mm alternator pulley.",
+  "alternator;1": "The Lucas A127 alternator, rated at 65 amps. Turned by the ancillary belt, it charges the battery and powers the vehicle's electrics while the engine runs.",
+  "alternator;2": "The long bolt that goes through both of the alternator's mounting feet and holds it to the water pump housing.",
+  "alternator;3": "The alternator's second fixing.",
+  "alternator;4": "The nut on the end of the alternator's long bolt.",
+  "alternator;5": "A shield between the alternator and the hot exhaust manifold behind it.",
+  "alternator;6": "Nuts and washers that hold the cables on the alternator's terminals.",
+  "alternator;7": "The nut on the alternator's D terminal, which carries the charge warning light's wire.",
+  "alternator;900": "The alternator's ribbed pulley. The later, smaller 49 mm pulley spins the alternator faster, which helps it charge at idle; it goes with the 1580 mm belt.",
+  "power-steering-pump;1": "The power steering pump. Turned by the ancillary belt, it pumps hydraulic fluid to the steering box to take most of the effort out of turning the wheel.",
+  "power-steering-pump;2": "The bracket that holds the power steering pump to the front of the water pump housing.",
+  "power-steering-pump;3": "Screws that hold the power steering pump to its bracket.",
+  "power-steering-pump;4": "Bolts that hold the power steering pump's bracket to the water pump housing.",
+  "power-steering-pump;5": "The power steering pump's pulley: a smooth, deep pressed-steel cup. The belt wraps over its top with its flat back on it, so this pulley has no grooves.",
+  "power-steering-pump;6": "Bolts that hold the pulley to the power steering pump's shaft."
+ },
+ "notes": {
+  "coolant-pump;9": "Drawn as its body, arm, pulley and pulley bolt; the sizes are estimates. The arm is set to the angle at which the belt comes out at its catalogue length of 1580 mm.",
+  "cooling-fan-belt;5": "Its route is the one the catalogue's drawing shows. Its length, measured along the belt's cord line, is 1580 mm, set by the tensioner's arm.",
+  "alternator;1": "Drawn as its outside parts. The sizes are estimates from sellers' photos; where it sits follows the catalogue's belt drawing.",
+  "alternator;3": "Not drawn: where it goes is not known.",
+  "alternator;5": "Where it sits is a guess.",
+  "power-steering-pump;1": "Drawn as its body, shaft and outlet union. The shape is an estimate; where it sits follows the catalogue's belt drawing.",
+  "power-steering-pump;2": "Its shape is an estimate.",
+  "power-steering-pump;4": "Three of the four are drawn: in the model the water pump housing's arm covers the fourth fixing point, so where the fourth bolt goes is still to check."
+ },
+ "parts": {
+  "alternator stator": "The alternator's middle: the fixed windings where the charging current is made, clamped between the two end brackets.",
+  "alternator drive end bracket": "The alternator's front casting, with the front bearing and the mounting foot nearest the pulley.",
+  "alternator slip ring end bracket": "The alternator's back casting, with the rear bearing, the brushes on the slip rings, and the terminals.",
+  "alternator fan": "The fan behind the pulley that draws cooling air through the alternator.",
+  "alternator shaft": "The alternator's spinning shaft, which carries the rotor inside and the fan and pulley in front.",
+  "alternator output stud": "The alternator's main output terminal, where the charging cable to the battery bolts on.",
+  "alternator pulley nut": "The nut that clamps the pulley and fan on the alternator's shaft.",
+  "belt tensioner body": "The tensioner's round body, bolted to the pad on the water pump housing, with the spring that turns the arm.",
+  "belt tensioner arm": "The tensioner's arm, which swings on the body and carries the pulley against the belt.",
+  "belt tensioner pulley": "The tensioner's smooth pulley, which runs on the back of the belt.",
+  "belt tensioner pulley bolt": "The bolt the tensioner's pulley turns on.",
+  "power steering pump shaft": "The pump's drive shaft, with the hub the pulley bolts to.",
+  "power steering outlet union": "The union where the high-pressure pipe to the steering box screws on."
+ }
+}

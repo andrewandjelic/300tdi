@@ -69,6 +69,10 @@ SYSTEMS = [
          names=[r"core plug", r"^(jacket plug|coolant drain plug|head gasket)"],
          about="The water pump pushes coolant through the jackets in the block and head; the thermostat holds it back "
                "until the engine is warm, then sends it to the radiator."),
+    dict(id="belt", name="Belt drive", sections=[10], diagrams=["alternator", "power-steering-pump"],
+         names=[r"^(ancillary belt|crank pulley|coolant pump pulley|fan pulley|belt tensioner)"],
+         about="One ribbed belt from the crankshaft pulley turns the fan, the water pump, the alternator and the power steering pump; "
+               "an automatic tensioner keeps it tight."),
     dict(id="oil", name="Lubrication", sections=[6], diagrams=["oil-filter", "sump", "jet-adaptors", "engine-breather"],
          names=[r"oil seal|oil filler cap|^(T seal)$"], exclude=[r"^coolant drain plug"],
          about="The oil pump on the crankshaft draws oil from the sump through a strainer, and sends it through the filter "

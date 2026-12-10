@@ -10,7 +10,7 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | modelled, to check | drawn, but something about it is a choice or disagrees with the catalogue (see the remark) |
 | partly | some of them are drawn |
 | missing | belongs to a section that is built, and is not drawn |
-| to do | belongs to a section not built yet |
+| to do | belongs to a section not built yet (or, in section 10, to a part of it not built yet) |
 | unclear | not settled what this catalogue line is |
 | variant | only on some engines (air conditioning, early or late designs) |
 | duplicate | the catalogue lists the same place twice |
@@ -30,11 +30,11 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 7 cooling (built) | 37 | 21 | 9 | 1 | 4 |  |  | 1 | 1 |  |  |
 | 8 fuel (built) | 34 | 12 | 13 |  | 1 |  | 1 | 5 | 2 |  |  |
 | 9 manifolds, turbo and breather (not built) | 46 |  |  |  |  | 43 |  | 1 | 2 |  |  |
-| 10 ancillaries and mounts (not built) | 69 |  |  |  |  | 52 |  |  |  | 17 |  |
+| 10 ancillaries and mounts (partly built) | 69 | 8 | 6 | 1 | 3 | 34 |  |  |  | 17 |  |
 |  not engine parts | 4 |  |  |  |  |  |  |  |  |  | 4 |
-| all | 393 | 182 | 53 | 6 | 9 | 95 | 1 | 8 | 10 | 22 | 7 |
+| all | 393 | 190 | 59 | 7 | 12 | 77 | 1 | 8 | 10 | 22 | 7 |
 
-The model has 783 part files; 778 of them stand for a catalogue line.
+The model has 815 part files; 810 of them stand for a catalogue line.
 
 ## Not drawn in the sections already built
 
@@ -56,6 +56,10 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | 7 cooling | Nut, M8, flanged | FX108046 | 2 | partly (1 of 2) | one of the two is drawn (as a plain nut, on the stud); where the second goes is not known |
 | 8 fuel | Banjo bolt, fuel lines | STC3597 | 1 | unclear | a banjo bolt drawn with the pump itself: which union it is, is not settled (the boost pipe's on the compensator, perhaps: section 9) |
 | 8 fuel | Cable clip | DCP7384L | 1 | missing |  |
+| 10 ancillaries and mounts | Bolt, M8 x 30, flanged | 1372612 | 1 | missing | the second fixing (M8 x 30): not drawn, where it goes is not known |
+| 10 ancillaries and mounts | Nut and washer set, M5 | AMR2217 | 3 | missing | terminal nuts and washers: not drawn |
+| 10 ancillaries and mounts | Nut, M5, flanged, D terminal | FN105041L / FN105047L | 1 | missing | terminal nut: not drawn |
+| 10 ancillaries and mounts | Bolt, M8 x 20, flanged | FS108207L | 4 | partly (3 of 4) | three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check |
 
 ## Drawn, but to check against the catalogue
 
@@ -94,7 +98,7 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | 6 oil system | Piston cooling jet, No 2 and No 4 | ETC6532 | 2 | piston cooling jet [24] | as ref 1 |
 | 7 cooling | Temperature sensor | ERR2081 | 1 | temperature sender | drawn in the head's front end on the manifold side; where it really sits is not known |
 | 7 cooling | Pipe assembly, engine coolant | PEP102841 | 1 | bypass pipe stub 1 | drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe |
-| 7 cooling | Water pump housing | ERR3736 | 1 | coolant pump housing | shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate |
+| 7 cooling | Water pump housing | ERR3736 | 1 | coolant pump housing | shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate |
 | 7 cooling | Stud, M8 x 52 | ERR5691 | 1 | pump housing stud | drawn at the lower end of the P gasket's leg; where it really sits is an estimate |
 | 7 cooling | Bolt, M8 x 65, flanged | FC108137 | 1 | pump housing bolt | where it sits is an estimate |
 | 7 cooling | Cooling fan | ERR2789 | 1 | fan | eleven blades counted on the catalogue's drawing; its diameter and blade shape are estimates |
@@ -114,6 +118,12 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | 8 fuel | High pressure pipe, cylinder 4 | STC1697 | 1 | injector pipe 4 | see cylinder 1 |
 | 8 fuel | Pipe clip | STC1738 | 2 | pipe clip [12] | where the clips sit is an estimate |
 | 8 fuel | Pipe clip | STC1739 | 2 | pipe clip [34] | where the clips sit is an estimate |
+| 10 ancillaries and mounts | Ancillary belt tensioner | ERR4708 | 1 | belt tensioner body / belt tensioner arm / belt tensioner pulley / belt tensioner pulley bolt | drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm |
+| 10 ancillaries and mounts | Ancillary drive belt, 7PK1580 | ERR3287 / ERR5911 / HYM1174 / HYM895 | 1 | ancillary belt | the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165) |
+| 10 ancillaries and mounts | Alternator, Lucas A127 | AMR3412E / AMR4249 / AMR4249E | 1 | alternator stator / alternator drive end bracket / alternator slip ring end bracket / alternator fan / alternator shaft / alternator output stud / alternator pulley nut | drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing |
+| 10 ancillaries and mounts | Heatshield, alternator | ERR4859 | 1 | alternator heat shield | where it sits is a guess |
+| 10 ancillaries and mounts | Power steering pump | ANR2157 / ANR2157E | 1 | power steering pump / power steering pump shaft / power steering outlet union | drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing |
+| 10 ancillaries and mounts | Bracket, power steering pump | ERR2228 | 1 | power steering pump bracket | shape is an estimate |
 
 ## Model parts with no catalogue line
 
@@ -368,7 +378,7 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | coolant-pump | 2 | Gasket, coolant pump | ERR3284 |  | 1 |  | modelled | 1 of 1 |  |
 | coolant-pump | 3 | Bolt, M8 x 30, flanged | 1372612 | FS108307L | 5 |  | modelled | 5 of 5 |  |
 | coolant-pump | 4 | Pipe assembly, engine coolant | PEP102841 | PEP102840 | 1 | from VIN 3A653065 (2003) | modelled, to check | 1 of 1 | drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe |
-| coolant-pump | 5 | Water pump housing | ERR3736 |  | 1 |  | modelled, to check | 1 of 1 | shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate |
+| coolant-pump | 5 | Water pump housing | ERR3736 |  | 1 |  | modelled, to check | 1 of 1 | shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate |
 | coolant-pump | 6 | Bolt, M8 x 120, flanged | FC108247 |  | 3 |  | modelled | 3 of 3 | through the pump's arm, the housing and the P gasket into the block |
 | coolant-pump | 7 | Bracket, coolant hose | ERR5259 |  | 1 |  | missing |  | hose bracket: not drawn, nothing shows where it sits |
 | coolant-pump | 11 | P gasket (pump bracket to block) | PET100790 |  | 1 |  | modelled | 1 of 1 |  |
@@ -510,10 +520,10 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | cylinder-head | 24 | Bolt, M8 x 20, flanged | FS108207L |  | 2 |  | to do |  |  |
 | cylinder-head | 27 | Harness bracket | ERC9404 |  | 1 |  | to do |  |  |
 | cylinder-head | 28 | Screw, M8 x 16, flanged | FS108161L |  | 1 |  | to do |  |  |
-| coolant-pump | 8 | Stud, M10 x 75 | TE110151 |  | 1 |  | to do |  | the tensioner's stud: with the ancillary belt in section 10 |
-| coolant-pump | 9 | Tensioner, automatic, ancillary drive | ERR4708 |  | 1 |  | to do |  | ancillary belt tensioner: section 10 (its pad on the pump housing is drawn) |
-| coolant-pump | 10 | Nut, M10, flanged | FN110047L |  | 1 |  | to do |  | the tensioner's nut: section 10 |
-| cooling-fan-belt | 5 | Ancillary drive belt, 1595 mm (61 mm alternator pulley) | ERR3287 / ERR5911 / HYM1174 / HYM895 |  | 1 | ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164 | to do |  | the ancillary belt: section 10, with the alternator and the power steering pump it also runs round |
+| coolant-pump | 8 | Stud, M10 x 75 | TE110151 |  | 1 |  | modelled | 1 of 1 |  |
+| coolant-pump | 9 | Ancillary belt tensioner | ERR4708 |  | 1 |  | modelled, to check | 4 of 4 | drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm |
+| coolant-pump | 10 | Nut, M10, flanged | FN110047L |  | 1 |  | modelled | 1 of 1 |  |
+| cooling-fan-belt | 5 | Ancillary drive belt, 7PK1580 | ERR3287 / ERR5911 / HYM1174 / HYM895 |  | 1 | ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164 | modelled, to check | 1 of 1 | the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165) |
 | vacuum-pump | 1 | Vacuum pump | ERR3539 |  | 1 |  | to do |  |  |
 | vacuum-pump | 2 | Bolt, M8 x 20, flanged | FS108207L |  | 5 |  | to do |  |  |
 | vacuum-pump | 3 | Gasket, vacuum pump | ERR2027 |  | 1 |  | to do |  |  |
@@ -530,20 +540,20 @@ The model has 783 part files; 778 of them stand for a catalogue line.
 | starter-motor | 10 | Nut, M10, flanged | FN110046 | FN110047 | 1 |  | to do |  |  |
 | starter-motor | 11 | Bolt, M10 x 30, flanged | FS110306 | FS110301L | 2 |  | to do |  |  |
 | starter-motor | 12 | Nut, M8, flanged | FN108046 | FN108047L | 1 |  | to do |  |  |
-| alternator | 1 | Alternator, A127 65 amp, exchange | AMR3412E / AMR4249 / AMR4249E | AMR3412 | 1 | AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996) | to do |  |  |
-| alternator | 2 | Bolt, M8 x 125, flanged | FB108251 |  | 1 |  | to do |  |  |
-| alternator | 3 | Bolt, M8 x 30, flanged | 1372612 | FS108307L | 1 |  | to do |  |  |
-| alternator | 4 | Nut, M8, flanged | FX108046 | FX108047L | 1 |  | to do |  |  |
-| alternator | 5 | Heatshield, alternator | ERR4859 |  | 1 |  | to do |  |  |
-| alternator | 6 | Nut and washer set, M5 | AMR2217 |  | 3 |  | to do |  |  |
-| alternator | 7 | Nut, M5, flanged, D terminal | FN105041L / FN105047L |  | 1 |  | to do |  |  |
-| alternator | 900 | Alternator pulley, 61 mm | STC1796 / STC3202 |  | 1 | STC1796: to VIN MA969102 (1995); STC3202: from VIN TA969103 (1996) | to do |  |  |
-| power-steering-pump | 1 | Power steering pump | ANR2157 / ANR2157E |  | 1 |  | to do |  |  |
-| power-steering-pump | 2 | Bracket, power steering pump | ERR2228 |  | 1 |  | to do |  |  |
-| power-steering-pump | 3 | Screw, M8 x 16, flanged | FS108161L |  | 3 |  | to do |  |  |
-| power-steering-pump | 4 | Bolt, M8 x 20, flanged | FS108207L |  | 4 |  | to do |  |  |
-| power-steering-pump | 5 | Pulley, power steering pump | ERR3733 |  | 1 |  | to do |  |  |
-| power-steering-pump | 6 | Bolt, M8 x 12, flanged | FS108126 | FS108127 / FS108127L | 3 |  | to do |  |  |
+| alternator | 1 | Alternator, Lucas A127 | AMR3412E / AMR4249 / AMR4249E | AMR3412 | 1 | AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996) | modelled, to check | 7 of 7 | drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing |
+| alternator | 2 | Bolt, M8 x 125, flanged | FB108251 |  | 1 |  | modelled | 1 of 1 | the long bolt through both feet into the pump housing's boss |
+| alternator | 3 | Bolt, M8 x 30, flanged | 1372612 | FS108307L | 1 |  | missing |  | the second fixing (M8 x 30): not drawn, where it goes is not known |
+| alternator | 4 | Nut, M8, flanged | FX108046 | FX108047L | 1 |  | modelled | 1 of 1 |  |
+| alternator | 5 | Heatshield, alternator | ERR4859 |  | 1 |  | modelled, to check | 1 of 1 | where it sits is a guess |
+| alternator | 6 | Nut and washer set, M5 | AMR2217 |  | 3 |  | missing |  | terminal nuts and washers: not drawn |
+| alternator | 7 | Nut, M5, flanged, D terminal | FN105041L / FN105047L |  | 1 |  | missing |  | terminal nut: not drawn |
+| alternator | 900 | Alternator pulley, 61 mm | STC1796 / STC3202 |  | 1 | STC1796: to VIN MA969102 (1995); STC3202: from VIN TA969103 (1996) | modelled | 1 of 1 | the later 49 mm pulley, which goes with the 1580 mm belt |
+| power-steering-pump | 1 | Power steering pump | ANR2157 / ANR2157E |  | 1 |  | modelled, to check | 3 of 3 | drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing |
+| power-steering-pump | 2 | Bracket, power steering pump | ERR2228 |  | 1 |  | modelled, to check | 1 of 1 | shape is an estimate |
+| power-steering-pump | 3 | Screw, M8 x 16, flanged | FS108161L |  | 3 |  | modelled | 3 of 3 |  |
+| power-steering-pump | 4 | Bolt, M8 x 20, flanged | FS108207L |  | 4 |  | partly (3 of 4) | 3 of 4 | three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check |
+| power-steering-pump | 5 | Pulley, power steering pump | ERR3733 |  | 1 |  | modelled | 1 of 1 | a smooth pressed-steel cup: the belt's back drives it |
+| power-steering-pump | 6 | Bolt, M8 x 12, flanged | FS108126 | FS108127 / FS108127L | 3 |  | modelled | 3 of 3 |  |
 | air-conditioning-compressor | 1 | Air conditioning compressor | BTR8505 / JPB101200 |  | 1 | BTR8505: to VIN WA159806 (1998); JPB101200: from VIN XA159807 (1999) | outside the plan |  | air conditioning: left out at the owner's wish (2026-12-07) |
 | air-conditioning-compressor | 2 | Belt, air conditioning compressor | ERR2215 |  | 1 |  | outside the plan |  | air conditioning: left out at the owner's wish (2026-12-07) |
 | air-conditioning-compressor | 3 | Stud, M8 x 120 | TE108221 |  | 3 |  | outside the plan |  | air conditioning: left out at the owner's wish (2026-12-07) |

@@ -44,13 +44,15 @@ def smooth(u):
 
 
 def timeline(fps):
-    """[(k explode 0..1, azimuth turn 0..1, z zoom 0 close..1 wide)] for every frame."""
+    """[(k explode 0..1, azimuth turn 0..1, z zoom 0 close..1 wide, wide view)] for every frame. The wide
+    view is "fixed" (lap 1's one view, fitted tightly round the whole explosion from that side) or "spin"
+    (wide enough for every side, while lap 2 turns); they only change over while the camera is close in."""
     frames = []
     def seg(seconds, fn, lap):
         n = round(seconds * fps)
         for i in range(n):
             r = fn(i / n)
-            frames.append(r if lap is None else (*r, lap))
+            frames.append(r if lap is None else (*r, lap, "fixed"))
     seg(0.6, lambda u: (0.0, 0.0), 1.0)          # lap 1: one fixed view, wide enough for the whole explosion
     seg(5.0, lambda u: (smooth(u), 0.0), 1.0)
     seg(1.2, lambda u: (1.0, 0.0), 1.0)
@@ -60,7 +62,7 @@ def timeline(fps):
         k = 0.0 if u < 0.08 else smooth((u - 0.08) / 0.34) if u < 0.42 else 1.0 if u < 0.58 else \
             1.0 - smooth((u - 0.58) / 0.34) if u < 0.92 else 0.0
         z = 1.0 - smooth(u / 0.08) if u < 0.08 else k if u < 0.92 else smooth((u - 0.92) / 0.08)
-        return k, smooth(u), z
+        return k, smooth(u), z, "fixed" if u < 0.08 or u >= 0.92 else "spin"
     seg(14.0, lap2, None)
     return frames
 
@@ -106,7 +108,27 @@ def camera_at(focal, turn, dist):
 
 def fit_distance(parts, k, focal, turn, aspect):
     """Smallest camera distance at which every part's convex hull sits inside MARGIN of the picture."""
-    pts = np.vstack([p["hull"] + p["offset"] * k for p in parts])
+    return fit_points(np.vstack([p["hull"] + p["offset"] * k for p in parts]), focal, turn, aspect)
+
+
+def fit_tight(pts, focal, turn, aspect):
+    """Focal point and distance that frame these points as tightly as MARGIN allows from one side: the
+    picture's middle is moved to the middle of what is seen."""
+    f = np.asarray(focal, dtype=float).copy()
+    for _ in range(6):
+        dist = fit_points(pts, f, turn, aspect)
+        fwd = f - camera_at(f, turn, 1.0)
+        fwd /= np.linalg.norm(fwd)
+        right = np.cross(fwd, [0, 0, 1.0]); right /= np.linalg.norm(right)
+        up = np.cross(right, fwd)
+        rel = pts - f
+        depth = dist + rel @ fwd
+        ax, ay = (rel @ right) / depth, (rel @ up) / depth
+        f = f + right * (ax.max() + ax.min()) / 2 * dist + up * (ay.max() + ay.min()) / 2 * dist
+    return f, fit_points(pts, f, turn, aspect)
+
+
+def fit_points(pts, focal, turn, aspect):
     fwd = focal - camera_at(focal, turn, 1.0)
     fwd /= np.linalg.norm(fwd)
     right = np.cross(fwd, [0, 0, 1.0]); right /= np.linalg.norm(right)
@@ -174,6 +196,7 @@ def build_scene(parts, size):
 
 
 def main():
+    global MARGIN
     ap = argparse.ArgumentParser()
     ap.add_argument("--size", default="1920x1080")
     ap.add_argument("--fps", type=int, default=50)
@@ -181,8 +204,11 @@ def main():
     ap.add_argument("--gif-width", type=int, default=1280)
     ap.add_argument("--gif-fps", type=int, default=25)
     ap.add_argument("--frames", default=str(OUT / "frames"))
+    ap.add_argument("--name", default="300tdi explode", help="start of the output files' names")
+    ap.add_argument("--margin", type=float, default=MARGIN, help="share of the picture the widest frame fills (0.97 = just in frame)")
     ap.add_argument("--encode-only", action="store_true", help="skip rendering: make the MP4 and GIF from the frames there")
     args = ap.parse_args()
+    MARGIN = args.margin
     W, H = (int(v) for v in args.size.split("x"))
     frames_dir = pathlib.Path(args.frames)
     frames_dir.mkdir(parents=True, exist_ok=True)
@@ -199,7 +225,10 @@ def main():
     aspect = W / H
     d_far = max(fit_distance(parts, 1.0, focal_at(1.0), a / 36, aspect) for a in range(36))
     d_near = max(fit_distance(parts, 0.0, c0, a / 36, aspect) for a in range(36)) * 1.04
-    print(f"camera distance: {d_near:.0f} mm assembled, {d_far:.0f} mm fully apart (lap 1 stays there)")
+    both = np.vstack([p["hull"] + p["offset"] * k for p in parts for k in (0.0, 1.0)])
+    f_fixed, d_fixed = fit_tight(both, c1, 0.0, aspect)       # lap 1's view: assembled and apart, just in frame
+    wide = {"fixed": (f_fixed, d_fixed), "spin": (c1, d_far)}
+    print(f"camera distance: {d_near:.0f} mm assembled, {d_fixed:.0f} mm for lap 1, {d_far:.0f} mm fully apart while turning")
 
     vtk, ns, ren, win, actors = build_scene(parts, (W, H))
     from PIL import Image
@@ -215,13 +244,14 @@ def main():
     for n, i in enumerate(picks):
         if not args.test and (frames_dir / f"f{i:05d}.png").exists():
             continue                              # already rendered by an earlier run
-        k, turn, z = tl[i]
+        k, turn, z, view = tl[i]
         for p, (a, e) in zip(parts, actors):
             off = p["offset"] * k
             a.SetPosition(*off)
             e.SetPosition(*off)
-        dist = d_near + (d_far - d_near) * z
-        focal = focal_at(z)
+        f_wide, d_wide = wide[view]
+        dist = d_near + (d_wide - d_near) * z
+        focal = c0 + (f_wide - c0) * z
         cam.SetPosition(*camera_at(focal, turn, dist))
         cam.SetFocalPoint(*focal)
         cam.SetViewUp(0, 0, 1)
@@ -246,10 +276,10 @@ def main():
 
 
 def encode(args, frames_dir, H):
-    mp4 = OUT / f"300tdi explode {H}p{args.fps}.mp4"
+    mp4 = OUT / f"{args.name} {H}p{args.fps}.mp4"
     subprocess.run([FFMPEG, "-y", "-v", "error", "-framerate", str(args.fps), "-i", str(frames_dir / "f%05d.png"),
                     "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(mp4)], check=True)
-    gif = OUT / "300tdi explode.gif"
+    gif = OUT / f"{args.name}.gif"
     flt = (f"fps={args.gif_fps},scale={args.gif_width}:-1:flags=lanczos,split[a][b];"
            f"[a]palettegen=max_colors=256:stats_mode=full[p];[b][p]paletteuse=dither=sierra2_4a")
     subprocess.run([FFMPEG, "-y", "-v", "error", "-framerate", str(args.fps), "-i", str(frames_dir / "f%05d.png"),

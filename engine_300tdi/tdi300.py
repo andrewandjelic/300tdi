@@ -419,3 +419,20 @@ DIPSTICK_SCREW = (207.0, 153.0, 84.0)   # [P+E] the bracket's M8 x 16 screw [C]:
 DIPSTICK_TOP = ((220.0, 142.0, 250.0), (222.0, 146.0, 365.0))   # [P] the tube's last bend and its top end (X, Y, height): behind the water pump housing, beside the head's front end
 DIPSTICK_TIP = -180.0                   # [E] height of the stick's tip: in the sump's well, 32 below the shallow floor
 DIPSTICK_MARKS = (-132.0, -142.0)       # [E] full and add-oil marks on the stick: the oil 16 and 6 mm over the shallow floor
+
+
+
+# ---- ancillary belt drive (crank train v5, cooling v2, ancillaries v1) -----------------------------
+# The pulleys stay where section 7 put them (WATER_PUMP, BELT_TENSIONER_PAD, PAS_PUMP, ALTERNATOR_AT,
+# FAN_AXIS). The catalogue's belt drawing ST3468, scaled so its belt is 1580 mm, puts the injection
+# pump's gear 314 mm from the crank (the model has 319), so the drawing is to scale, and it agrees
+# with those places to within 20 mm. The drawing also shows the route: the power steering pump is
+# driven by the belt's flat back (its pulley ERR3733 is smooth in sellers' photos), like the
+# tensioner's pulley; every other pulley has grooves.
+CRANK_PULLEY_OD = 164.0                 # [C] ERR2220 as IJS 17-1227: 164 across, 38 bore, 7 grooves
+AUX_PULLEYS = {"water pump": 128.0, "fan": 151.0, "power steering": 124.0, "tensioner": 76.0, "alternator": 49.0}   # [P+C] outside diameters: fan as section 7 (the drawing agrees); water pump and power steering between the photo and the drawing, no bigger than their 13 cm boxes; tensioner as the drawing; alternator [C] (STC3202, the later 49 mm pulley)
+TENSIONER_ARM = (72.0, 20.6)            # [P] the automatic tensioner's arm, pivot to pulley: length, direction as drawn (degrees from +Y toward +Z); ancillaries v1 turns it to where the belt is its catalogue length
+AUX_BELT = (7, 3.56, 1580.0)            # [C] ERR5911 = Dayco 7PK1580: ribs, rib pitch, effective length (ERR3287, 1595 mm, goes with the early 61 mm alternator pulley)
+AUX_BELT_CORD = (1.0, 2.0)              # [E] the belt's cord line (where its length is measured) beyond a grooved pulley's outside, beyond a smooth pulley the belt's back runs on
+AUX_BELT_X1 = CRANK_FRONT_X + 36.0      # [E] front edge of the belt: 2 mm behind the front of the crank pulley's rim, so the ribs are at the rim's front (the damper ring behind them): the water pump's long bolts fix how far forward its pulley can be
+AUX_BELT_X0 = AUX_BELT_X1 - AUX_BELT[0] * AUX_BELT[1]

@@ -215,12 +215,12 @@
 7,cooling,coolant-pump,2,ERR3284,,"Gasket, coolant pump",1,,modelled,coolant pump gasket,1 of 1,
 7,cooling,coolant-pump,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",5,,modelled,coolant pump bolt ?,5 of 5,
 7,cooling,coolant-pump,4,PEP102841,PEP102840,"Pipe assembly, engine coolant",1,from VIN 3A653065 (2003),"modelled, to check",bypass pipe stub 1,1 of 1,"drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's ""pipe assembly"" has the same number as the one at the thermostat housing and may be one longer pipe"
-7,cooling,coolant-pump,5,ERR3736,,Water pump housing,1,,"modelled, to check",coolant pump housing,1 of 1,"shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate"
+7,cooling,coolant-pump,5,ERR3736,,Water pump housing,1,,"modelled, to check",coolant pump housing,1 of 1,"shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate"
 7,cooling,coolant-pump,6,FC108247,,"Bolt, M8 x 120, flanged",3,,modelled,coolant pump long bolt ?,3 of 3,"through the pump's arm, the housing and the P gasket into the block"
 7,cooling,coolant-pump,7,ERR5259,,"Bracket, coolant hose",1,,missing,,,"hose bracket: not drawn, nothing shows where it sits"
-10,ancillaries and mounts,coolant-pump,8,TE110151,,"Stud, M10 x 75",1,,to do,,,the tensioner's stud: with the ancillary belt in section 10
-10,ancillaries and mounts,coolant-pump,9,ERR4708,,"Tensioner, automatic, ancillary drive",1,,to do,,,ancillary belt tensioner: section 10 (its pad on the pump housing is drawn)
-10,ancillaries and mounts,coolant-pump,10,FN110047L,,"Nut, M10, flanged",1,,to do,,,the tensioner's nut: section 10
+10,ancillaries and mounts,coolant-pump,8,TE110151,,"Stud, M10 x 75",1,,modelled,belt tensioner stud,1 of 1,
+10,ancillaries and mounts,coolant-pump,9,ERR4708,,Ancillary belt tensioner,1,,"modelled, to check",belt tensioner body | belt tensioner arm | belt tensioner pulley | belt tensioner pulley bolt,4 of 4,"drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm"
+10,ancillaries and mounts,coolant-pump,10,FN110047L,,"Nut, M10, flanged",1,,modelled,belt tensioner stud nut,1 of 1,
 7,cooling,coolant-pump,11,PET100790,,P gasket (pump bracket to block),1,,modelled,P gasket,1 of 1,
 7,cooling,coolant-pump,12,ERR5691,,"Stud, M8 x 52",1,,"modelled, to check",pump housing stud,1 of 1,drawn at the lower end of the P gasket's leg; where it really sits is an estimate
 7,cooling,coolant-pump,13,FC108137,,"Bolt, M8 x 65, flanged",1,,"modelled, to check",pump housing bolt,1 of 1,where it sits is an estimate
@@ -234,7 +234,7 @@
 7,cooling,cooling-fan-belt,2,ERR2266,,"Viscous coupling, fan",1,,"modelled, to check",viscous coupling,1 of 1,"sizes are estimates; its nut is drawn M20, the real one is bigger"
 7,cooling,cooling-fan-belt,3,ERR3735,,"Pulley, viscous fan",1,,modelled,fan pulley,1 of 1,
 7,cooling,cooling-fan-belt,4,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",4,,modelled,fan pulley bolt ?,4 of 4,
-10,ancillaries and mounts,cooling-fan-belt,5,ERR3287 / ERR5911 / HYM1174 / HYM895,,"Ancillary drive belt, 1595 mm (61 mm alternator pulley)",1,ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164,to do,,,"the ancillary belt: section 10, with the alternator and the power steering pump it also runs round"
+10,ancillaries and mounts,cooling-fan-belt,5,ERR3287 / ERR5911 / HYM1174 / HYM895,,"Ancillary drive belt, 7PK1580",1,ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164,"modelled, to check",ancillary belt,1 of 1,the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165)
 7,cooling,cooling-fan-belt,6,SH108161L / SS108161L,,"Bolt, M8 x 16, hexagon",4,,modelled,fan bolt ?,4 of 4,drawn as hexagon bolts (the catalogue also lists socket screws)
 7,cooling,thermostat-housing,1,ERR3479 / ERR5098,,Thermostat housing,1,ERR5098: with air conditioning,"modelled, to check",thermostat housing,1 of 1,the version without air conditioning; its shape beyond the catalogue's drawing and its place on the head's front end are estimates
 7,cooling,thermostat-housing,2,ERR3291,,"Thermostat, 88 degrees",1,,modelled,thermostat,1 of 1,
@@ -357,20 +357,20 @@
 10,ancillaries and mounts,starter-motor,10,FN110046,FN110047,"Nut, M10, flanged",1,,to do,,,
 10,ancillaries and mounts,starter-motor,11,FS110306,FS110301L,"Bolt, M10 x 30, flanged",2,,to do,,,
 10,ancillaries and mounts,starter-motor,12,FN108046,FN108047L,"Nut, M8, flanged",1,,to do,,,
-10,ancillaries and mounts,alternator,1,AMR3412E / AMR4249 / AMR4249E,AMR3412,"Alternator, A127 65 amp, exchange",1,AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996),to do,,,
-10,ancillaries and mounts,alternator,2,FB108251,,"Bolt, M8 x 125, flanged",1,,to do,,,
-10,ancillaries and mounts,alternator,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",1,,to do,,,
-10,ancillaries and mounts,alternator,4,FX108046,FX108047L,"Nut, M8, flanged",1,,to do,,,
-10,ancillaries and mounts,alternator,5,ERR4859,,"Heatshield, alternator",1,,to do,,,
-10,ancillaries and mounts,alternator,6,AMR2217,,"Nut and washer set, M5",3,,to do,,,
-10,ancillaries and mounts,alternator,7,FN105041L / FN105047L,,"Nut, M5, flanged, D terminal",1,,to do,,,
-10,ancillaries and mounts,alternator,900,STC1796 / STC3202,,"Alternator pulley, 61 mm",1,STC1796: to VIN MA969102 (1995); STC3202: from VIN TA969103 (1996),to do,,,
-10,ancillaries and mounts,power-steering-pump,1,ANR2157 / ANR2157E,,Power steering pump,1,,to do,,,
-10,ancillaries and mounts,power-steering-pump,2,ERR2228,,"Bracket, power steering pump",1,,to do,,,
-10,ancillaries and mounts,power-steering-pump,3,FS108161L,,"Screw, M8 x 16, flanged",3,,to do,,,
-10,ancillaries and mounts,power-steering-pump,4,FS108207L,,"Bolt, M8 x 20, flanged",4,,to do,,,
-10,ancillaries and mounts,power-steering-pump,5,ERR3733,,"Pulley, power steering pump",1,,to do,,,
-10,ancillaries and mounts,power-steering-pump,6,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",3,,to do,,,
+10,ancillaries and mounts,alternator,1,AMR3412E / AMR4249 / AMR4249E,AMR3412,"Alternator, Lucas A127",1,AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996),"modelled, to check",alternator stator | alternator drive end bracket | alternator slip ring end bracket | alternator fan | alternator shaft | alternator output stud | alternator pulley nut,7 of 7,drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing
+10,ancillaries and mounts,alternator,2,FB108251,,"Bolt, M8 x 125, flanged",1,,modelled,alternator bolt,1 of 1,the long bolt through both feet into the pump housing's boss
+10,ancillaries and mounts,alternator,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",1,,missing,,,"the second fixing (M8 x 30): not drawn, where it goes is not known"
+10,ancillaries and mounts,alternator,4,FX108046,FX108047L,"Nut, M8, flanged",1,,modelled,alternator bolt nut,1 of 1,
+10,ancillaries and mounts,alternator,5,ERR4859,,"Heatshield, alternator",1,,"modelled, to check",alternator heat shield,1 of 1,where it sits is a guess
+10,ancillaries and mounts,alternator,6,AMR2217,,"Nut and washer set, M5",3,,missing,,,terminal nuts and washers: not drawn
+10,ancillaries and mounts,alternator,7,FN105041L / FN105047L,,"Nut, M5, flanged, D terminal",1,,missing,,,terminal nut: not drawn
+10,ancillaries and mounts,alternator,900,STC1796 / STC3202,,"Alternator pulley, 61 mm",1,STC1796: to VIN MA969102 (1995); STC3202: from VIN TA969103 (1996),modelled,alternator pulley,1 of 1,"the later 49 mm pulley, which goes with the 1580 mm belt"
+10,ancillaries and mounts,power-steering-pump,1,ANR2157 / ANR2157E,,Power steering pump,1,,"modelled, to check",power steering pump | power steering pump shaft | power steering outlet union,3 of 3,"drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing"
+10,ancillaries and mounts,power-steering-pump,2,ERR2228,,"Bracket, power steering pump",1,,"modelled, to check",power steering pump bracket,1 of 1,shape is an estimate
+10,ancillaries and mounts,power-steering-pump,3,FS108161L,,"Screw, M8 x 16, flanged",3,,modelled,power steering pump bolt ?,3 of 3,
+10,ancillaries and mounts,power-steering-pump,4,FS108207L,,"Bolt, M8 x 20, flanged",4,,partly (3 of 4),power steering bracket bolt ?,3 of 4,"three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check"
+10,ancillaries and mounts,power-steering-pump,5,ERR3733,,"Pulley, power steering pump",1,,modelled,power steering pump pulley,1 of 1,a smooth pressed-steel cup: the belt's back drives it
+10,ancillaries and mounts,power-steering-pump,6,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",3,,modelled,power steering pulley bolt ?,3 of 3,
 10,ancillaries and mounts,air-conditioning-compressor,1,BTR8505 / JPB101200,,Air conditioning compressor,1,BTR8505: to VIN WA159806 (1998); JPB101200: from VIN XA159807 (1999),outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
 10,ancillaries and mounts,air-conditioning-compressor,2,ERR2215,,"Belt, air conditioning compressor",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
 10,ancillaries and mounts,air-conditioning-compressor,3,TE108221,,"Stud, M8 x 120",3,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
