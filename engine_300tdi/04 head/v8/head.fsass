@@ -1,0 +1,2357 @@
+{
+ "name": "300Tdi cylinder head v8",
+ "parts": [
+  {
+   "path": "engine_300tdi/04 head/v8/cylinder head.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/exhaust seat insert 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/exhaust seat insert 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/exhaust seat insert 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/exhaust seat insert 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/front lifting bracket bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/front lifting bracket bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/front lifting bracket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c3c7cc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug cable.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1f2123",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug lock washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug lock washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug lock washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug lock washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug nut 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/glow plug washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 10.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 11.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 12.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 13.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 14.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 15.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 16.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 17.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 18.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head bolt 9.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head core plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/head rear core plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector body 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector body 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector body 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector body 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp nut 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp stud 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp stud 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp stud 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector clamp stud 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector edge filter 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector edge filter 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector edge filter 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector edge filter 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector guide piece 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector guide piece 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector guide piece 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector guide piece 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector intermediate disc 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector intermediate disc 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector intermediate disc 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector intermediate disc 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector lower spring 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector lower spring 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector lower spring 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector lower spring 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector needle 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector needle 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector needle 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector needle 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector nozzle nut 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector pressure pin 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector pressure pin 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector pressure pin 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector pressure pin 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector roll pin 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector roll pin 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector roll pin 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector roll pin 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector shim 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector shim 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector shim 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector shim 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector stop sleeve 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector stop sleeve 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector stop sleeve 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector stop sleeve 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector upper spring 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector upper spring 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector upper spring 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector upper spring 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/injector washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/inlet seat insert 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/inlet seat insert 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/inlet seat insert 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/inlet seat insert 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/manifold stud 9.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/oil filler cap.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#f2c11a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rear lifting bracket bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rear lifting bracket bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rear lifting bracket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9c08a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover bolt washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1f2123",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/rocker cover.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#a9adb2",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/04 head/v8/valve guide 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  }
+ ]
+}

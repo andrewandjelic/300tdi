@@ -145,12 +145,12 @@ cylinder-head;14;;;glow plug nut ?;4;;
 cylinder-head;15;;;glow plug washer ?;4;;
 cylinder-head;16;;;glow plug lock washer ?;4;;drawn as a second plain washer
 cylinder-head;17;;;glow plug ?;4;;
-cylinder-head;18;10;;;;;
-cylinder-head;19;10;;;;;
+cylinder-head;18;;check;rear lifting bracket;1;Rear lifting bracket;a zinc plate with an oval eye on the head's rear face, pump side, placed from the photo check of 2026-12-10 (eye within about 3 mm in two photos); where its two bolts sit is an estimate
+cylinder-head;19;;;rear lifting bracket bolt ?;2;;
 cylinder-head;20;10;;;;;
 cylinder-head;21;10;;;;;
 cylinder-head;22;10;;;;;
-cylinder-head;23;;check;front lifting bracket;1;Front lifting bracket;a bent zinc plate with the lifting eye on the head's front face, shaped from the owner's reference photo of a crated engine; where its two bolts sit is an estimate
+cylinder-head;23;;check;front lifting bracket;1;Front lifting bracket;a bent zinc plate with the lifting eye on the head's front face, shaped from the owner's reference photo of a crated engine; v8: stands nearly upright with an oval eye, from the photo check of 2026-12-10; where its two bolts sit is an estimate
 cylinder-head;24;;;front lifting bracket bolt ?;2;;
 cylinder-head;25;7;;;;;the coolant pipe adaptor: not drawn, nothing shows where on the head it goes
 cylinder-head;26;;;injector clamp stud ?;4;;
@@ -237,7 +237,7 @@ sump;1;;;sump;1;;depths estimated; the deep well is at the rear (the catalogue's
 sump;2;;;sump drain plug;1;;where on the well it sits is a guess
 sump;3;;;sump drain plug washer;1;;
 sump;4;;check;oil dipstick blade|oil dipstick cap|oil dipstick handle;3;;drawn as its yellow handle, rubber cap and stick (oil system v3); the stick's run inside the engine, its length and the marks are estimates
-sump;5;;check;oil dipstick tube;1;;from the owner's two photos (2026-12-08): into the round boss low on the manifold side's skirt (block v12), up past the alternator to a bracket screwed to the block, then up behind the water pump housing; that the boss is the one in the photo is a reading (a bracket hides it), the bends are estimates
+sump;5;;check;oil dipstick tube;1;;from the owner's two photos (2026-12-08): into the round boss low on the manifold side's skirt (block v12), up past the alternator to a bracket screwed to the block, then up behind the water pump housing; oil v5: top end 40 mm higher and 15 mm inboard, from the photo check of 2026-12-10; that the boss is the one in the photo is a reading (a bracket hides it), the bends are estimates
 sump;6;;;oil dipstick tube O-ring;1;;
 sump;7;;;oil dipstick tube screw;1;;the dipstick tube's bracket screw, into a boss on the block (block v12)
 sump;8;;;sump screw *;22;;
@@ -264,7 +264,7 @@ injection-pump;9;;duplicate;;;;second listing of ref 4
 thermostat-housing;900;;duplicate;;;;second listing of ref 1
 
 # ---- 9 manifolds and turbo ----------------------------------------------------------------------
-manifolds;1;;check;inlet manifold;1;Inlet manifold;a finned sand-cast box outboard of the head, rounded at its edges, its front end narrowing in a tapered neck to the round intake spigot; on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom; drawn from seller photos of ERR3481 and photos of whole engines, sizes +/- 8
+manifolds;1;;check;inlet manifold;1;Inlet manifold;a finned sand-cast box outboard of the head, rounded at both ends and along its edges, with a short round intake spigot out of the lower front end; on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom; from seller photos of ERR3481 and whole engines, corrected by the photo check of 2026-12-10, +/- 8; on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom; drawn from seller photos of ERR3481 and photos of whole engines, sizes +/- 8
 manifolds;2;;;inlet manifold drain plug;1;Drain plug in the inlet manifold's rear end;
 manifolds;3;;;inlet manifold core plug;1;Core plug in the inlet manifold's rear end;
 manifolds;4;;;inlet manifold drain plug washer;1;Copper washer under the drain plug;
@@ -303,7 +303,7 @@ turbocharger;18;;variant;;;;EGR: blanked off on the owner's engine
 turbocharger;19;;;EGR blanking plate screw ?;2;;
 engine-breather;6;;check;crankcase breather hose;1;Crankcase breather hose;from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short
 engine-breather;7;;;crankcase breather hose clip ?;2;;
-engine-breather;8;;check;breather cyclone;1;Oil separator (breather cyclone);black plastic canister beside the rocker cover on the pump side, sized and placed from the owner's reference photos (right to about 10 mm); its outlet stub is drawn about 15 mm lower than the photos show, to clear injector pipe 2; how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen
+engine-breather;8;;check;breather cyclone|breather cyclone outlet;2;Oil separator (breather cyclone);black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed by the photo check of 2026-12-10 (about 10 mm); how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen
 engine-breather;9;;check;breather cyclone bolt;1;;through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen
 engine-breather;10;;check;breather drain hose;1;Drain hose from the cyclone;down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate
 engine-breather;11;;;breather drain hose clip ?;2;;
@@ -316,7 +316,7 @@ coolant-pump;1;;;coolant pump|coolant pump rotor;2;Water pump;drawn as two parts
 coolant-pump;2;;;coolant pump gasket;1;;
 coolant-pump;3;;;coolant pump bolt ?;5;;
 coolant-pump;4;;check;bypass pipe stub 1;1;;drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which
-coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate
+coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the alternator's lug and the fan pulley sit was measured on the owner's photos 8 and 9 (photo check 2026-12-10, cooling v4); the steering pump's frame is held low by the block's water port (photo 9 has it about 35 mm higher); the belt comes out 1580 mm; positions along the engine are estimates
 coolant-pump;6;;;coolant pump long bolt ?;3;;through the pump's arm, the housing and the P gasket into the block
 coolant-pump;7;;;;;;hose bracket: not drawn, nothing shows where it sits
 coolant-pump;8;10;;belt tensioner stud;1;;
@@ -340,8 +340,8 @@ cooling-fan-belt;6;;;fan bolt ?;4;;drawn as hexagon bolts (the catalogue also li
 thermostat-housing;1;;check;thermostat housing;1;;the version without air conditioning; its shape beyond the catalogue's drawing and its place on the head's front end are estimates
 thermostat-housing;2;;;thermostat;1;;
 thermostat-housing;3;;;thermostat housing plug O-ring;1;;
-thermostat-housing;4;;;thermostat housing plug;1;;drawn as a hexagon plug
-thermostat-housing;5;;check;bypass pipe stub 2;1;;as coolant-pump 4; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which
+thermostat-housing;4;;;thermostat housing plug;1;;the owner's black hexagon plug (Mahker engines: brass, slotted); placed by the photo check of 2026-12-10
+thermostat-housing;5;;check;bypass pipe stub 2;1;;as coolant-pump 4; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v4 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which
 thermostat-housing;6;;;thermostat elbow;1;;the version without air conditioning
 thermostat-housing;7;;;thermostat elbow bolt ?;2;;
 thermostat-housing;8;;;thermostat housing gasket;1;;
@@ -353,7 +353,7 @@ thermostat-housing;901;;variant;;;;the fan switch of cars with air conditioning
 fuel-pump;1;;;fuel lift pump|lift pump spacer;2;Fuel lift pump with its insulating block;the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes
 fuel-pump;2;;check;lift pump gasket ?;2;;the drawing shows a gasket each side of the insulating block, the list has one
 fuel-pump;3;;;lift pump bolt ?;2;;
-injection-pump;1;;check;injection pump|injection pump hub|pump hub nut|pump governor cover*|pump compensator *|pump throttle *|pump full load screw*|pump idle screw*|pump max speed screw*|pump timing cover *|pump delivery valve ?|pump rear plate|pump nameplate;53;Fuel injection pump (Bosch VE) with its drive hub and nut;drawn as the pump without EGR (fuel v2): the governor cover, the boost compensator (diaphragm, spring, star wheel, cone pin, guide pin, reverse lever) and the throttle linkage part by part, after Bosch's sectional drawing and photos of a genuine ERR4419; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. Sizes inside the outline, the unions and the plate on its block side are estimates. How far forward it sits and how far it leans (33 degrees) come from one photo and the three studs
+injection-pump;1;;check;injection pump|injection pump hub|pump hub nut|pump governor cover*|pump compensator *|pump throttle *|pump full load screw*|pump idle screw*|pump max speed screw*|pump timing cover *|pump delivery valve ?|pump rear plate|pump nameplate;53;Fuel injection pump (Bosch VE) with its drive hub and nut;drawn as the pump without EGR (fuel v2): the governor cover, the boost compensator (diaphragm, spring, star wheel, cone pin, guide pin, reverse lever) and the throttle linkage part by part, after Bosch's sectional drawing and photos of a genuine ERR4419; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. Sizes inside the outline, the unions and the plate on its block side are estimates. How far forward it sits comes from one photo and the three studs (the photo check of 2026-12-10 suggests about 25 mm further forward: not changed, waiting on a measurement); how far it leans (41 degrees: 33 from the studs and one photo, turned 8 more after the photo check of 2026-12-10, with the governor cover 20 mm taller)
 injection-pump;2;;variant;;;;EGR control: blanked off on the owner's engine (to ask: is the switch still on his pump?)
 injection-pump;3;;unclear;;;;a banjo bolt drawn with the pump itself: which union it is, is not settled (the boost pipe's on the compensator, perhaps: section 9)
 injection-pump;4;;variant;;;;EGR control: blanked off on the owner's engine (to ask: is the potentiometer still on his pump?)
@@ -382,15 +382,15 @@ injectors-pipes;11;;check;pipe clip [12];2;;folded steel strap round two pipes w
 injectors-pipes;12;;check;pipe clip [34];2;;folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
 
 # ---- 10 ancillaries and mounts (alternator, power steering pump, belt and tensioner so far) ---------------------
-alternator;1;;check;alternator stator|alternator drive end bracket|alternator slip ring end bracket|alternator fan|alternator shaft|alternator output stud|alternator pulley nut|alternator rotor and windings|alternator rear cover|alternator through bolt ?;13;Alternator;drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is the catalogue's belt drawing (in the owner's photo it hangs from an arm above it: see the notes)
-alternator;2;;;alternator bolt;1;;the long bolt through both feet into the pump housing's boss
+alternator;1;;check;alternator stator|alternator drive end bracket|alternator slip ring end bracket|alternator fan|alternator shaft|alternator output stud|alternator pulley nut|alternator rotor and windings|alternator rear cover|alternator through bolt ?;13;Alternator;drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is from the owner's belt-drive photos (photo check 2026-12-10); it hangs from the pump housing's lug, as in his photo 10
+alternator;2;;;alternator bolt;1;;the long bolt through the two top ears and the pump housing's lug between them; nut at the back
 alternator;3;;;;;;the second fixing (M8 x 30): not drawn, where it goes is not known
 alternator;4;;;alternator bolt nut;1;;
-alternator;5;;check;alternator heat shield;1;;where it sits is a guess
+alternator;5;;check;alternator heat shield;1;;over the outboard top quarter; where it sits is a guess
 alternator;6;;;;;;terminal nuts and washers: not drawn
 alternator;7;;;;;;terminal nut: not drawn
 alternator;900;;;alternator pulley;1;;the later 49 mm pulley, which goes with the 1580 mm belt
-power-steering-pump;1;;check;power steering pump|power steering pump shaft|power steering outlet union;3;Power steering pump;drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing
+power-steering-pump;1;;check;power steering pump|power steering pump shaft|power steering outlet union;3;Power steering pump;drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing; photo 8 of the owner's engine agrees with where it sits, his photo 9 has it about 35 mm higher; the block's water port is in the way of raising it
 power-steering-pump;2;;check;power steering pump bracket;1;;shape is an estimate
 power-steering-pump;3;;;power steering pump bolt ?;3;;
 power-steering-pump;4;;;power steering bracket bolt ?;;;three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check

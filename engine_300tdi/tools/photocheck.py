@@ -5,7 +5,9 @@
     python tools/photocheck.py overlay <photo> [options]      the model's part outlines over the photo, and a score per part
     python tools/photocheck.py locate <photoA> u,v <photoB> u,v   where two lines of sight cross: a point seen in two photos
 
-A photo is "registered" once, in reference/photos/registry.json (reference/ is never published):
+A photo is "registered" once, in reference/photos/registry.json or in any file in reference/photos/registry.d/
+(reference/ is never published; several people or sessions registering photos at once each keep their own file there,
+and saving a photo's camera rewrites only the file that photo is in):
 
     "turbo going on": {
       "file": "turbo going on.webp",                 the photo, beside the registry
@@ -22,7 +24,9 @@ A photo is "registered" once, in reference/photos/registry.json (reference/ is n
 Coordinates are the model's own (mm, Z up from the print bed, as the STL files). Pixels are the photo's, from its top
 left corner; pick them with photogrid.py.
 
-fit     Never assume the camera was level or square to the engine: hand-held photos are always tilted and twisted, so all six
+fit     --lens-search tries 35 mm equivalent lenses from 16 to 70 mm and keeps the one that fits best; it says when the points
+        cannot tell (all on one face). Photos sent through a chat lose their lens data, so most need it.
+        Never assume the camera was level or square to the engine: hand-held photos are always tilted and twisted, so all six
         of the camera's position and direction numbers are solved. A pinhole camera, square pixels, the middle of the picture as the principal point, no lens distortion. With
         points on one flat face the focal length cannot be found from the photo, so it is taken from the lens data and the
         fit is repeated 15 % shorter and longer to show how much the answer depends on it. Each point is also left out in
@@ -61,18 +65,38 @@ REGISTRY = PHOTOS / "registry.json"
 DEFAULT_LENS = 26.0          # a phone's main camera, 35 mm equivalent
 
 
+REGISTRY_DIR = PHOTOS / "registry.d"
+
+
+def _registry_files():
+    return ([REGISTRY] if REGISTRY.is_file() else []) + sorted(REGISTRY_DIR.glob("*.json"))
+
+
 def registry():
-    return json.loads(REGISTRY.read_text(encoding="utf-8")) if REGISTRY.is_file() else {}
+    """Every registered photo, from registry.json and registry.d/*.json; each entry remembers its file (key '_file')."""
+    reg = {}
+    for f in _registry_files():
+        for key, e in json.loads(f.read_text(encoding="utf-8")).items():
+            if key in reg:
+                sys.exit(f"photo '{key}' is registered twice: in {reg[key]['_file']} and in {f}")
+            e["_file"] = str(f)
+            reg[key] = e
+    return reg
 
 
-def save(reg):
-    PHOTOS.mkdir(parents=True, exist_ok=True)
-    REGISTRY.write_text(json.dumps(reg, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+def save(reg, key):
+    """Write one photo's entry back into its own file, re-reading that file first so other entries in it are kept as they are now."""
+    e = dict(reg[key])
+    path = pathlib.Path(e.pop("_file", REGISTRY))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    held = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    held[key] = e
+    path.write_text(json.dumps(held, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def entry(reg, key):
     if key not in reg:
-        sys.exit(f"no photo called '{key}' in {REGISTRY}; there are: {', '.join(reg) or 'none'}")
+        sys.exit(f"no photo called '{key}' in {REGISTRY} or {REGISTRY_DIR}; there are: {', '.join(reg) or 'none'}")
     return reg[key]
 
 
@@ -161,6 +185,22 @@ def cmd_fit(args):
     if args.lens:
         f35, why = args.lens, "given on the command line"
     to_px = math.hypot(*size) / 43.27
+    if args.lens_search:
+        # the lens that fits the points best; only meaningful when the known points stand off one flat face
+        curve = []
+        for k in np.arange(16.0, 72.0, 2.0):
+            try:
+                curve.append((_fit(e["points"], size, k * to_px)[1], float(k)))
+            except Exception:                           # noqa: BLE001
+                pass
+        if not curve:
+            sys.exit("no camera fits these points at any lens")
+        best = min(curve)
+        print("lens search, rms px by 35 mm equivalent lens: " + ", ".join(f"{k:.0f}: {r:.1f}" for r, k in curve))
+        spread = sorted(r for r, _ in curve)
+        if spread[min(4, len(spread) - 1)] - best[0] < 0.5:
+            print("CAUTION: the fit hardly changes with the lens: the points cannot settle it; the lens found is a guess")
+        f35, why = best[1], f"searched: {best[1]:.0f} mm fits best ({best[0]:.1f} px rms)"
     f = f35 * to_px
     pts = e["points"]
     cam, rms, resid, extra, loose, other = _fit(pts, size, f, runner_up=True)
@@ -206,7 +246,7 @@ def cmd_fit(args):
             pass
     e["camera"] = {"p": [float(v) for v in cam.p], "size": list(size), "rms_px": round(rms, 2), "lens_mm": f35, "lens_from": why,
                    "leave_one_out_px": round(max(worst)[0], 1) if worst else None, "fitted": datetime.date.today().isoformat()}
-    save(reg)
+    save(reg, args.photo)
 
 
 # ---------------------------------------------------------------------------------------------- overlay
@@ -446,6 +486,7 @@ def main():
     p = sub.add_parser("fit")
     p.add_argument("photo")
     p.add_argument("--lens", type=float, help="35 mm equivalent focal length, overriding the photo's data")
+    p.add_argument("--lens-search", action="store_true", help="try lenses from 16 to 70 mm and keep the best fit (needs known points off one flat face)")
     p.set_defaults(go=cmd_fit)
     p = sub.add_parser("overlay")
     p.add_argument("photo")

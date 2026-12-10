@@ -4,19 +4,25 @@
   "rocker-cover;3": "The big yellow cap on the rocker cover's oil filler, where engine oil is topped up. Its eight-lobed rim gives a grip for an oily hand, and an oil can is moulded into its top.",
   "rocker-cover;4": "Three screws that hold the rocker cover down onto the head. Each sits over a rocker shaft pedestal: at the front, in the middle and at the rear.",
   "rocker-cover;5": "Wide dished sealing washers under the three rocker cover screws, so oil cannot seep out round them.",
-  "cylinder-head;23": "The front lifting bracket: a zinc-plated steel plate bolted to the front of the cylinder head beside the thermostat housing. It bends back over the corner of the head and ends in a round eye for a lifting hook. With the rear bracket it is what the engine hangs from when it is lifted in or out.",
-  "cylinder-head;24": "Two flanged M8 bolts that hold the front lifting bracket to the cylinder head."
+  "cylinder-head;23": "The front lifting bracket: a zinc-plated steel plate bolted to the front of the cylinder head beside the thermostat housing. It bends back over the corner of the head and ends in an oval eye for a lifting hook. With the rear bracket it is what the engine hangs from when it is lifted in or out.",
+  "cylinder-head;24": "Two flanged M8 bolts that hold the front lifting bracket to the cylinder head.",
+  "cylinder-head;18": "The rear lifting bracket: a zinc-plated steel plate bolted to the back of the cylinder head on the injection pump side. Its eye stands beside the rear corner of the rocker cover; a hook here and one in the front bracket's eye carry the engine when it is lifted in or out.",
+  "cylinder-head;19": "Two flanged M8 x 25 bolts that hold the rear lifting bracket to the cylinder head."
  },
  "notes": {
   "rocker-cover;1": "Recast in section 4 v7 from two photos: a rebuilt engine in its crate seen from above, and a cover in a Defender. The count and spacing of the ribs, the lands, the lettering and the line of the manifold-side edge are read off those photos; sizes are good to a few millimetres. The lettering is built from plain blocks: the T's bar runs on over the D, as on the casting. In the photos the cover's top reaches about 10 mm further forward of its front fixing than it is drawn here; the head's length was not changed to suit. The breather pipe points outward and slightly down so that its hose passes under the injectors' leak-off line; no photo shows the pipe itself, only the hose leaving the cover sideways. The cyclone port and its bolt boss are placed to suit the cyclone as drawn in section 9, not measured from a casting.",
   "rocker-cover;3": "Its size (85 mm across, 20 mm tall) is read off the same two photos. The oil can on top is a simple outline, and the fine grooves round the foot of the real cap are left off.",
   "rocker-cover;4": "Drawn as M8 hexagon screws, the size the hexagon has in the photos. The catalogue does not give the thread.",
   "cylinder-head;1": "The cast part number HRC2666 and the Land Rover oval stand on the shelf beside the head bolts, where photos show them. The oval is drawn smaller than the real one, and the shelf also carries other small cast marks that are not drawn. Each head bolt on the shelf sits in a round machined spot face, drawn 1 mm deep; the depth is an estimate.",
-  "cylinder-head;23": "Its place and shape are read off one photo from above, which shows the eye over the front manifold-side corner of the head. Where its two bolts sit on the head's front face is an estimate.",
-  "cylinder-head;24": "Their place on the head's front face is an estimate."
+  "cylinder-head;23": "Its place and shape are read off one photo from above, which shows the eye over the front manifold-side corner of the head. Where its two bolts sit on the head's front face is an estimate. Version 8 stands its eye end more upright and makes the eye an oval slot: drawn through the photo's fitted camera, the first version's eye faced too far upward.",
+  "cylinder-head;24": "Their place on the head's front face is an estimate.",
+  "cylinder-head;18": "Placed from the photo check of December 2026: two photos of one rebuilt engine, taken 46 degrees apart and drawn through their fitted cameras, put the eye's middle about 12 mm behind the head and level with the bottom of the rocker cover, within about 8 mm; photos of a second engine agree across the engine. The eye is an oval slot. No photo shows where its two bolts go into the head, so their place on the rear face is an estimate. One of those engines also carries a large flat plate with a rectangular window bolted to this bracket, probably for an engine stand or for transport; it is not part of the engine and is not drawn.",
+  "cylinder-head;19": "Their place on the head's rear face is an estimate."
  },
  "parts": {
-  "front lifting bracket": "A zinc-plated steel plate with a round eye for a lifting hook. It bolts to the front of the cylinder head beside the thermostat housing and bends back over the corner of the head.",
-  "front lifting bracket bolt": "One of the two flanged M8 bolts that hold the front lifting bracket to the cylinder head."
+  "front lifting bracket": "A zinc-plated steel plate with an oval eye for a lifting hook. It bolts to the front of the cylinder head beside the thermostat housing and bends back over the corner of the head.",
+  "front lifting bracket bolt": "One of the two flanged M8 bolts that hold the front lifting bracket to the cylinder head.",
+  "rear lifting bracket": "A zinc-plated steel plate with an oval eye for a lifting hook. Its foot bolts to the back of the cylinder head on the injection pump side, and its eye end leans back beside the rear corner of the rocker cover.",
+  "rear lifting bracket bolt": "One of the two flanged M8 x 25 bolts that hold the rear lifting bracket to the cylinder head."
  }
 }
