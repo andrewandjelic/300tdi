@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "cylinder-block;2": "Where they sit follows the parts catalogue drawing. Their size is an estimate.",
+  "cylinder-block;3": "Three are drawn on the manifold side and one in the front face; where the other two sit is not known. The front hole is drawn smaller than the plug, which still needs checking on a real engine.",
+  "cylinder-block;7": "Drawn as the two bolts of main cap 4, a choice taken from a photo. The workshop manual says the bracket of the oil pick-up pipe bolts into their heads.",
+  "cylinder-block;9": "The catalogue drawing shows both plugs at the front end. Only the one seen in photos is drawn.",
+  "cylinder-block;11": "The catalogue drawing shows both plugs at the rear end. Only one is drawn: the hex plug seen on the side of the block's skirt in photos.",
+  "cylinder-block;13": "The workshop manual only says that two dowels are fitted in the block. Which two head bolts they are drawn round is a choice, not known.",
+  "cylinder-block;14": "Drawn in a groove down each side of the rear main cap. The seal's cross-section is an estimate.",
+  "crankshaft-bearings;7": "Drawn as one solid piece. The real pulley has a rubber damper ring between the hub and the rim.",
+  "crankshaft-bearings;8": "Sellers' photos show a dished ring, and its sizes are estimates. It is drawn on the pulley hub behind the pulley, although the catalogue drawing shows it in front.",
+  "valves-tappets;900": "Eight washers are drawn under the tappet guide bolts. That they are these washers is a guess from the count.",
+  "rockershaft;1": "Eight rockers are drawn, both left-handed and right-handed. Which of the drawn rockers are counted under this part number is only a way of counting them.",
+  "rockershaft;2": "Eight rockers are drawn, both left-handed and right-handed. Which of the drawn rockers are counted under this part number is only a way of counting them.",
+  "rockershaft;4": "Placed between the two rockers of each cylinder, as the catalogue drawing shows. The wire size and coil diameter are estimates.",
+  "rockershaft;8": "Placed at the two end pedestals, as the catalogue drawing shows. Drawn the same as the other six spacers.",
+  "cylinder-head;6": "Placed in the rear end face of the head on a seller's information. Where on that face it sits is a guess.",
+  "cylinder-head;7": "Which two of the eleven stud holes on the manifold face take these smaller studs is reasoned from where the ports lie. It is not known.",
+  "cylinder-head;8": "Seven are drawn, the ones that hold the exhaust manifold. Where the other three go is not known.",
+  "cylinder-head;9": "Four M10 x 117 and four M12 x 100 head bolts are drawn. Which size is this part number and which is ETC8810 is not confirmed.",
+  "cylinder-head;11": "Four M10 x 117 and four M12 x 100 head bolts are drawn. Which size is this part number and which is ETC8808 is not confirmed.",
+  "cylinder-head;12": "One gasket is drawn. The real engine takes one of four thicknesses, chosen by measuring piston height.",
+  "cylinder-head;13": "Drawn as one bare lead with a ring terminal at each of the four plugs. Its route along the head is a guess.",
+  "cylinder-head;16": "Drawn as a plain washer, without the shakeproof teeth.",
+  "injectors-pipes;6": "Each injector is drawn as its twelve separate parts. The outside is from a sharp photo of this injector, the inside layout follows Bosch and VW cut-away drawings of a two-spring holder, and every inside size is an estimate.",
+  "injectors-pipes;13": "Placed under the heel of each injector clamp, as the catalogue drawing shows. Its size is an estimate.",
+  "engine-breather;1": "Drawn over the front opening on the camshaft side of the block. Its shape is from sellers' photos, and its sizes are estimates.",
+  "engine-breather;2": "The cover has six bolt holes. Which three take these bolts is a choice.",
+  "engine-breather;4": "Drawn as a plain plate inside the opening. Its real shape is not known.",
+  "engine-breather;5": "Drawn as the bolt that holds the baffle to the cover, which is an assumption."
+ }
+}

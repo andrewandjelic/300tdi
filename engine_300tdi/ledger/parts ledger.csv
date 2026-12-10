@@ -1,0 +1,394 @@
+﻿section,section name,catalogue diagram,ref,part number,older numbers,name,quantity,applies to,status,model parts,drawn,remark
+1,block,cylinder-block,1,ERR6242,ERR1919,Cylinder block with its five main caps,1,,modelled,cylinder block | main cap ?,6 of 6,
+1,block,cylinder-block,2,501593,,Ring dowel round each main cap bolt,10,,modelled,main cap dowel *,10 of 10,where they sit is from the catalogue's drawing; the size is an estimate
+1,block,cylinder-block,3,ERC4996,,Core plug,6,,partly (4 of 6),core plug ? | block front core plug,4 of 6,three on the manifold side and one in the front face (its hole is drawn 44 mm against the plug's 52: to check on an engine); where the other two sit is not known
+1,block,cylinder-block,4,ETC8442,,"Camshaft bearing, front",1,,modelled,cam bearing 1,1 of 1,
+1,block,cylinder-block,5,90519055,,"Camshaft bearing, rear",3,,modelled,cam bearing [234],3 of 3,
+1,block,cylinder-block,6,ETC8074,,Main cap bolt,8,,modelled,main cap bolt [1-6] | main cap bolt 9 | main cap bolt 10,8 of 8,
+1,block,cylinder-block,7,ERR3419,,Main cap bolt with a tapped head,2,,modelled,main cap bolt [78],2 of 2,the two bolts of main cap 4: the bracket of the oil pick-up pipe bolts into their heads (the manual; which cap is from a photo)
+6,oil system,cylinder-block,8,ERR2767,,"Jet, camshaft oil",1,,missing,,,"an oil jet for the camshaft, somewhere in the block: where is not known"
+1,block,cylinder-block,9,247127,,"Plug, cylinder block oil way",2,,partly (1 of 2),front gallery plug 1,1 of 2,the drawing shows both at the front end; the one seen in photos is drawn
+10,ancillaries and mounts,cylinder-block,10,FRC2482,,"Ring dowel, 15.0 mm",2,,to do,,,on the rear face (the drawing): they locate the flywheel housing and come with it
+1,block,cylinder-block,11,ETC4922,,"Plug, gallery pipe",2,,partly (1 of 2),gallery plug,1 of 2,"the drawing shows them at the rear end; one is drawn, the hex plug seen on the skirt in photos"
+1,block,cylinder-block,12,ERR5034,,"Plug, camshaft blanking",3,,missing,,,"a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as ""jacket plug"""
+1,block,cylinder-block,13,ETC8352,,"Ring dowel, head to block",2,,"modelled, to check",head dowel ?,2 of 2,which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
+1,block,cylinder-block,14,ERR913,,Side seal of the rear main cap (T seal),2,,modelled,T seal ?,2 of 2,in a groove down each side of the rear cap; its section is an estimate
+1,block,cylinder-block,15,ERR4179 / LUF100430,ERR6818,Crankshaft rear oil seal with its housing,1,ERR4179: to engine 16L39342A; LUF100430: from VIN WA138480 (1998),modelled,rear oil seal | rear oil seal housing,2 of 2,
+1,block,cylinder-block,16,ERR6811,ERR4861,"Gasket, rear oil seal housing",1,from engine 16L39343A,modelled,rear oil seal housing gasket,1 of 1,
+1,block,cylinder-block,17,FS108256,FS108257L,"Bolt, rear oil seal housing",5,,modelled,seal housing bolt ?,5 of 5,
+2,crank and pistons,crankshaft-bearings,1,ERR2112 / LEF500040 / LR018701,,Crankshaft,1,ERR2112: to VIN 6A764257 (2006); LEF500040: from VIN 6A764257 (2006); LR018701: from VIN 6A764257 (2006),modelled,crankshaft,1 of 1,
+2,crank and pistons,crankshaft-bearings,2,LFB500050,8566L,Spigot bush in the crankshaft,1,from VIN 6A764257 (2006),modelled,spigot bush,1 of 1,
+2,crank and pistons,crankshaft-bearings,3,ERR5215,ERR3987,"Key, crankshaft",2,,modelled,crank key ?,2 of 2,
+2,crank and pistons,crankshaft-bearings,4,ERR1630,,"Dowel, flywheel to crankshaft",1,,modelled,flywheel dowel,1 of 1,
+2,crank and pistons,crankshaft-bearings,5,RTC478310 / STC3395,RTC4783,"Main bearing shells, set of ten halves",1,,modelled,main shell *,10 of 10,
+2,crank and pistons,crankshaft-bearings,6,538131 / 538132 / RTC2825,,"Crankshaft thrust washers, pair, 0.0025 in oversize",as required,,modelled,thrust washer ?,2 of 2,
+2,crank and pistons,crankshaft-bearings,7,ERR2220,,Crankshaft pulley with torsional vibration damper,1,,modelled,crank pulley,1 of 1,drawn as one piece; the real one has a rubber damper ring between hub and rim
+2,crank and pistons,crankshaft-bearings,8,ERR2100,,"Mud flinger, crankshaft pulley",1,,"modelled, to check",mud flinger,1 of 1,"sellers' photos show a dished ring; drawn on the pulley hub behind the pulley, over the cover's seal boss (the catalogue draws it in front); sizes estimated"
+5,timing case,crankshaft-bearings,9,LHH100660,ERR4707,Crankshaft timing gear,1,from VIN VA117354 (1997),modelled,crankshaft gear,1 of 1,
+5,timing case,crankshaft-bearings,10,ERR4710,,O ring behind the crankshaft timing gear,1,,modelled,crank gear O-ring,1 of 1,
+2,crank and pistons,crankshaft-bearings,11,ERR5087,,"Bolt, crankshaft pulley",1,,modelled,pulley bolt,1 of 1,
+2,crank and pistons,crankshaft-bearings,12,ERR1564,,"Washer, crankshaft pulley",1,,modelled,pulley washer,1 of 1,
+2,crank and pistons,piston-connecting-rod-bearings,1,ERR2410 / STC298210 / STC298220,,"Piston, standard",4,,modelled,piston cyl ?,4 of 4,
+2,crank and pistons,piston-connecting-rod-bearings,2,STC958,,"Piston rings, three per piston",4,,modelled,top ring cyl ? | second ring cyl ? | oil ring cyl ?,12 of 12,
+2,crank and pistons,piston-connecting-rod-bearings,3,ERR703,,Gudgeon pin,4,,modelled,gudgeon pin cyl ?,4 of 4,
+2,crank and pistons,piston-connecting-rod-bearings,4,266945,,"Circlip, piston",8,,modelled,circlip ? cyl ?,8 of 8,
+2,crank and pistons,piston-connecting-rod-bearings,5,LR007414 / LR007891,ERR2418,Connecting rod with its cap,4,LR007414: from engine 16L07959C; LR007891: from engine 16L07959C,modelled,con rod cyl ? | con rod cap cyl ?,8 of 8,
+2,crank and pistons,piston-connecting-rod-bearings,6,ERR2419,,"Bush, connecting rod small end",4,,modelled,small-end bush cyl ?,4 of 4,
+2,crank and pistons,piston-connecting-rod-bearings,7,ETC7357,,"Bolt, connecting rod",8,to engine 16L07958C,modelled,big-end bolt ? cyl ?,8 of 8,
+2,crank and pistons,piston-connecting-rod-bearings,8,ETC8191,,"Nut, connecting rod",8,to engine 16L07958C,modelled,big-end nut ? cyl ?,8 of 8,
+2,crank and pistons,piston-connecting-rod-bearings,9,LR007416 / LR007417 / RTC2993 / RTC299310,,"Big end bearing shells, set of eight halves",1,LR007416: from engine 16L07959C; LR007417: from VIN 6A718588 (2006); RTC2993: to engine 16L07958C; RTC299310: to engine 16L07958C,modelled,big-end shell * cyl ?,8 of 8,
+2,crank and pistons,piston-connecting-rod-bearings,10,LR007414,,"Connecting rod, fracture split",4,from engine 16L07959C,duplicate,,,"the later fracture-split rod, same place as ref 5"
+10,ancillaries and mounts,flywheel-clutch,1,ERR4723,,Flywheel housing,1,,to do,,,
+10,ancillaries and mounts,flywheel-clutch,2,TE110061L,,"Stud, M10 x 30",9,,to do,,,in the flywheel housing
+10,ancillaries and mounts,flywheel-clutch,3,TE110051L,TE110051,"Stud, M10 x 25",1,,to do,,,in the flywheel housing
+10,ancillaries and mounts,flywheel-clutch,4,UYP500090,ERC7295,Wading plug,1,,to do,,,in the flywheel housing
+10,ancillaries and mounts,flywheel-clutch,5,FS110306,FS110301L,"Bolt, M10 x 30, flanged",6,,to do,,,flywheel housing to block
+10,ancillaries and mounts,flywheel-clutch,6,FB110071L,,"Bolt, M10 x 35, flanged",6,,to do,,,flywheel housing to block
+10,ancillaries and mounts,flywheel-clutch,7,WA110061L,,"Washer, M10, flat",2,,to do,,,
+10,ancillaries and mounts,flywheel-clutch,8,ERC9404,,Harness bracket,2,,to do,,,
+2,crank and pistons,flywheel-clutch,9,ERR4908 / ERR719,,Flywheel,1,,modelled,flywheel,1 of 1,
+2,crank and pistons,flywheel-clutch,10,568431,,"Ring gear, flywheel",1,,modelled,starter ring gear,1 of 1,
+2,crank and pistons,flywheel-clutch,11,502116,,Clutch cover dowel in the flywheel,3,,modelled,clutch dowel ?,3 of 3,
+2,crank and pistons,flywheel-clutch,12,ERR4574,,"Bolt, flywheel to crankshaft",8,,modelled,flywheel bolt ?,8 of 8,
+2,crank and pistons,flywheel-clutch,13,URB100760,FTC575,Clutch pressure plate,1,from VIN WA138480 (1998),outside the plan,,,clutch
+2,crank and pistons,flywheel-clutch,14,UQB000130 / UQB500030,FTC1994 / FTC2149,"Clutch driven plate, heavy duty, 242 mm",1,,outside the plan,,,clutch
+2,crank and pistons,flywheel-clutch,15,SX108201L,,"Bolt, M8 x 20",6,,outside the plan,,,clutch cover bolts
+2,crank and pistons,flywheel-clutch,16,WL108001L,,"Washer, M8, spring",6,,outside the plan,,,clutch cover bolt washers
+2,crank and pistons,flywheel-clutch,900,UTJ100210,FTC4177,Clutch release bearing,1,,outside the plan,,,clutch
+2,crank and pistons,flywheel-clutch,901,LR009366,STC8358,Clutch kit,1,,not a part,,,
+3,valve gear,camshaft,1,ERR3547,,Camshaft,1,,modelled,camshaft,1 of 1,
+3,valve gear,camshaft,2,ERR3754,,"Plate, camshaft retaining",1,,modelled,cam thrust plate,1 of 1,
+3,valve gear,camshaft,3,FS106167 / FS106167L,,"Bolt, M6 x 16, flanged",2,,modelled,thrust plate bolt ?,2 of 2,
+5,timing case,camshaft,4,ERR3545,,Camshaft timing gear (same part number as the injection pump's),1,,modelled,camshaft gear,1 of 1,
+5,timing case,camshaft,5,BX112091 / FS112406,FS112401L,Camshaft gear centre bolt,1,BX112091: to VIN TA999222 (1996),modelled,camshaft gear bolt,1 of 1,drawn as the early M12 x 45 with its special washer; later engines have M12 x 40 and no washer
+5,timing case,camshaft,6,BDU1496L,,"Washer, special",1,to VIN TA999222 (1996),modelled,camshaft gear washer,1 of 1,early engines only
+5,timing case,camshaft,7,ERR2216,,"Plate, camshaft pulley retaining",1,,modelled,camshaft gear plate,1 of 1,
+3,valve gear,camshaft,8,ERR4709,,"Dowel pin, camshaft",1,,modelled,cam dowel pin,1 of 1,
+5,timing case,camshaft,9,FS108161L,,"Screw, M8 x 16, flanged",3,,modelled,camshaft gear hub bolt ?,3 of 3,
+5,timing case,camshaft,10,ERR3756,,"Hub, camshaft pulley",1,,modelled,camshaft gear hub,1 of 1,
+5,timing case,camshaft,11,FS112406,FS112401L,"Bolt, M12 x 40",1,,duplicate,,,second listing of the centre bolt
+3,valve gear,valves-tappets,1,RTC6564,,Tappet (listed as hydraulic),8,,duplicate,,,the complete tappet: refs 2 to 5 together (the catalogue's drawing)
+3,valve gear,valves-tappets,2,502473,,Tappet guide,8,,modelled,follower guide ?,8 of 8,
+3,valve gear,valves-tappets,3,ETC4246,,Follower guide bolt,8,,modelled,guide bolt ?,8 of 8,
+3,valve gear,valves-tappets,4,ERR561,,"Roller, tappet guide",8,,modelled,follower roller ?,8 of 8,
+3,valve gear,valves-tappets,5,ERR607,,Tappet (the brass slide in the guide),8,,modelled,follower slide ?,8 of 8,
+3,valve gear,valves-tappets,6,ERR3777,,Inlet valve,4,,modelled,inlet valve ?,4 of 4,
+3,valve gear,valves-tappets,7,ERR1156,,Exhaust valve,4,,modelled,exhaust valve ?,4 of 4,
+3,valve gear,valves-tappets,8,ERR4640,,"Valve spring, single",8,,modelled,valve spring ?,8 of 8,
+3,valve gear,valves-tappets,9,ETC4068,,"Cap, valve spring",8,,modelled,spring cap ?,8 of 8,
+3,valve gear,valves-tappets,10,ETC4069,,"Cotter, valve",16,,modelled,collet ? ?,16 of 16,
+3,valve gear,valves-tappets,11,546799,,Push rod,8,,modelled,pushrod ?,8 of 8,
+3,valve gear,valves-tappets,12,ETC8193,,"Seat, valve spring",8,,modelled,spring seat ?,8 of 8,
+3,valve gear,valves-tappets,13,ETC8663,,"Seal, valve stem",8,,modelled,stem seal ?,8 of 8,
+3,valve gear,valves-tappets,14,LJC100270,ERR4175,"Cap, valve stem",8,from VIN VA128879 (1997),modelled,stem cap ?,8 of 8,
+3,valve gear,valves-tappets,900,273069,,"Washer, sealing",8,,"modelled, to check",guide bolt washer ?,8 of 8,eight washers are drawn under the guide bolts; that they are this line is a guess from the count
+3,valve gear,rockershaft,1,ERR3343,,"Rocker assembly, RH",4,,modelled,rocker [1357],4 of 4,eight handed rockers are drawn; the split by number here is only for counting
+3,valve gear,rockershaft,2,ERR3342,,"Rocker assembly, LH",4,,modelled,rocker [2468],4 of 4,as ref 1
+3,valve gear,rockershaft,3,ERR1203,,"Bush, rocker arm",8,,modelled,rocker bush ?,8 of 8,
+3,valve gear,rockershaft,4,ERR2405,,"Spring, rocker shaft",4,,modelled,rocker shaft spring ?,4 of 4,between the two rockers of each cylinder (the drawing); wire and diameter are estimates
+3,valve gear,rockershaft,5,ERR4848,,Rocker shaft,1,,modelled,rocker shaft,1 of 1,
+3,valve gear,rockershaft,6,ERR3457,,Plug,2,,modelled,rocker shaft plug ?,2 of 2,
+3,valve gear,rockershaft,7,ERR1209,,"Spacer, rocker shaft",6,,modelled,rocker washer [2-7],6 of 6,
+3,valve gear,rockershaft,8,ERR2732,,Spacer,2,,"modelled, to check",rocker washer 1 | rocker washer 8,2 of 2,at the two end pedestals (the drawing); drawn the same as the other six
+3,valve gear,rockershaft,9,ERR4883,,"Screw, tappet adjustment",8,,modelled,adjusting screw ?,8 of 8,
+3,valve gear,rockershaft,10,ERR560,,"Nut, locking",8,,modelled,adjusting nut ?,8 of 8,
+3,valve gear,rockershaft,11,ERR3779,,Rocker pedestal,5,,modelled,rocker pedestal ?,5 of 5,
+3,valve gear,rockershaft,12,ERR4687,,"Stud, rocker shaft",3,,modelled,pedestal stud ?,3 of 3,
+3,valve gear,rockershaft,13,FB108101L,,"Bolt, M8 x 50, flanged",2,,modelled,pedestal bolt ?,2 of 2,
+3,valve gear,rockershaft,14,FN108046,FN108047L,"Nut, M8, flanged",3,,modelled,pedestal nut ?,3 of 3,
+4,head,cylinder-head,1,LDF500180,ERR5027,Cylinder head,1,,modelled,cylinder head,1 of 1,
+4,head,cylinder-head,2,LGJ100880,,Valve guide,8,,modelled,valve guide ?,8 of 8,
+4,head,cylinder-head,3,ERR2396,,"Insert, inlet valve seat",4,from engine 16L00088L,modelled,inlet seat insert ?,4 of 4,
+4,head,cylinder-head,4,ERR3753,,"Insert, exhaust valve seat",4,,modelled,exhaust seat insert ?,4 of 4,
+4,head,cylinder-head,5,525497,,Core plug,1,,modelled,head core plug,1 of 1,
+4,head,cylinder-head,6,524765,,Core plug,1,,"modelled, to check",head rear core plug,1 of 1,in the rear end face (a seller); where on that face is a guess
+4,head,cylinder-head,7,TE108052,TE108051L,"Stud, M8 x 25",2,,"modelled, to check",manifold stud [78],2 of 2,"which of the eleven holes take the two M8 studs is reasoned from where the ports lie, not known"
+4,head,cylinder-head,8,TE110071,,"Stud, M10 x 35",10,,partly (7 of 10),manifold stud [1-6] | manifold stud 9,7 of 10,"seven are drawn, the ones that hold the exhaust manifold; where the other three go is not known"
+4,head,cylinder-head,9,ETC8808,,"Bolt, cylinder head",4,,"modelled, to check",head bolt 1[1-4],4 of 4,four M10 x 117 and four M12 x 100 are drawn; which is ETC8808 and which ETC8810 is not confirmed
+4,head,cylinder-head,10,ERR1939,,"Bolt, cylinder head, M12 x 140",10,,modelled,head bolt ? | head bolt 10,10 of 10,
+4,head,cylinder-head,11,ETC8810,,"Bolt, cylinder head",4,,"modelled, to check",head bolt 1[5-8],4 of 4,as ref 9
+4,head,cylinder-head,12,LVB500200 / LVB500210 / LVB500220 / LVB500230,ERR5261 / ERR5262 / ERR5263 / ERR7154,"Cylinder head gasket, 1 hole, 1.30 mm",as required,,modelled,head gasket,1 of 1,"one of four thicknesses is fitted, chosen by piston height"
+4,head,cylinder-head,13,AMR2425,,Glow plug cable,1,,"modelled, to check",glow plug cable,1 of 1,drawn as one bare lead with four ring terminals; its route is a guess
+4,head,cylinder-head,14,NH104041L,,"Nut, M4",4,,modelled,glow plug nut ?,4 of 4,
+4,head,cylinder-head,15,WA104002,WA104001L,"Washer, M4, plain",4,,modelled,glow plug washer ?,4 of 4,
+4,head,cylinder-head,16,WE104001L,,"Washer, M4, shakeproof",4,,modelled,glow plug lock washer ?,4 of 4,drawn as a second plain washer
+4,head,cylinder-head,17,ETC8847,,Glow plug,4,,modelled,glow plug ?,4 of 4,
+10,ancillaries and mounts,cylinder-head,18,ETC8036,,"Lifting bracket, rear",1,,to do,,,
+10,ancillaries and mounts,cylinder-head,19,FS108256,FS108257L,"Bolt, M8 x 25, flanged",2,,to do,,,
+10,ancillaries and mounts,cylinder-head,20,CP108251L,,P clip,1,,to do,,,
+10,ancillaries and mounts,cylinder-head,21,PRC2979,,"Clipping bracket, steel",1,,to do,,,
+10,ancillaries and mounts,cylinder-head,22,390939,,Bush,1,,to do,,,
+10,ancillaries and mounts,cylinder-head,23,ETC8031,,"Lifting bracket, front",1,,to do,,,
+10,ancillaries and mounts,cylinder-head,24,FS108207L,,"Bolt, M8 x 20, flanged",2,,to do,,,
+7,cooling,cylinder-head,25,624091,,"Adaptor, coolant pipe",1,,missing,,,"the coolant pipe adaptor: not drawn, nothing shows where on the head it goes"
+4,head,cylinder-head,26,ERR1019,,"Stud, injector clamp",4,,modelled,injector clamp stud ?,4 of 4,
+10,ancillaries and mounts,cylinder-head,27,ERC9404,,Harness bracket,1,,to do,,,
+10,ancillaries and mounts,cylinder-head,28,FS108161L,,"Screw, M8 x 16, flanged",1,,to do,,,
+4,head,cylinder-head,29,ETC5577,,Drain plug,1,,missing,,,on top of the head in the catalogue's drawing; where exactly is not known
+4,head,cylinder-head,30,FRC4808,,"Washer, sealing",1,,missing,,,for the plug in ref 29
+7,cooling,cylinder-head,31,ERR2081,,Temperature sensor,1,,"modelled, to check",temperature sender,1 of 1,drawn in the head's front end on the manifold side; where it really sits is not known
+7,cooling,cylinder-head,32,ERR894,,"Washer, copper",1,,modelled,temperature sender washer,1 of 1,
+4,head,rocker-cover,1,8510243,ERR4691,Rocker cover assembly,1,,modelled,rocker cover,1 of 1,
+4,head,rocker-cover,2,ERR2409,,"Gasket, rocker cover",1,,modelled,rocker cover gasket,1 of 1,
+4,head,rocker-cover,3,ERR5041,,Oil filler cap,1,,modelled,oil filler cap,1 of 1,
+4,head,rocker-cover,4,ERR4834,,Screw,3,,modelled,rocker cover bolt ?,3 of 3,
+4,head,rocker-cover,5,ERR3424,,"Sealing washer, rocker cover",3,,modelled,rocker cover bolt washer ?,3 of 3,
+4,head,rocker-cover,6,ERR4632,,Engine top cover,1,,variant,,,the plastic cover with Tdi lettering over the rocker cover: not on every engine
+5,timing case,front-cover,1,ERR4664,,"Timing gear housing (the catalogue's inner timing belt cover), with the oil pump's cover plate and its seven screws",1,,modelled,timing gear housing | oil pump cover plate | oil pump cover screw ?,9 of 9,the cover plate and screws are not listed apart from the housing; they are drawn with the oil system
+6,oil system,front-cover,2,ERR1040 / STC3407,,"Oil pump rotor, outer",1,,modelled,oil pump outer rotor,1 of 1,"tooth shape and size are estimates (9 teeth, from photos)"
+6,oil system,front-cover,3,ERR1041,,"Oil pump rotor, inner",1,,modelled,oil pump inner rotor,1 of 1,"tooth shape and size are estimates (8 teeth, from photos)"
+6,oil system,front-cover,4,ERR1084,,Oil pressure relief spring,1,,modelled,relief valve spring,1 of 1,68 mm free length (the manual)
+6,oil system,front-cover,5,ERR1085,,"Plunger, oil pump relief valve",1,,modelled,relief valve plunger,1 of 1,
+6,oil system,front-cover,6,ERR1086,,Plug,1,,"modelled, to check",relief valve plug,1 of 1,drawn as an M12 hexagon plug; the catalogue's drawing shows a small dished cap
+5,timing case,front-cover,7,ERR3356,,Camshaft oil seal,1,,modelled,camshaft oil seal,1 of 1,
+5,timing case,front-cover,8,ERR4575,,"Crankshaft front oil seal, inner",1,,modelled,crankshaft front oil seal,1 of 1,
+5,timing case,front-cover,9,6395L,,Pin,4,,partly (2 of 4),housing locating pin ?,2 of 4,"two are drawn, between housing and block; where they sit is a choice, and where the other two go is not known"
+5,timing case,front-cover,10,ERR4860,,"Gasket, timing gear housing",1,,modelled,housing gasket,1 of 1,
+5,timing case,front-cover,11,FB108161L,,"Bolt, M8 x 80, flanged",2,,"modelled, to check",housing bolt [89],2 of 2,"which holes take the 80, 35 and 25 mm bolts is not in any source found: the choice is HOUSING_BOLT_L in timing.py"
+5,timing case,front-cover,12,FB108071L,,"Bolt, M8 x 35, flanged",3,,"modelled, to check",housing bolt [145],3 of 3,as ref 11
+5,timing case,front-cover,13,FS108256,FS108257L,"Bolt, M8 x 25, flanged",5,,"modelled, to check",housing bolt [2367] | housing bolt 10,5 of 5,as ref 11
+5,timing case,front-cover,14,ERR7146,,Timing case front cover (includes the fan pulley bearing),1,,modelled,front cover | fan hub,2 of 2,the fan pulley's bearing is drawn as a hub that turns on the cover's spindle
+5,timing case,front-cover,15,ERR4576 / ERR7143,,"Seal, timing case outer, Viton",1,ERR4576: to engine 15L01620A; ERR7143: from engine 15L01621A,modelled,front cover dust seal,1 of 1,
+5,timing case,front-cover,16,FB108071L,,"Bolt, M8 x 35, flanged",5,,"modelled, to check",front cover bolt [24679],5 of 5,"which hole takes which length is not in any source found (the choice is COVER_BOLT_L in timing.py), except that a 110 is the bolt inside the housing"
+5,timing case,front-cover,16b,FB108081L,,"Bolt, M8 x 40, flanged",2,,"modelled, to check",front cover bolt 1 | front cover bolt 11,2 of 2,as ref 16
+5,timing case,front-cover,17,FB108201L,,"Bolt, M8 x 100, flanged",2,,"modelled, to check",front cover bolt 3 | front cover bolt 10,2 of 2,as ref 16
+5,timing case,front-cover,18,FB108221,,"Bolt, M8 x 110, flanged",2,,"modelled, to check",front cover bolt 8 | front cover bolt 14,2 of 2,as ref 16
+5,timing case,front-cover,19,FB108101,,"Bolt, M8 x 50, flanged",2,,"modelled, to check",front cover bolt 1[23],2 of 2,as ref 16
+5,timing case,front-cover,20,FS108256,FS108257L,"Bolt, M8 x 25, flanged",1,,"modelled, to check",front cover bolt 5,1 of 1,as ref 16
+5,timing case,front-cover,21,ERR1560 / ERR7249,,Timing case inspection plate,1,ERR7249: without air conditioning,modelled,pump access plate,1 of 1,
+5,timing case,front-cover,22,ERR7250,ERR1561,"Gasket, timing case inspection plate",1,,modelled,access plate gasket,1 of 1,
+5,timing case,front-cover,23,FS108256,FS108257L,"Bolt, M8 x 25, flanged",3,,modelled,access plate bolt ?,3 of 3,
+5,timing case,front-cover,24,ERR7293,ERR4120,"Gasket, timing case front cover",1,,modelled,front cover gasket,1 of 1,
+5,timing case,front-cover,25,TE108061L,,"Stud, M8 x 30",3,,modelled,injection pump stud ?,3 of 3,
+5,timing case,front-cover,26,TE110051L,,"Stud, M10 x 25",1,,duplicate,,,"probably the idler stud, listed again under timing-belt-tensioner 7"
+5,timing case,front-cover,27,ERR3286,,"Pin, front cover securing",2,,"modelled, to check",front cover pin ?,2 of 2,between cover and housing; where on the joint is a choice
+5,timing case,front-cover,28,ERR2344,,"Washer, sealing",1,,modelled,front cover sealing washer,1 of 1,"round the cover bolt inside the housing, between cover and housing (an owner's post)"
+7,cooling,front-cover,29,ERR4824,,"Clip, coolant hose",2,,missing,,,"the two hose clips on the front cover: not drawn, nothing shows where they sit"
+6,oil system,front-cover,30,STC3407,,"Oil pump rotor, outer",1,,duplicate,,,second listing of ref 2
+5,timing case,timing-belt-tensioner,1,ERR1092,,Timing belt,1,,modelled,timing belt,1 of 1,
+5,timing case,timing-belt-tensioner,2,LHP100860,ERR1972,"Tensioner, timing belt",1,from VIN VA117354 (1997),modelled,tensioner pulley | tensioner hub,2 of 2,its design is a guess: no photo showed it off the engine
+5,timing case,timing-belt-tensioner,3,ERR900,,"Washer, timing belt tensioner",1,early tensioner only,modelled,tensioner washer,1 of 1,early tensioner only
+5,timing case,timing-belt-tensioner,4,FB110131 / SS110201E,,"Bolt, flanged",1,FB110131: early tensioner only,"modelled, to check",tensioner bolt,1 of 1,"catalogue: M10 x 65 flanged (early) or an M10 x 20 socket head bolt (later tensioner); drawn M10 x 50, which is what the drawn sleeve and pad take"
+5,timing case,timing-belt-tensioner,5,ETC8560 / LHV100150,,"Idler, timing belt",1,ETC8560: to VIN VA117353 (1997); LHV100150: from VIN VA117354 (1997),modelled,idler pulley | idler hub,2 of 2,
+5,timing case,timing-belt-tensioner,6,ERR1973,,"Washer, slotted",1,early idler only,modelled,idler washer,1 of 1,early idler only
+5,timing case,timing-belt-tensioner,7,TE110051L / TE110061L,,"Stud, M10 x 25",1,TE110051L: to engine 23L38372B; TE110061L: to engine 23L38372B,"modelled, to check",idler stud,1 of 1,catalogue: M10 x 25 or M10 x 30 stud; drawn 49 mm long
+5,timing case,timing-belt-tensioner,8,FN110046 / FX110041L / FY110046,FN110047 / FX110047L / FY110041 / LYH100500,"Nut, M10, flanged",1,FX110041L: to engine 23L38372B,modelled,idler nut,1 of 1,
+5,timing case,timing-belt-tensioner,999,STC4095L / STC4096L,STC4095K / STC4096K,Timing belt kit,1,STC4095L: VIN MA939976 to VA101256 (1995 to 1997); STC4096L: VIN VA101257 to VA129096 (1997),not a part,,,
+6,oil system,oil-filter,1,ERR2317,,"Adaptor, oil filter",1,,"modelled, to check",oil filter adaptor,1 of 1,a plain block with the right fittings in guessed places; sellers' photos show a more shapely casting
+6,oil system,oil-filter,2,ERC5923,,Engine oil thermostat,1,,modelled,oil thermostat,1 of 1,inside the adaptor
+6,oil system,oil-filter,3,ERR2241,,Thermostat cap (the catalogue's waxstat adaptor),1,,modelled,waxstat adaptor,1 of 1,
+6,oil system,oil-filter,4,ERC5913,,O ring,1,,modelled,waxstat adaptor O-ring,1 of 1,
+6,oil system,oil-filter,5,PRC6387,,Oil pressure switch,1,,modelled,oil pressure switch,1 of 1,where on the adaptor it screws in is a guess
+6,oil system,oil-filter,6,FS106167L,,"Bolt, M6 x 16, flanged",2,,modelled,waxstat adaptor bolt ?,2 of 2,
+6,oil system,oil-filter,7,ADU6847L / AFU1887L / MDY100080L,,"Washer, copper",1,,modelled,oil pressure switch washer,1 of 1,
+6,oil system,oil-filter,8,ERR3340,,Engine oil filter,1,,modelled,oil filter,1 of 1,size estimated
+6,oil system,oil-filter,9,FS110306,FS110301L,"Bolt, M10 x 30, flanged",4,,modelled,oil filter adaptor bolt ?,4 of 4,
+6,oil system,oil-filter,10,ERR3283,,"Gasket, cylinder block to oil filter adaptor",1,,modelled,oil filter adaptor gasket,1 of 1,
+6,oil system,oil-filter,11,ERC3727,,Spring,1,,modelled,oil thermostat spring,1 of 1,
+6,oil system,oil-filter,12,ERC3725,,Washer,2,,modelled,oil thermostat washer ?,2 of 2,
+6,oil system,oil-filter,900,LQS105070,,"Adaptor, oil pressure switch",1,,modelled,oil pressure switch adaptor,1 of 1,
+6,oil system,sump,1,LSB102610,ERR4696,Sump,1,from VIN 1A619170 (2001),modelled,sump,1 of 1,"depths estimated; the deep well is at the rear (the catalogue's drawing, photos)"
+6,oil system,sump,2,UAM2857L / LSF100040L,,"Sump plug, M14 bolt",1,UAM2857L: to VIN 1A619169 (2001); LSF100040L: from VIN 1A619170 (2001),modelled,sump drain plug,1 of 1,where on the well it sits is a guess
+6,oil system,sump,3,UAM2957L / ALU1403L,,"Washer, sump plug",1,UAM2957L: to VIN 1A619169 (2001); ALU1403L: from engine 16L88229A,modelled,sump drain plug washer,1 of 1,
+6,oil system,sump,4,ERR3809,,Oil dipstick,1,,"modelled, to check",oil dipstick blade | oil dipstick cap | oil dipstick handle,3 of 3,"drawn as its yellow handle, rubber cap and stick (oil system v3); the stick's run inside the engine, its length and the marks are estimates"
+6,oil system,sump,5,ERR4697,,"Tube, oil dipstick",1,,"modelled, to check",oil dipstick tube,1 of 1,"from the owner's two photos (2026-12-08): into the round boss low on the manifold side's skirt (block v12), up past the alternator to a bracket screwed to the block, then up behind the water pump housing; that the boss is the one in the photo is a reading (a bracket hides it), the bends are estimates"
+6,oil system,sump,6,ERR3683,,"O ring, dipstick tube to engine",1,,modelled,oil dipstick tube O-ring,1 of 1,
+6,oil system,sump,7,FS108161L,,"Screw, M8 x 16, flanged",1,,modelled,oil dipstick tube screw,1 of 1,"the dipstick tube's bracket screw, into a boss on the block (block v12)"
+6,oil system,sump,8,FS108161L,,"Screw, M8 x 16, flanged",22,,modelled,sump screw *,22 of 22,
+6,oil system,sump,9,ERR3633,,Oil drain pipe inside the sump,1,,modelled,oil drain pipe,1 of 1,on the two-bolt flange inside the crankcase mouth (photo)
+6,oil system,sump,10,ERR1653,,"Gasket, external drain pipe",1,,modelled,oil drain pipe gasket,1 of 1,
+6,oil system,sump,11,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,oil drain pipe bolt ?,2 of 2,
+6,oil system,sump,12,ERR3299 / ERR7002,,"Oil pick-up pipe with strainer, flange and bracket",1,ERR3299: to engine 16L48869A; ERR7002: from engine 16L48870A,modelled,oil pick-up pipe,1 of 1,"its run is from a photo: down the manifold side, strainer under main cap 4"
+6,oil system,sump,13,ERR3417,,"O ring, oil suction pipe",1,,modelled,oil pick-up O-ring,1 of 1,
+6,oil system,sump,14,FS108161L,,"Screw, M8 x 16, flanged",1,,modelled,oil pick-up flange screw,1 of 1,
+6,oil system,sump,15,FS106161ML,,"Bolt, M6 x 16, flanged",2,,modelled,oil pick-up bracket bolt ?,2 of 2,
+6,oil system,sump,16,STC50550,,"Sealant, 50 ml",as required,,not a part,,,
+6,oil system,jet-adaptors,1,ETC6531,,"Piston cooling jet, No 1 and No 3",2,,"modelled, to check",piston cooling jet [13],2 of 2,under main bearing webs 2 and 4 with the tubes running up the crank bay's wall: where they really sit and how the tubes run is an estimate
+6,oil system,jet-adaptors,2,ETC6532,,"Piston cooling jet, No 2 and No 4",2,,"modelled, to check",piston cooling jet [24],2 of 2,as ref 1
+6,oil system,jet-adaptors,3,ETC5592,,Banjo bolt of a piston cooling jet (with its non-return valve),4,,modelled,piston cooling jet bolt ?,4 of 4,
+1,block,jet-adaptors,4,ERC9410,,Coolant drain plug in the block,1,,modelled,coolant drain plug,1 of 1,
+1,block,jet-adaptors,5,AFU1882L,,"Washer, drain plug",1,,modelled,coolant drain plug washer,1 of 1,
+6,oil system,jet-adaptors,6,ERR1653,,"Gasket, external drain pipe",1,,modelled,breather drain pipe gasket,1 of 1,
+6,oil system,jet-adaptors,7,ERR1094,,Breather drain pipe on the outside of the block,1,,modelled,breather drain pipe,1 of 1,on the two-bolt oval port of the cam side; its shape is from the catalogue's drawing
+6,oil system,jet-adaptors,8,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,breather drain pipe bolt ?,2 of 2,
+7,cooling,coolant-pump,1,PEB500090,STC1086,Water pump,1,,modelled,coolant pump | coolant pump rotor,2 of 2,"drawn as two parts: the body with its long arm, and the rotor (shaft, impeller, hub)"
+7,cooling,coolant-pump,2,ERR3284,,"Gasket, coolant pump",1,,modelled,coolant pump gasket,1 of 1,
+7,cooling,coolant-pump,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",5,,modelled,coolant pump bolt ?,5 of 5,
+7,cooling,coolant-pump,4,PEP102841,PEP102840,"Pipe assembly, engine coolant",1,from VIN 3A653065 (2003),"modelled, to check",bypass pipe stub 1,1 of 1,"drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's ""pipe assembly"" has the same number as the one at the thermostat housing and may be one longer pipe"
+7,cooling,coolant-pump,5,ERR3736,,Water pump housing,1,,"modelled, to check",coolant pump housing,1 of 1,"shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate"
+7,cooling,coolant-pump,6,FC108247,,"Bolt, M8 x 120, flanged",3,,modelled,coolant pump long bolt ?,3 of 3,"through the pump's arm, the housing and the P gasket into the block"
+7,cooling,coolant-pump,7,ERR5259,,"Bracket, coolant hose",1,,missing,,,"hose bracket: not drawn, nothing shows where it sits"
+10,ancillaries and mounts,coolant-pump,8,TE110151,,"Stud, M10 x 75",1,,to do,,,the tensioner's stud: with the ancillary belt in section 10
+10,ancillaries and mounts,coolant-pump,9,ERR4708,,"Tensioner, automatic, ancillary drive",1,,to do,,,ancillary belt tensioner: section 10 (its pad on the pump housing is drawn)
+10,ancillaries and mounts,coolant-pump,10,FN110047L,,"Nut, M10, flanged",1,,to do,,,the tensioner's nut: section 10
+7,cooling,coolant-pump,11,PET100790,,P gasket (pump bracket to block),1,,modelled,P gasket,1 of 1,
+7,cooling,coolant-pump,12,ERR5691,,"Stud, M8 x 52",1,,"modelled, to check",pump housing stud,1 of 1,drawn at the lower end of the P gasket's leg; where it really sits is an estimate
+7,cooling,coolant-pump,13,FC108137,,"Bolt, M8 x 65, flanged",1,,"modelled, to check",pump housing bolt,1 of 1,where it sits is an estimate
+7,cooling,coolant-pump,14,FB108261,,"Bolt, M8 x 130, flanged",1,,missing,,,"M8 x 130 bolt: not drawn, what it holds is not known"
+7,cooling,coolant-pump,15,FX108046,FX108041L,"Nut, M8, flanged",2,,partly (1 of 2),pump housing stud nut,1 of 2,"one of the two is drawn (as a plain nut, on the stud); where the second goes is not known"
+7,cooling,coolant-pump,16,ERR3734,,"Pulley, coolant pump",1,,modelled,coolant pump pulley,1 of 1,
+7,cooling,coolant-pump,17,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",3,,modelled,coolant pump pulley bolt ?,3 of 3,
+7,cooling,coolant-pump,18,ERR5099,,"Hose, bypass to pump",1,,modelled,bypass hose,1 of 1,
+7,cooling,coolant-pump,19,CN100308L,,Hose clip,2,,modelled,bypass hose clip ?,2 of 2,
+7,cooling,cooling-fan-belt,1,ERR2789,,Cooling fan,1,,"modelled, to check",fan,1 of 1,eleven blades counted on the catalogue's drawing; its diameter and blade shape are estimates
+7,cooling,cooling-fan-belt,2,ERR2266,,"Viscous coupling, fan",1,,"modelled, to check",viscous coupling,1 of 1,"sizes are estimates; its nut is drawn M20, the real one is bigger"
+7,cooling,cooling-fan-belt,3,ERR3735,,"Pulley, viscous fan",1,,modelled,fan pulley,1 of 1,
+7,cooling,cooling-fan-belt,4,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",4,,modelled,fan pulley bolt ?,4 of 4,
+10,ancillaries and mounts,cooling-fan-belt,5,ERR3287 / ERR5911 / HYM1174 / HYM895,,"Ancillary drive belt, 1595 mm (61 mm alternator pulley)",1,ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164,to do,,,"the ancillary belt: section 10, with the alternator and the power steering pump it also runs round"
+7,cooling,cooling-fan-belt,6,SH108161L / SS108161L,,"Bolt, M8 x 16, hexagon",4,,modelled,fan bolt ?,4 of 4,drawn as hexagon bolts (the catalogue also lists socket screws)
+7,cooling,thermostat-housing,1,ERR3479 / ERR5098,,Thermostat housing,1,ERR5098: with air conditioning,"modelled, to check",thermostat housing,1 of 1,the version without air conditioning; its shape beyond the catalogue's drawing and its place on the head's front end are estimates
+7,cooling,thermostat-housing,2,ERR3291,,"Thermostat, 88 degrees",1,,modelled,thermostat,1 of 1,
+7,cooling,thermostat-housing,3,ERR4685,,O ring,1,,modelled,thermostat housing plug O-ring,1 of 1,
+7,cooling,thermostat-housing,4,ERR4686,,"Plug, thermostat housing",1,,modelled,thermostat housing plug,1 of 1,drawn as a hexagon plug
+7,cooling,thermostat-housing,5,ERR3622 / PEP102841,PEP102840,"Pipe assembly, engine coolant",1,ERR3622: to VIN WA138479 (1998),"modelled, to check",bypass pipe stub 2,1 of 1,as coolant-pump 4
+7,cooling,thermostat-housing,6,ERR3737 / ERR3738,,Thermostat elbow,1,ERR3737: without air conditioning; ERR3738: with air conditioning,modelled,thermostat elbow,1 of 1,the version without air conditioning
+7,cooling,thermostat-housing,7,FS108256,FS108257L,"Bolt, M8 x 25, flanged",2,,modelled,thermostat elbow bolt ?,2 of 2,
+7,cooling,thermostat-housing,8,ERR3490,,"Gasket, thermostat housing",1,,modelled,thermostat housing gasket,1 of 1,
+7,cooling,thermostat-housing,9,FS108256,FS108257L,"Bolt, M8 x 25, flanged",4,,modelled,thermostat housing bolt ?,4 of 4,
+7,cooling,thermostat-housing,10,AMR1425 / AMR3321,,"Temperature sensor, green",1,AMR1425: VIN XA159807 to 6A999999 (1999 to 2006); AMR3321: VIN MA939976 to WA159806 (1995 to 1998),modelled,temperature sensor,1 of 1,
+7,cooling,thermostat-housing,900,ERR3479,ERR4821,Thermostat housing,1,,duplicate,,,second listing of ref 1
+7,cooling,thermostat-housing,901,PRC3359 / PRC3505,,"Thermostat switch, green",1,,variant,,,the fan switch of cars with air conditioning
+8,fuel,fuel-pump,1,ERR5057,,Fuel lift pump with its insulating block,1,,modelled,fuel lift pump | lift pump spacer,2 of 2,the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes
+8,fuel,fuel-pump,2,ERR2028,,"Gasket, fuel lift pump",1,,"modelled, to check",lift pump gasket ?,2 of 2,"the drawing shows a gasket each side of the insulating block, the list has one"
+8,fuel,fuel-pump,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",2,,modelled,lift pump bolt ?,2 of 2,
+8,fuel,injection-pump,1,ERR4046 / ERR4046E / ERR4419 / ERR4419E,,Fuel injection pump (Bosch VE) with its drive hub and nut,1,ERR4046: with EGR; ERR4046E: with EGR; ERR4419: without EGR; ERR4419E: without EGR,"modelled, to check",injection pump | injection pump hub | pump hub nut | pump governor cover* | pump compensator * | pump throttle * | pump full load screw* | pump idle screw* | pump max speed screw* | pump timing cover * | pump delivery valve ? | pump rear plate | pump nameplate,53 of 53,"drawn as the pump without EGR (fuel v2): the governor cover, the boost compensator (diaphragm, spring, star wheel, cone pin, guide pin, reverse lever) and the throttle linkage part by part, after Bosch's sectional drawing and photos of a genuine ERR4419; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. Sizes inside the outline, the unions and the plate on its block side are estimates. How far forward it sits and how far it leans (33 degrees) come from one photo and the three studs"
+8,fuel,injection-pump,2,RTC6702,,"Switch, electronic diesel control",1,,variant,,,EGR control: blanked off on the owner's engine (to ask: is the switch still on his pump?)
+8,fuel,injection-pump,3,STC3597,,"Banjo bolt, fuel lines",1,,unclear,,,"a banjo bolt drawn with the pump itself: which union it is, is not settled (the boost pipe's on the compensator, perhaps: section 9)"
+8,fuel,injection-pump,4,STC4389,STC3624,Throttle potentiometer,1,,variant,,,EGR control: blanked off on the owner's engine (to ask: is the potentiometer still on his pump?)
+8,fuel,injection-pump,5,ERR6700 / ERR6700E,,"Fuel injection pump, EGR and DDS",1,ERR6700: with EGR; ERR6700E: with EGR,variant,,,another version of the pump in ref 1
+8,fuel,injection-pump,6,STC3252,,Fuel cut valve,1,,variant,,,pumps with the immobiliser's fuel cut valve
+8,fuel,injection-pump,7,STC3253,,Shear head bolt,2,,variant,,,pumps with the immobiliser's fuel cut valve
+8,fuel,injection-pump,8,STC3254,,"Shut off solenoid, injection pump",1,,modelled,pump stop solenoid | pump stop solenoid boot,2 of 2,with the rubber boot over its terminal
+8,fuel,injection-pump,9,STC4389,,Throttle potentiometer,1,,duplicate,,,second listing of ref 4
+8,fuel,injection-pump,10,ERR2023,,"Gasket, injection pump",1,,modelled,injection pump gasket,1 of 1,
+8,fuel,injection-pump,11,FN108041L,,"Nut, M8, flanged",3,,modelled,injection pump nut ?,3 of 3,
+8,fuel,injection-pump,12,ERR6835,ERR4725,Injection pump support bracket,1,,"modelled, to check",pump bracket,1 of 1,"no photo shows it on the engine. Drawn as the late cast bracket on the three spare holes of the breather side cover (that cover has six holes and three bolts of its own; the catalogue gives this bracket three bolts, M8 x 25 early and M8 x 50 late), reaching to a steel plate on the pump"
+8,fuel,injection-pump,13,FN108041L,,"Nut, M8, flanged",2,,modelled,pump bracket nut ?,2 of 2,
+8,fuel,injection-pump,14,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,pump bracket screw ?,2 of 2,
+8,fuel,injection-pump,15,FB108051 / FB108101L,,"Bolt, M8 x 25, flanged",3,,modelled,pump bracket bolt ?,3 of 3,the M8 x 50 of the late bracket
+5,timing case,injection-pump,16,ERR3545,,Injection pump timing gear (same part number as the camshaft's),1,,modelled,injection pump gear,1 of 1,
+5,timing case,injection-pump,17,ERR2216,,"Plate, pulley retaining",1,,modelled,pump gear plate,1 of 1,
+5,timing case,injection-pump,18,FS108161L,,"Screw, M8 x 16, flanged",3,,modelled,pump gear bolt ?,3 of 3,
+8,fuel,injection-pump,19,ERR1125,,Banjo bolt of the pump's inlet union,as required,,"modelled, to check",pump inlet banjo bolt,1 of 1,"where the two unions sit on the pump is an estimate; the bolt holds the end of the car's feed pipe (the pipe itself, the filter and the return to the tank are the car's, not drawn)"
+8,fuel,injection-pump,20,ERR894,,"Washer, copper",2,,modelled,pump banjo washer [12],2 of 2,
+8,fuel,injection-pump,21,ERC9404,,Harness bracket,1,,"modelled, to check",harness bracket,1 of 1,under the outer flange nut; shape from the catalogue's drawing
+8,fuel,injection-pump,22,ERR894,,"Washer, copper",2,,modelled,pump banjo washer [34],2 of 2,
+8,fuel,injection-pump,23,ERR1125 / ERR886,,Banjo bolt of the pump's return union,1,,"modelled, to check",pump return banjo bolt,1 of 1,it holds the end of the injectors' spill return pipe; where the union sits is an estimate
+8,fuel,injectors-pipes,1,MJN100910,,"Pipe, spill return",1,from engine 16L77713B,"modelled, to check",spill return pipe,1 of 1,hose between a banjo eye on each injector and on down to the pump's return union (the drawing and a photo of an engine); its run down to the pump is an estimate
+8,fuel,injectors-pipes,2,STC1694,,"High pressure pipe, cylinder 1",1,,"modelled, to check",injector pipe 1,1 of 1,the four pipes take the shortest tidy route here; real ones are bent to equal lengths
+8,fuel,injectors-pipes,3,STC1695,,"High pressure pipe, cylinder 2",1,,"modelled, to check",injector pipe 2,1 of 1,see cylinder 1
+8,fuel,injectors-pipes,4,STC1696,,"High pressure pipe, cylinder 3",1,,"modelled, to check",injector pipe 3,1 of 1,see cylinder 1
+8,fuel,injectors-pipes,5,STC1697,,"High pressure pipe, cylinder 4",1,,"modelled, to check",injector pipe 4,1 of 1,see cylinder 1
+4,head,injectors-pipes,6,ERR3339 / ERR3339E,,"Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar)",4,,"modelled, to check",injector body ? | injector nozzle nut ? | injector nozzle ? | injector needle ? | injector intermediate disc ? | injector stop sleeve ? | injector lower spring ? | injector guide piece ? | injector pressure pin ? | injector upper spring ? | injector shim ? | injector edge filter ?,48 of 48,drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate
+4,head,injectors-pipes,7,ERR3780,,"Clamp, fuel injector",4,,modelled,injector clamp ?,4 of 4,
+8,fuel,injectors-pipes,8,STC3297,ERR1200,Banjo bolt,4,,modelled,spill banjo bolt ?,4 of 4,
+8,fuel,injectors-pipes,9,ERR1304,,"Washer, sealing",8,,modelled,spill washer ?,8 of 8,
+4,head,injectors-pipes,10,FN108046,FN108047L,"Nut, M8, flanged",4,,modelled,injector clamp nut ?,4 of 4,
+8,fuel,injectors-pipes,11,STC1738,,Pipe clip,2,,"modelled, to check",pipe clip [12],2 of 2,where the clips sit is an estimate
+8,fuel,injectors-pipes,12,STC1739,,Pipe clip,2,,"modelled, to check",pipe clip [34],2 of 2,where the clips sit is an estimate
+4,head,injectors-pipes,13,ERR3468,,Roll pin,4,,modelled,injector roll pin ?,4 of 4,under the heel of each injector clamp (the drawing); size estimated
+4,head,injectors-pipes,14,ERR4621,,"Washer, sealing, injector to cylinder head",4,,modelled,injector washer ?,4 of 4,
+8,fuel,injectors-pipes,15,DCP7384L,,Cable clip,1,,missing,,,
+8,fuel,injectors-pipes,900,ERR1304,,"Washer, sealing",8,,duplicate,,,second listing of ref 9
+9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,2,ETC5577,,Drain plug,1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,3,524765,,Core plug,1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,4,ERR894,,"Washer, copper",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,5,ERR3785,,"Gasket, inlet and exhaust manifold",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,6,TE108052,TE108051L,"Stud, M8 x 25",2,,duplicate,,,the two M8 studs of cylinder-head 7
+9,"manifolds, turbo and breather",manifolds,7,FB108171,,"Bolt, M8 x 85, flanged",2,,to do,,,
+9,"manifolds, turbo and breather",manifolds,8,FN108041L / FN108046,FN108047L,"Nut, M8, flanged",2,,to do,,,
+9,"manifolds, turbo and breather",manifolds,9,ERR4699,,"Pipe, boost control",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,10,UKC3803L,,Hose clip,1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,11,ERR886,,Banjo bolt,1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,12,273069,,"Washer, sealing",2,,to do,,,
+9,"manifolds, turbo and breather",manifolds,13,TE110071L,,"Stud, M10 x 35",7,,duplicate,,,seven of the ten studs of cylinder-head 8
+9,"manifolds, turbo and breather",manifolds,14,FY110046,FX110047L,"Nut, M10, nyloc, flanged",7,,to do,,,
+9,"manifolds, turbo and breather",manifolds,15,ESR2422,,"Heatshield, exhaust manifold",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,16,FS105101 / FS105101L / FS105107L,,"Bolt, M5 x 10, flanged",2,,to do,,,
+9,"manifolds, turbo and breather",manifolds,17,ERR4000,,"Exhaust manifold, LH",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,18,ERR4001,,"Exhaust manifold, RH",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,1,ERR4802 / ERR4802E,,Turbocharger assembly,1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,2,STC3159,,Stud,3,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,3,STC3084,,"Actuator, wastegate",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,4,LR008722,STC3592,Clamp,1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,5,STC4614,,Nut,3,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,6,STC4615,,End yoke,1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,7,PYC101800L,,Hose clip,2,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,8,STC4617,,"Hose, wastegate control",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,9,ERR1125,,Banjo bolt,1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,10,FRC4808,,"Washer, sealing",2,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,11,ERR4894,,"Pipe, turbocharger oil feed",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,12,ERR4895,,"Pipe, turbocharger oil drain",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,13,ERR2109,,"Gasket, turbocharger oil drain",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,14,ERR335,,"Adaptor, turbocharger oil drain pipe",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,15,FS108207L,,"Bolt, M8 x 20, flanged",2,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,16,ETC8820,,"Pipe adaptor, turbocharger",1,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,17,ERR4698,,"Blanking plate, turbocharger",1,,to do,,,"the owner's engine has its EGR blanked off with a plate, and his exhaust temperature probe is fitted in that plate: draw it so in section 9 (whether this catalogue plate is that one is to settle then)"
+9,"manifolds, turbo and breather",turbocharger,18,ERR4852,,"Gasket, EGR valve to pipe",1,,variant,,,EGR: blanked off on the owner's engine
+9,"manifolds, turbo and breather",turbocharger,19,SS108201,,"Screw, M8 x 20, socket head",2,,to do,,,
+1,block,engine-breather,1,ERR4690 / ERR4706,,Breather cover (cylinder block side cover),1,ERR4690: Discovery,modelled,breather cover,1 of 1,"on the front side opening of the cam side; shape from sellers' photos, sizes estimated"
+1,block,engine-breather,2,FS108256,FS108257L,"Bolt, M8 x 25, flanged",3,,"modelled, to check",breather cover bolt ?,3 of 3,the cover has six holes; which three take these bolts is a choice
+1,block,engine-breather,3,ERR2026,,"Gasket, cylinder block side cover",1,,modelled,breather cover gasket,1 of 1,
+1,block,engine-breather,4,ERR874,,"Baffle, oil separator, side cover",1,,"modelled, to check",breather baffle,1 of 1,a plain plate inside the opening: its real shape is not known
+1,block,engine-breather,5,79027,,"Bolt, M8 x 25",1,,"modelled, to check",breather baffle bolt,1 of 1,taken to be the bolt that holds the baffle to the cover
+9,"manifolds, turbo and breather",engine-breather,6,LLH500170,ERR3084 / ERR7340,"Hose, crankcase breather",1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,7,CN100258L,,"Hose clip, 25 mm",2,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,8,ERR1471,,Oil separator (breather cyclone),1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,9,FB106111L,,"Bolt, M6 x 55, flanged",1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,10,LLH500190,ERR1351,"Hose, oil separator drain",1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,11,CN100208L,,"Hose clip, 20 mm",2,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,12,LLH500200,ERR4926,"Hose, cyclone to air cleaner",1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,13,CN100258L,,"Hose clip, 25 mm",2,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,14,LLO100000,,O ring,1,,to do,,,
+10,ancillaries and mounts,vacuum-pump,1,ERR3539,,Vacuum pump,1,,to do,,,
+10,ancillaries and mounts,vacuum-pump,2,FS108207L,,"Bolt, M8 x 20, flanged",5,,to do,,,
+10,ancillaries and mounts,vacuum-pump,3,ERR2027,,"Gasket, vacuum pump",1,,to do,,,
+10,ancillaries and mounts,vacuum-pump,4,ERC9404,,Harness bracket,1,,to do,,,
+10,ancillaries and mounts,starter-motor,1,ERR5009E / NAD500210,ERR5009 / LR005962,"Starter motor, Bosch, exchange",1,,to do,,,
+10,ancillaries and mounts,starter-motor,2,STC1246,,"Brush box, starter motor",1,,to do,,,
+10,ancillaries and mounts,starter-motor,3,STC1254,,"Spring, coil",4,,to do,,,
+10,ancillaries and mounts,starter-motor,4,STC1247,,"Guide, starter motor brush",4,,to do,,,
+10,ancillaries and mounts,starter-motor,5,STC1244,,"Drive assembly, starter motor",1,,to do,,,
+10,ancillaries and mounts,starter-motor,6,STC1245 / STC3715,,"Solenoid, starter motor",1,,to do,,,
+10,ancillaries and mounts,starter-motor,7,STC1250,,"Bush, starter motor",2,,to do,,,
+10,ancillaries and mounts,starter-motor,8,STC1251,,"Bush, starter motor, rear",1,,to do,,,
+10,ancillaries and mounts,starter-motor,9,STC1255,,"Bush, starter motor, front",1,,to do,,,
+10,ancillaries and mounts,starter-motor,10,FN110046,FN110047,"Nut, M10, flanged",1,,to do,,,
+10,ancillaries and mounts,starter-motor,11,FS110306,FS110301L,"Bolt, M10 x 30, flanged",2,,to do,,,
+10,ancillaries and mounts,starter-motor,12,FN108046,FN108047L,"Nut, M8, flanged",1,,to do,,,
+10,ancillaries and mounts,alternator,1,AMR3412E / AMR4249 / AMR4249E,AMR3412,"Alternator, A127 65 amp, exchange",1,AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996),to do,,,
+10,ancillaries and mounts,alternator,2,FB108251,,"Bolt, M8 x 125, flanged",1,,to do,,,
+10,ancillaries and mounts,alternator,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",1,,to do,,,
+10,ancillaries and mounts,alternator,4,FX108046,FX108047L,"Nut, M8, flanged",1,,to do,,,
+10,ancillaries and mounts,alternator,5,ERR4859,,"Heatshield, alternator",1,,to do,,,
+10,ancillaries and mounts,alternator,6,AMR2217,,"Nut and washer set, M5",3,,to do,,,
+10,ancillaries and mounts,alternator,7,FN105041L / FN105047L,,"Nut, M5, flanged, D terminal",1,,to do,,,
+10,ancillaries and mounts,alternator,900,STC1796 / STC3202,,"Alternator pulley, 61 mm",1,STC1796: to VIN MA969102 (1995); STC3202: from VIN TA969103 (1996),to do,,,
+10,ancillaries and mounts,power-steering-pump,1,ANR2157 / ANR2157E,,Power steering pump,1,,to do,,,
+10,ancillaries and mounts,power-steering-pump,2,ERR2228,,"Bracket, power steering pump",1,,to do,,,
+10,ancillaries and mounts,power-steering-pump,3,FS108161L,,"Screw, M8 x 16, flanged",3,,to do,,,
+10,ancillaries and mounts,power-steering-pump,4,FS108207L,,"Bolt, M8 x 20, flanged",4,,to do,,,
+10,ancillaries and mounts,power-steering-pump,5,ERR3733,,"Pulley, power steering pump",1,,to do,,,
+10,ancillaries and mounts,power-steering-pump,6,FS108126,FS108127 / FS108127L,"Bolt, M8 x 12, flanged",3,,to do,,,
+10,ancillaries and mounts,air-conditioning-compressor,1,BTR8505 / JPB101200,,Air conditioning compressor,1,BTR8505: to VIN WA159806 (1998); JPB101200: from VIN XA159807 (1999),outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,2,ERR2215,,"Belt, air conditioning compressor",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,3,TE108221,,"Stud, M8 x 120",3,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,4,FN108046,FN108047L,"Nut, M8, flanged",3,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,5,ERR4638,,"Mounting bracket, compressor",1,from VIN XA159807 (1999),outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,6,FS110306,FS110301L,"Bolt, M10 x 30, flanged",4,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-compressor,7,ERR4639,,"Shroud, compressor",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,1,ERR4543,,Tensioner arm and pulley,1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,2,ERR7387,,Tensioner arm and pulley,1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,3,ERR7296,,Tensioner pulley,1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,4,ERR3807 / ERR7297,,"Pulley cover, with hole",1,ERR3807: to VIN VA111544 (1997); ERR7297: from VIN VA111545 (1997),outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,5,WJ110001,,"Washer, M10, plain",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,6,FS110306,FS110301L,"Bolt, M10 x 30, flanged",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,7,ERR7386,,Tensioner arm,1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,8,FS110306,FS110301L,"Bolt, M10 x 30, flanged",1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,9,ERR7295,ERR2798,Idler pulley,1,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+10,ancillaries and mounts,air-conditioning-idlers,10,FS108256,FS108257L,"Bolt, M8 x 25, flanged",3,,outside the plan,,,air conditioning: left out at the owner's wish (2026-12-07)
+0,not engine parts,gasket-kits,1,STC2802,,"Gasket kit, decarbonising",1,,not a part,,,
+0,not engine parts,gasket-kits,2,STC2801,,"Gasket kit, overhaul",1,,not a part,,,
+0,not engine parts,engine-short,1,STC1675,,"Engine assembly, short",1,,not a part,,,
+0,not engine parts,engine-stripped,1,STC1736E / STC4723N,STC1736N,"Engine unit, stripped, exchange",1,,not a part,,,

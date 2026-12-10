@@ -1,0 +1,2901 @@
+{
+ "name": "300Tdi valve gear v1",
+ "parts": [
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting nut 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/adjusting screw 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam bearing 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam bearing 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam bearing 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam bearing 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8b98a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam key.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/cam thrust plate.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b4b8bd",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/camshaft.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 1 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 1 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 2 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 2 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 3 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 3 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 4 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 4 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 5 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 5 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 6 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 6 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 7 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 7 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 8 a.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/collet 8 b.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/exhaust valve 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6b5a4e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/exhaust valve 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6b5a4e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/exhaust valve 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6b5a4e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/exhaust valve 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6b5a4e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower guide 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower roller 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4d52",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/follower slide 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/guide bolt washer 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/inlet valve 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#a7acb2",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/inlet valve 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#a7acb2",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/inlet valve 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#a7acb2",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/inlet valve 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#a7acb2",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal stud 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal stud 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pedestal stud 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#55595e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/pushrod 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5d6166",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker bush 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker pedestal 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker pedestal 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker pedestal 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker pedestal 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker pedestal 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker shaft plug 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker shaft plug 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker shaft.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9aa0a6",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker spacer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker spacer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker spacer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker spacer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7c838a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/rocker washer 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring cap 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a7f85",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/spring seat 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8a8f95",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem cap 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e2e4e7",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/stem seal 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/thrust plate bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/thrust plate bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/03 valve gear/v1/valve spring 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  }
+ ]
+}

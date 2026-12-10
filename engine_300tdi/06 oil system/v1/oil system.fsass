@@ -1,0 +1,1237 @@
+{
+ "name": "300Tdi oil system v1",
+ "parts": [
+  {
+   "path": "engine_300tdi/06 oil system/v1/breather drain pipe bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/breather drain pipe bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/breather drain pipe gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6fa8a0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/breather drain pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil drain pipe bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil drain pipe bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil drain pipe gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6fa8a0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil drain pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6fa8a0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter adaptor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil filter.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#e8e9ea",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pick-up bracket bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pick-up bracket bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pick-up flange screw.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pick-up O-ring.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1f2123",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pick-up pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#aeb3b9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pressure switch adaptor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pressure switch washer.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pressure switch.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3f6fb0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover plate.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3d4246",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump cover screw 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump inner rotor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil pump outer rotor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f757c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil thermostat spring.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil thermostat washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil thermostat washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/oil thermostat.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/piston cooling jet bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/relief valve plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/relief valve plunger.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d5d8dc",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/relief valve spring.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#33363a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump drain plug washer.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump drain plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 10.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 11.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 12.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 13.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 14.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 15.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 16.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 17.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 18.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 19.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 20.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 21.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 22.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump screw 9.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/sump.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2a2c2f",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/waxstat adaptor bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/waxstat adaptor bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/waxstat adaptor O-ring.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1f2123",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/06 oil system/v1/waxstat adaptor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c4c7cb",
+   "visible": true
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "name": "300Tdi block v1",
+ "parts": [
+  {
+   "path": "engine_300tdi/01 block/v1/core plug 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/core plug 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/core plug 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/cylinder block.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6f7479",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8b9096",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8b9096",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8b9096",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8b9096",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8b9096",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 10.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 8.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/01 block/v1/main cap bolt 9.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  }
+ ]
+}

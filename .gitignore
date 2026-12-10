@@ -1,0 +1,7 @@
+# Model files are built by each section's script and are not kept here (about 500 MB).
+*.stl
+*.step
+*.stp
+*.3mf
+__pycache__/
+.explode_hulls.pkl

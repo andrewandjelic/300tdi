@@ -1,0 +1,338 @@
+# Which model parts stand for which catalogue line. Kept by hand; tools/ledger.py reads it.
+#
+#   group;ref;section;kind;model parts;count;plain name;remark
+#
+#   group, ref    the catalogue line (ledger/catalogue.txt)
+#   section       model section 1 to 10 when it is not the group's usual one (see tools/ledger.py)
+#   kind          empty       an ordinary part
+#                 check       drawn, but something about it is a choice or disagrees with the catalogue (see remark)
+#                 unclear     not settled what this line is
+#                 variant     only on some engines
+#                 duplicate   the same place on the engine as another line
+#                 not a part  kits, complete engines, sealant
+#                 outside     not in the ten-section plan
+#   model parts   part file names without .stl, joined by | ; ? is any one character, * any run,
+#                 [1-5] one character from a range. Each part file may be claimed by one line only.
+#   count         how many part files make the line complete (default: the catalogue quantity)
+#   plain name    used in the ledger instead of the catalogue's name
+#   remark        may contain semicolons
+#
+# A catalogue line with no entry here is a part not drawn yet, in its group's usual section.
+
+# ---- 1 block ------------------------------------------------------------------------------------
+cylinder-block;1;;;cylinder block|main cap ?;6;Cylinder block with its five main caps;
+cylinder-block;2;;;main cap dowel *;10;Ring dowel round each main cap bolt;where they sit is from the catalogue's drawing; the size is an estimate
+cylinder-block;3;;check;core plug ?|block front core plug;6;;three on the manifold side and one in the front face (its hole is drawn 44 mm against the plug's 52: to check on an engine); where the other two sit is not known
+cylinder-block;4;;;cam bearing 1;1;;
+cylinder-block;5;;;cam bearing [234];3;;
+cylinder-block;6;;;main cap bolt [1-6]|main cap bolt 9|main cap bolt 10;8;Main cap bolt;
+cylinder-block;7;;;main cap bolt [78];2;Main cap bolt with a tapped head;the two bolts of main cap 4: the bracket of the oil pick-up pipe bolts into their heads (the manual; which cap is from a photo)
+cylinder-block;8;6;;;;;an oil jet for the camshaft, somewhere in the block: where is not known
+cylinder-block;9;;;front gallery plug 1;2;;the drawing shows both at the front end; the one seen in photos is drawn
+cylinder-block;10;10;;;;;on the rear face (the drawing): they locate the flywheel housing and come with it
+cylinder-block;11;;;gallery plug;2;;the drawing shows them at the rear end; one is drawn, the hex plug seen on the skirt in photos
+cylinder-block;12;;;;;;a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as "jacket plug"
+cylinder-block;13;;check;head dowel ?;2;;which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
+cylinder-block;14;;;T seal ?;2;Side seal of the rear main cap (T seal);in a groove down each side of the rear cap; its section is an estimate
+cylinder-block;15;;;rear oil seal|rear oil seal housing;2;Crankshaft rear oil seal with its housing;
+cylinder-block;16;;;rear oil seal housing gasket;1;;
+cylinder-block;17;;;seal housing bolt ?;5;Bolt, rear oil seal housing;
+engine-breather;1;1;;breather cover;1;Breather cover (cylinder block side cover);on the front side opening of the cam side; shape from sellers' photos, sizes estimated
+engine-breather;2;1;check;breather cover bolt ?;3;;the cover has six holes; which three take these bolts is a choice
+engine-breather;3;1;;breather cover gasket;1;;
+engine-breather;4;1;check;breather baffle;1;;a plain plate inside the opening: its real shape is not known
+engine-breather;5;1;check;breather baffle bolt;1;;taken to be the bolt that holds the baffle to the cover
+
+# ---- 2 crank and pistons ------------------------------------------------------------------------
+crankshaft-bearings;1;;;crankshaft;1;;
+crankshaft-bearings;2;;;spigot bush;1;Spigot bush in the crankshaft;
+crankshaft-bearings;3;;;crank key ?;2;;
+crankshaft-bearings;4;;;flywheel dowel;1;;
+crankshaft-bearings;5;;;main shell *;10;Main bearing shells, set of ten halves;
+crankshaft-bearings;6;;;thrust washer ?;2;;
+crankshaft-bearings;7;;;crank pulley;1;;drawn as one piece; the real one has a rubber damper ring between hub and rim
+crankshaft-bearings;8;;check;mud flinger;1;;sellers' photos show a dished ring; drawn on the pulley hub behind the pulley, over the cover's seal boss (the catalogue draws it in front); sizes estimated
+crankshaft-bearings;9;5;;crankshaft gear;1;Crankshaft timing gear;
+crankshaft-bearings;10;5;;crank gear O-ring;1;O ring behind the crankshaft timing gear;
+crankshaft-bearings;11;;;pulley bolt;1;;
+crankshaft-bearings;12;;;pulley washer;1;;
+piston-connecting-rod-bearings;1;;;piston cyl ?;4;;
+piston-connecting-rod-bearings;2;;;top ring cyl ?|second ring cyl ?|oil ring cyl ?;12;Piston rings, three per piston;
+piston-connecting-rod-bearings;3;;;gudgeon pin cyl ?;4;;
+piston-connecting-rod-bearings;4;;;circlip ? cyl ?;8;;
+piston-connecting-rod-bearings;5;;;con rod cyl ?|con rod cap cyl ?;8;Connecting rod with its cap;
+piston-connecting-rod-bearings;6;;;small-end bush cyl ?;4;;
+piston-connecting-rod-bearings;7;;;big-end bolt ? cyl ?;8;;
+piston-connecting-rod-bearings;8;;;big-end nut ? cyl ?;8;;
+piston-connecting-rod-bearings;9;;;big-end shell * cyl ?;8;Big end bearing shells, set of eight halves;
+piston-connecting-rod-bearings;10;;duplicate;;;;the later fracture-split rod, same place as ref 5
+flywheel-clutch;1;10;;;;Flywheel housing;
+flywheel-clutch;2;10;;;;;in the flywheel housing
+flywheel-clutch;3;10;;;;;in the flywheel housing
+flywheel-clutch;4;10;;;;;in the flywheel housing
+flywheel-clutch;5;10;;;;;flywheel housing to block
+flywheel-clutch;6;10;;;;;flywheel housing to block
+flywheel-clutch;7;10;;;;;
+flywheel-clutch;8;10;;;;;
+flywheel-clutch;9;;;flywheel;1;;
+flywheel-clutch;10;;;starter ring gear;1;;
+flywheel-clutch;11;;;clutch dowel ?;3;Clutch cover dowel in the flywheel;
+flywheel-clutch;12;;;flywheel bolt ?;8;;
+flywheel-clutch;13;;outside;;;;clutch
+flywheel-clutch;14;;outside;;;;clutch
+flywheel-clutch;15;;outside;;;;clutch cover bolts
+flywheel-clutch;16;;outside;;;;clutch cover bolt washers
+flywheel-clutch;900;;outside;;;;clutch
+flywheel-clutch;901;;not a part;;;;
+
+# ---- 3 valve gear -------------------------------------------------------------------------------
+camshaft;1;;;camshaft;1;;
+camshaft;2;;;cam thrust plate;1;;
+camshaft;3;;;thrust plate bolt ?;2;;
+camshaft;4;5;;camshaft gear;1;Camshaft timing gear (same part number as the injection pump's);
+camshaft;5;5;;camshaft gear bolt;1;Camshaft gear centre bolt;drawn as the early M12 x 45 with its special washer; later engines have M12 x 40 and no washer
+camshaft;6;5;;camshaft gear washer;1;;early engines only
+camshaft;7;5;;camshaft gear plate;1;;
+camshaft;8;;;cam dowel pin;1;;
+camshaft;9;5;;camshaft gear hub bolt ?;3;;
+camshaft;10;5;;camshaft gear hub;1;;
+camshaft;11;5;duplicate;;;;second listing of the centre bolt
+valves-tappets;1;;duplicate;;;;the complete tappet: refs 2 to 5 together (the catalogue's drawing)
+valves-tappets;2;;;follower guide ?;8;Tappet guide;
+valves-tappets;3;;;guide bolt ?;8;Follower guide bolt;
+valves-tappets;4;;;follower roller ?;8;;
+valves-tappets;5;;;follower slide ?;8;Tappet (the brass slide in the guide);
+valves-tappets;6;;;inlet valve ?;4;;
+valves-tappets;7;;;exhaust valve ?;4;;
+valves-tappets;8;;;valve spring ?;8;;
+valves-tappets;9;;;spring cap ?;8;;
+valves-tappets;10;;;collet ? ?;16;;
+valves-tappets;11;;;pushrod ?;8;;
+valves-tappets;12;;;spring seat ?;8;;
+valves-tappets;13;;;stem seal ?;8;;
+valves-tappets;14;;;stem cap ?;8;;
+valves-tappets;900;;check;guide bolt washer ?;8;;eight washers are drawn under the guide bolts; that they are this line is a guess from the count
+rockershaft;1;;;rocker [1357];4;;eight handed rockers are drawn; the split by number here is only for counting
+rockershaft;2;;;rocker [2468];4;;as ref 1
+rockershaft;3;;;rocker bush ?;8;;
+rockershaft;4;;;rocker shaft spring ?;4;;between the two rockers of each cylinder (the drawing); wire and diameter are estimates
+rockershaft;5;;;rocker shaft;1;;
+rockershaft;6;;;rocker shaft plug ?;2;;
+rockershaft;7;;;rocker washer [2-7];6;;
+rockershaft;8;;check;rocker washer 1|rocker washer 8;2;;at the two end pedestals (the drawing); drawn the same as the other six
+rockershaft;9;;;adjusting screw ?;8;;
+rockershaft;10;;;adjusting nut ?;8;;
+rockershaft;11;;;rocker pedestal ?;5;Rocker pedestal;
+rockershaft;12;;;pedestal stud ?;3;;
+rockershaft;13;;;pedestal bolt ?;2;;
+rockershaft;14;;;pedestal nut ?;3;;
+
+# ---- 4 head -------------------------------------------------------------------------------------
+cylinder-head;1;;;cylinder head;1;;
+cylinder-head;2;;;valve guide ?;8;;
+cylinder-head;3;;;inlet seat insert ?;4;;
+cylinder-head;4;;;exhaust seat insert ?;4;;
+cylinder-head;5;;;head core plug;1;;
+cylinder-head;6;;check;head rear core plug;1;;in the rear end face (a seller); where on that face is a guess
+cylinder-head;7;;check;manifold stud [78];2;;which of the eleven holes take the two M8 studs is reasoned from where the ports lie, not known
+cylinder-head;8;;;manifold stud [1-6]|manifold stud 9;10;;seven are drawn, the ones that hold the exhaust manifold; where the other three go is not known
+cylinder-head;9;;check;head bolt 1[1-4];4;;four M10 x 117 and four M12 x 100 are drawn; which is ETC8808 and which ETC8810 is not confirmed
+cylinder-head;10;;;head bolt ?|head bolt 10;10;;
+cylinder-head;11;;check;head bolt 1[5-8];4;;as ref 9
+cylinder-head;12;;;head gasket;1;;one of four thicknesses is fitted, chosen by piston height
+cylinder-head;13;;check;glow plug cable;1;;drawn as one bare lead with four ring terminals; its route is a guess
+cylinder-head;14;;;glow plug nut ?;4;;
+cylinder-head;15;;;glow plug washer ?;4;;
+cylinder-head;16;;;glow plug lock washer ?;4;;drawn as a second plain washer
+cylinder-head;17;;;glow plug ?;4;;
+cylinder-head;18;10;;;;;
+cylinder-head;19;10;;;;;
+cylinder-head;20;10;;;;;
+cylinder-head;21;10;;;;;
+cylinder-head;22;10;;;;;
+cylinder-head;23;10;;;;;
+cylinder-head;24;10;;;;;
+cylinder-head;25;7;;;;;the coolant pipe adaptor: not drawn, nothing shows where on the head it goes
+cylinder-head;26;;;injector clamp stud ?;4;;
+cylinder-head;27;10;;;;;
+cylinder-head;28;10;;;;;
+cylinder-head;29;;;;;;on top of the head in the catalogue's drawing; where exactly is not known
+cylinder-head;30;;;;;;for the plug in ref 29
+cylinder-head;31;7;check;temperature sender;1;;drawn in the head's front end on the manifold side; where it really sits is not known
+cylinder-head;32;7;;temperature sender washer;1;;
+rocker-cover;1;;;rocker cover;1;;
+rocker-cover;2;;;rocker cover gasket;1;;
+rocker-cover;3;;;oil filler cap;1;;
+rocker-cover;4;;;rocker cover bolt ?;3;;
+rocker-cover;5;;;rocker cover bolt washer ?;3;;
+rocker-cover;6;;variant;;;;the plastic cover with Tdi lettering over the rocker cover: not on every engine
+injectors-pipes;6;4;check;injector body ?|injector nozzle nut ?|injector nozzle ?|injector needle ?|injector intermediate disc ?|injector stop sleeve ?|injector lower spring ?|injector guide piece ?|injector pressure pin ?|injector upper spring ?|injector shim ?|injector edge filter ?;48;Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar);drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate
+injectors-pipes;7;4;;injector clamp ?;4;;
+injectors-pipes;10;4;;injector clamp nut ?;4;;
+injectors-pipes;13;4;;injector roll pin ?;4;;under the heel of each injector clamp (the drawing); size estimated
+injectors-pipes;14;4;;injector washer ?;4;;
+injectors-pipes;900;;duplicate;;;;second listing of ref 9
+
+# ---- 5 timing case ------------------------------------------------------------------------------
+front-cover;1;;;timing gear housing|oil pump cover plate|oil pump cover screw ?;9;Timing gear housing (the catalogue's inner timing belt cover), with the oil pump's cover plate and its seven screws;the cover plate and screws are not listed apart from the housing; they are drawn with the oil system
+front-cover;2;6;;oil pump outer rotor;1;;tooth shape and size are estimates (9 teeth, from photos)
+front-cover;3;6;;oil pump inner rotor;1;;tooth shape and size are estimates (8 teeth, from photos)
+front-cover;4;6;;relief valve spring;1;;68 mm free length (the manual)
+front-cover;5;6;;relief valve plunger;1;;
+front-cover;6;6;check;relief valve plug;1;;drawn as an M12 hexagon plug; the catalogue's drawing shows a small dished cap
+front-cover;7;;;camshaft oil seal;1;;
+front-cover;8;;;crankshaft front oil seal;1;;
+front-cover;9;;check;housing locating pin ?;4;;two are drawn, between housing and block; where they sit is a choice, and where the other two go is not known
+front-cover;10;;;housing gasket;1;;
+front-cover;11;;check;housing bolt [89];2;;which holes take the 80, 35 and 25 mm bolts is not in any source found: the choice is HOUSING_BOLT_L in timing.py
+front-cover;12;;check;housing bolt [145];3;;as ref 11
+front-cover;13;;check;housing bolt [2367]|housing bolt 10;5;;as ref 11
+front-cover;14;;;front cover|fan hub;2;;the fan pulley's bearing is drawn as a hub that turns on the cover's spindle
+front-cover;15;;;front cover dust seal;1;;
+front-cover;16;;check;front cover bolt [24679];5;;which hole takes which length is not in any source found (the choice is COVER_BOLT_L in timing.py), except that a 110 is the bolt inside the housing
+front-cover;16b;;check;front cover bolt 1|front cover bolt 11;2;;as ref 16
+front-cover;17;;check;front cover bolt 3|front cover bolt 10;2;;as ref 16
+front-cover;18;;check;front cover bolt 8|front cover bolt 14;2;;as ref 16
+front-cover;19;;check;front cover bolt 1[23];2;;as ref 16
+front-cover;20;;check;front cover bolt 5;1;;as ref 16
+front-cover;21;;;pump access plate;1;;
+front-cover;22;;;access plate gasket;1;;
+front-cover;23;;;access plate bolt ?;3;;
+front-cover;24;;;front cover gasket;1;;
+front-cover;25;;;injection pump stud ?;3;;
+front-cover;26;;duplicate;;;;probably the idler stud, listed again under timing-belt-tensioner 7
+front-cover;27;;check;front cover pin ?;2;;between cover and housing; where on the joint is a choice
+front-cover;28;;;front cover sealing washer;1;;round the cover bolt inside the housing, between cover and housing (an owner's post)
+front-cover;29;7;;;;;the two hose clips on the front cover: not drawn, nothing shows where they sit
+front-cover;30;6;duplicate;;;;second listing of ref 2
+timing-belt-tensioner;1;;;timing belt;1;;
+timing-belt-tensioner;2;;;tensioner pulley|tensioner hub;2;;its design is a guess: no photo showed it off the engine
+timing-belt-tensioner;3;;;tensioner washer;1;;early tensioner only
+timing-belt-tensioner;4;;check;tensioner bolt;1;;catalogue: M10 x 65 flanged (early) or an M10 x 20 socket head bolt (later tensioner); drawn M10 x 50, which is what the drawn sleeve and pad take
+timing-belt-tensioner;5;;;idler pulley|idler hub;2;;
+timing-belt-tensioner;6;;;idler washer;1;;early idler only
+timing-belt-tensioner;7;;check;idler stud;1;;catalogue: M10 x 25 or M10 x 30 stud; drawn 49 mm long
+timing-belt-tensioner;8;;;idler nut;1;;
+timing-belt-tensioner;999;;not a part;;;;
+injection-pump;16;5;;injection pump gear;1;Injection pump timing gear (same part number as the camshaft's);
+injection-pump;17;5;;pump gear plate;1;;
+injection-pump;18;5;;pump gear bolt ?;3;;
+
+
+# ---- 6 oil system -------------------------------------------------------------------------------
+oil-filter;1;;check;oil filter adaptor;1;;a plain block with the right fittings in guessed places; sellers' photos show a more shapely casting
+oil-filter;2;;;oil thermostat;1;;inside the adaptor
+oil-filter;3;;;waxstat adaptor;1;Thermostat cap (the catalogue's waxstat adaptor);
+oil-filter;4;;;waxstat adaptor O-ring;1;;
+oil-filter;5;;;oil pressure switch;1;;where on the adaptor it screws in is a guess
+oil-filter;6;;;waxstat adaptor bolt ?;2;;
+oil-filter;7;;;oil pressure switch washer;1;;
+oil-filter;8;;;oil filter;1;;size estimated
+oil-filter;9;;;oil filter adaptor bolt ?;4;;
+oil-filter;10;;;oil filter adaptor gasket;1;;
+oil-filter;11;;;oil thermostat spring;1;;
+oil-filter;12;;;oil thermostat washer ?;2;;
+oil-filter;900;;;oil pressure switch adaptor;1;;
+sump;1;;;sump;1;;depths estimated; the deep well is at the rear (the catalogue's drawing, photos)
+sump;2;;;sump drain plug;1;;where on the well it sits is a guess
+sump;3;;;sump drain plug washer;1;;
+sump;4;;check;oil dipstick blade|oil dipstick cap|oil dipstick handle;3;;drawn as its yellow handle, rubber cap and stick (oil system v3); the stick's run inside the engine, its length and the marks are estimates
+sump;5;;check;oil dipstick tube;1;;from the owner's two photos (2026-12-08): into the round boss low on the manifold side's skirt (block v12), up past the alternator to a bracket screwed to the block, then up behind the water pump housing; that the boss is the one in the photo is a reading (a bracket hides it), the bends are estimates
+sump;6;;;oil dipstick tube O-ring;1;;
+sump;7;;;oil dipstick tube screw;1;;the dipstick tube's bracket screw, into a boss on the block (block v12)
+sump;8;;;sump screw *;22;;
+sump;9;;;oil drain pipe;1;Oil drain pipe inside the sump;on the two-bolt flange inside the crankcase mouth (photo)
+sump;10;;;oil drain pipe gasket;1;;
+sump;11;;;oil drain pipe bolt ?;2;;
+sump;12;;;oil pick-up pipe;1;Oil pick-up pipe with strainer, flange and bracket;its run is from a photo: down the manifold side, strainer under main cap 4
+sump;13;;;oil pick-up O-ring;1;;
+sump;14;;;oil pick-up flange screw;1;;
+sump;15;;;oil pick-up bracket bolt ?;2;;
+sump;16;;not a part;;;;
+jet-adaptors;1;;check;piston cooling jet [13];2;;under main bearing webs 2 and 4 with the tubes running up the crank bay's wall: where they really sit and how the tubes run is an estimate
+jet-adaptors;2;;check;piston cooling jet [24];2;;as ref 1
+jet-adaptors;3;;;piston cooling jet bolt ?;4;Banjo bolt of a piston cooling jet (with its non-return valve);
+jet-adaptors;4;1;;coolant drain plug;1;Coolant drain plug in the block;
+jet-adaptors;5;1;;coolant drain plug washer;1;;
+jet-adaptors;6;;;breather drain pipe gasket;1;;
+jet-adaptors;7;;;breather drain pipe;1;Breather drain pipe on the outside of the block;on the two-bolt oval port of the cam side; its shape is from the catalogue's drawing
+jet-adaptors;8;;;breather drain pipe bolt ?;2;;
+
+# ---- later sections -----------------------------------------------------------------------------
+injection-pump;5;;variant;;;;another version of the pump in ref 1
+injection-pump;9;;duplicate;;;;second listing of ref 4
+thermostat-housing;900;;duplicate;;;;second listing of ref 1
+manifolds;6;;duplicate;;;;the two M8 studs of cylinder-head 7
+manifolds;13;;duplicate;;;;seven of the ten studs of cylinder-head 8
+turbocharger;17;;;;;;the owner's engine has its EGR blanked off with a plate, and his exhaust temperature probe is fitted in that plate: draw it so in section 9 (whether this catalogue plate is that one is to settle then)
+turbocharger;18;;variant;;;;EGR: blanked off on the owner's engine
+
+# ---- 7 cooling ----------------------------------------------------------------------------------
+coolant-pump;1;;;coolant pump|coolant pump rotor;2;Water pump;drawn as two parts: the body with its long arm, and the rotor (shaft, impeller, hub)
+coolant-pump;2;;;coolant pump gasket;1;;
+coolant-pump;3;;;coolant pump bolt ?;5;;
+coolant-pump;4;;check;bypass pipe stub 1;1;;drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe
+coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo (+/- 15 mm); everything along the engine is an estimate
+coolant-pump;6;;;coolant pump long bolt ?;3;;through the pump's arm, the housing and the P gasket into the block
+coolant-pump;7;;;;;;hose bracket: not drawn, nothing shows where it sits
+coolant-pump;8;10;;;;;the tensioner's stud: with the ancillary belt in section 10
+coolant-pump;9;10;;;;;ancillary belt tensioner: section 10 (its pad on the pump housing is drawn)
+coolant-pump;10;10;;;;;the tensioner's nut: section 10
+coolant-pump;11;;;P gasket;1;;
+coolant-pump;12;;check;pump housing stud;1;;drawn at the lower end of the P gasket's leg; where it really sits is an estimate
+coolant-pump;13;;check;pump housing bolt;1;;where it sits is an estimate
+coolant-pump;14;;;;;;M8 x 130 bolt: not drawn, what it holds is not known
+coolant-pump;15;;;pump housing stud nut;;;one of the two is drawn (as a plain nut, on the stud); where the second goes is not known
+coolant-pump;16;;;coolant pump pulley;1;;
+coolant-pump;17;;;coolant pump pulley bolt ?;3;;
+coolant-pump;18;;;bypass hose;1;;
+coolant-pump;19;;;bypass hose clip ?;2;;
+cooling-fan-belt;1;;check;fan;1;;eleven blades counted on the catalogue's drawing; its diameter and blade shape are estimates
+cooling-fan-belt;2;;check;viscous coupling;1;;sizes are estimates; its nut is drawn M20, the real one is bigger
+cooling-fan-belt;3;;;fan pulley;1;;
+cooling-fan-belt;4;;;fan pulley bolt ?;4;;
+cooling-fan-belt;5;10;;;;;the ancillary belt: section 10, with the alternator and the power steering pump it also runs round
+cooling-fan-belt;6;;;fan bolt ?;4;;drawn as hexagon bolts (the catalogue also lists socket screws)
+thermostat-housing;1;;check;thermostat housing;1;;the version without air conditioning; its shape beyond the catalogue's drawing and its place on the head's front end are estimates
+thermostat-housing;2;;;thermostat;1;;
+thermostat-housing;3;;;thermostat housing plug O-ring;1;;
+thermostat-housing;4;;;thermostat housing plug;1;;drawn as a hexagon plug
+thermostat-housing;5;;check;bypass pipe stub 2;1;;as coolant-pump 4
+thermostat-housing;6;;;thermostat elbow;1;;the version without air conditioning
+thermostat-housing;7;;;thermostat elbow bolt ?;2;;
+thermostat-housing;8;;;thermostat housing gasket;1;;
+thermostat-housing;9;;;thermostat housing bolt ?;4;;
+thermostat-housing;10;;;temperature sensor;1;;
+thermostat-housing;901;;variant;;;;the fan switch of cars with air conditioning
+
+# ---- 8 fuel -------------------------------------------------------------------------------------
+fuel-pump;1;;;fuel lift pump|lift pump spacer;2;Fuel lift pump with its insulating block;the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes
+fuel-pump;2;;check;lift pump gasket ?;2;;the drawing shows a gasket each side of the insulating block, the list has one
+fuel-pump;3;;;lift pump bolt ?;2;;
+injection-pump;1;;check;injection pump|injection pump hub|pump hub nut|pump governor cover*|pump compensator *|pump throttle *|pump full load screw*|pump idle screw*|pump max speed screw*|pump timing cover *|pump delivery valve ?|pump rear plate|pump nameplate;53;Fuel injection pump (Bosch VE) with its drive hub and nut;drawn as the pump without EGR (fuel v2): the governor cover, the boost compensator (diaphragm, spring, star wheel, cone pin, guide pin, reverse lever) and the throttle linkage part by part, after Bosch's sectional drawing and photos of a genuine ERR4419; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. Sizes inside the outline, the unions and the plate on its block side are estimates. How far forward it sits and how far it leans (33 degrees) come from one photo and the three studs
+injection-pump;2;;variant;;;;EGR control: blanked off on the owner's engine (to ask: is the switch still on his pump?)
+injection-pump;3;;unclear;;;;a banjo bolt drawn with the pump itself: which union it is, is not settled (the boost pipe's on the compensator, perhaps: section 9)
+injection-pump;4;;variant;;;;EGR control: blanked off on the owner's engine (to ask: is the potentiometer still on his pump?)
+injection-pump;6;;variant;;;;pumps with the immobiliser's fuel cut valve
+injection-pump;7;;variant;;;;pumps with the immobiliser's fuel cut valve
+injection-pump;8;;;pump stop solenoid|pump stop solenoid boot;2;;with the rubber boot over its terminal
+injection-pump;10;;;injection pump gasket;1;;
+injection-pump;11;;;injection pump nut ?;3;;
+injection-pump;12;;check;pump bracket;1;Injection pump support bracket;no photo shows it on the engine. Drawn as the late cast bracket on the three spare holes of the breather side cover (that cover has six holes and three bolts of its own; the catalogue gives this bracket three bolts, M8 x 25 early and M8 x 50 late), reaching to a steel plate on the pump
+injection-pump;13;;;pump bracket nut ?;2;;
+injection-pump;14;;;pump bracket screw ?;2;;
+injection-pump;15;;;pump bracket bolt ?;3;;the M8 x 50 of the late bracket
+injection-pump;19;;check;pump inlet banjo bolt;1;Banjo bolt of the pump's inlet union;where the two unions sit on the pump is an estimate; the bolt holds the end of the car's feed pipe (the pipe itself, the filter and the return to the tank are the car's, not drawn)
+injection-pump;20;;;pump banjo washer [12];2;;
+injection-pump;21;;check;harness bracket;1;;under the outer flange nut; shape from the catalogue's drawing
+injection-pump;22;;;pump banjo washer [34];2;;
+injection-pump;23;;check;pump return banjo bolt;1;Banjo bolt of the pump's return union;it holds the end of the injectors' spill return pipe; where the union sits is an estimate
+injectors-pipes;1;;check;spill return pipe;1;;hose between a banjo eye on each injector and on down to the pump's return union (the drawing and a photo of an engine); its run down to the pump is an estimate
+injectors-pipes;2;;check;injector pipe 1;1;;the four pipes take the shortest tidy route here; real ones are bent to equal lengths
+injectors-pipes;3;;check;injector pipe 2;1;;see cylinder 1
+injectors-pipes;4;;check;injector pipe 3;1;;see cylinder 1
+injectors-pipes;5;;check;injector pipe 4;1;;see cylinder 1
+injectors-pipes;8;;;spill banjo bolt ?;4;;
+injectors-pipes;9;;;spill washer ?;8;;
+injectors-pipes;11;;check;pipe clip [12];2;;where the clips sit is an estimate
+injectors-pipes;12;;check;pipe clip [34];2;;where the clips sit is an estimate

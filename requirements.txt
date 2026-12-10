@@ -1,0 +1,10 @@
+# Drawing the parts
+build123d
+bd_warehouse
+numpy
+scipy
+shapely
+# Checking fits, building the web page and the animation
+trimesh
+pillow
+vtk

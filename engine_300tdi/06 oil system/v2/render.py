@@ -1,0 +1,42 @@
+"""Pictures of the oil system, on its own and on the engine.
+
+    python "engine_300tdi/06 oil system/v2/render.py"
+
+Run oil_system.py first, and the generators of the other sections (this reads their STL parts).
+
+    picture.png             the oil system's own parts: from the cam side below, and from above
+    picture pump.png        the oil pump in the back of the timing gear housing, cover plate off
+    picture underside.png   the engine from below with the sump drawn see-through
+    picture engine.png      the engine so far
+"""
+import pathlib
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = next(p for p in HERE.parents if (p / "partlib").is_dir())
+ENGINE = next(p for p in HERE.parents if (p / "tdi300.py").is_file())
+sys.path.insert(0, str(ROOT))
+from partlib import look  # noqa: E402
+
+BLOCK = ENGINE / "01 block" / "v10"
+CRANK = ENGINE / "02 crank and pistons" / "v4"
+GEAR = ENGINE / "03 valve gear" / "v4"
+HEAD = ENGINE / "04 head" / "v3"
+TIMING = ENGINE / "05 timing case" / "v4"
+NOT_PUMP = ("sump", "oil pick-up", "oil drain", "breather drain", "oil filter", "oil thermostat", "waxstat", "oil pressure", "piston cooling",
+            "oil pump cover", "timing belt", "housing gasket", "housing bolt", "housing locating", "injection pump", "crankshaft", "crank gear", "camshaft",
+            "pump gear", "pump hub", "tensioner", "idler", "front cover", "pump access", "access plate")
+
+
+def main():
+    print(look.picture(HERE, size=(1300, 900), views=[("from the cam side, below", (0.6, -1.0, -0.55)), ("from the manifold side, above", (0.5, 1.0, 0.6))]))
+    print(look.picture([HERE, TIMING], out=str(HERE / "picture pump.png"), size=(1300, 950), hide=NOT_PUMP,
+                       views=[("the back of the timing gear housing: rotors, relief valve, pump inlet (cover plate off)", (-1.0, -0.15, -0.25))]))
+    print(look.picture([HERE, TIMING, CRANK, BLOCK], out=str(HERE / "picture underside.png"), size=(1300, 950), ghost=("sump",), hide=("sump screw", "sump drain"),
+                       views=[("from below, sump see-through (crank pulley at the top left, flywheel at the bottom right)", (0.25, 0.3, -1.0))]))
+    print(look.picture([HERE, TIMING, HEAD, GEAR, CRANK, BLOCK], out=str(HERE / "picture engine.png"), size=(1300, 950),
+                       views=[("front-right, below (cam side)", (0.9, -1.1, -0.35)), ("front-left, above (manifold side)", (1.0, 1.1, 0.5))]))
+
+
+if __name__ == "__main__":
+    main()

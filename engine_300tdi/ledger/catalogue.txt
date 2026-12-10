@@ -1,0 +1,618 @@
+# Land Rover parts catalogue, Defender 300Tdi engine: every line of the 32 diagrams, as listed on
+# lrworkshop.com/diagrams/land-rover-defender-engine/300tdi (read 2026-12-07).
+#
+# One line per catalogue entry:   ref;part number;name;quantity;superseded by;applies to
+#   ref            the number on the diagram. Several lines with one ref are alternatives for the
+#                  same place on the engine (old and new numbers, early and late engines, sizes).
+#                  A letter after the ref (16b) was added here where one ref holds two different parts.
+#   quantity       X = as required (selected on assembly)
+#   900, 901, 999  entries the catalogue lists without a place on the diagram
+# Names are the catalogue's, shortened. tools/ledger.py reads this file; do not reorder the columns.
+
+## cylinder-block
+1;ERR1919;Cylinder block;1;ERR6242;
+1;ERR6242;Cylinder block;1;;
+2;501593;Pin;10;;
+3;ERC4996;Core plug;6;;
+4;ETC8442;Camshaft bearing, front;1;;
+5;90519055;Camshaft bearing, rear;3;;
+6;ETC8074;Bolt;8;;
+7;ERR3419;Setscrew, main bearing cap;2;;
+8;ERR2767;Jet, camshaft oil;1;;
+9;247127;Plug, cylinder block oil way;2;;
+10;FRC2482;Ring dowel, 15.0 mm;2;;
+11;ETC4922;Plug, gallery pipe;2;;
+12;ERR5034;Plug, camshaft blanking;3;;
+13;ETC8352;Ring dowel, head to block;2;;
+14;ERR913;Crankshaft T seal;2;;
+15;ERR4179;Crankshaft rear oil seal;1;;to engine 16L39342A
+15;ERR6818;Crankshaft rear oil seal;1;LUF100430;from engine 16L39343A to VIN WA138479
+15;LUF100430;Crankshaft rear oil seal;1;;from VIN WA138480 (1998)
+16;ERR4861;Gasket, rear oil seal housing;1;ERR6811;to engine 16L39342A
+16;ERR6811;Gasket, rear oil seal housing;1;;from engine 16L39343A
+17;FS108256;Bolt, M8 x 25, flanged;5;;
+17;FS108257L;Bolt, M8 x 25, flanged;5;FS108256;
+
+## crankshaft-bearings
+1;ERR2112;Crankshaft;1;;to VIN 6A764257 (2006)
+1;LEF500040;Crankshaft;1;;from VIN 6A764257 (2006)
+1;LR018701;Crankshaft;1;;from VIN 6A764257 (2006)
+2;8566L;Bush, crankshaft;1;LFB500050;to VIN 6A764257 (2006)
+2;LFB500050;Bush, crankshaft;1;;from VIN 6A764257 (2006)
+3;ERR3987;Key, crankshaft;2;ERR5215;
+3;ERR5215;Key, crankshaft;2;;
+4;ERR1630;Dowel, flywheel to crankshaft;1;;
+5;RTC4783;Set of crankshaft bearings, standard;1;STC3395;
+5;RTC478310;Set of crankshaft bearings, 0.010 in undersize;1;;
+5;STC3395;Set of crankshaft bearings, standard;1;;
+6;538131;Crankshaft thrust washers, pair, 0.0025 in oversize;X;;
+6;538132;Crankshaft thrust washers, pair, 0.005 in oversize;X;;
+6;RTC2825;Crankshaft thrust washers, pair, standard;X;;
+7;ERR2220;Crankshaft pulley with torsional vibration damper;1;;
+8;ERR2100;Mud flinger, crankshaft pulley;1;;
+9;ERR4707;Pulley, crankshaft (timing belt);1;LHH100660;to VIN VA117353 (1997)
+9;LHH100660;Pulley, crankshaft (timing belt);1;;from VIN VA117354 (1997)
+10;ERR4710;O ring, crankshaft pulley;1;;
+11;ERR5087;Bolt, crankshaft pulley;1;;
+12;ERR1564;Washer, crankshaft pulley;1;;
+
+## piston-connecting-rod-bearings
+1;ERR2410;Piston, standard;4;;
+1;STC298210;Piston, 0.010 in oversize;4;;
+1;STC298220;Piston, 0.020 in oversize;4;;
+2;STC958;Piston ring kit;4;;
+3;ERR703;Gudgeon pin;4;;
+4;266945;Circlip, piston;8;;
+5;ERR2418;Connecting rod;4;LR007414;to engine 16L07958C
+5;LR007414;Connecting rod, fracture split;4;;from engine 16L07959C
+5;LR007891;Connecting rod, fracture split;4;;from engine 16L07959C
+6;ERR2419;Bush, connecting rod small end;4;;
+7;ETC7357;Bolt, connecting rod;8;;to engine 16L07958C
+8;ETC8191;Nut, connecting rod;8;;to engine 16L07958C
+9;LR007416;Set of big end bearings, standard, split rod;1;;from engine 16L07959C
+9;LR007417;Set of big end bearings, 0.010 in undersize;1;;from VIN 6A718588 (2006)
+9;RTC2993;Set of big end bearings, standard;X;;to engine 16L07958C
+9;RTC299310;Set of big end bearings, 0.010 in undersize;X;;to engine 16L07958C
+10;LR007414;Connecting rod, fracture split;4;;from engine 16L07959C
+
+## flywheel-clutch
+1;ERR4723;Housing assembly, clutch (flywheel housing);1;;
+2;TE110061L;Stud, M10 x 30;9;;
+3;TE110051;Stud, M10 x 25;1;TE110051L;
+3;TE110051L;Stud, M10 x 25;1;;
+4;ERC7295;Wading plug;1;UYP500090;
+4;UYP500090;Wading plug;1;;
+5;FS110301L;Bolt, M10 x 30, flanged;6;FS110306;
+5;FS110306;Bolt, M10 x 30, flanged;6;;
+6;FB110071L;Bolt, M10 x 35, flanged;6;;
+7;WA110061L;Washer, M10, flat;2;;
+8;ERC9404;Harness bracket;2;;
+9;ERR4908;Flywheel;1;;
+9;ERR719;Flywheel;1;;
+10;568431;Ring gear, flywheel;1;;
+11;502116;Dowel (listed as flywheel to crankshaft);3;;
+12;ERR4574;Bolt, flywheel to crankshaft;8;;
+13;FTC575;Clutch cover assembly;1;URB100760;to VIN WA138479 (1998)
+13;URB100760;Clutch pressure plate;1;;from VIN WA138480 (1998)
+14;FTC1994;Clutch plate, heavy duty;1;UQB000130;
+14;FTC2149;Clutch driven plate;1;UQB500030;
+14;UQB000130;Clutch driven plate, heavy duty, 242 mm;1;;
+14;UQB500030;Clutch driven plate, normal duty, 235 mm;1;;
+15;SX108201L;Bolt, M8 x 20;6;;
+16;WL108001L;Washer, M8, spring;6;;
+900;FTC4177;Clutch release bearing;1;UTJ100210;
+900;UTJ100210;Clutch release bearing;1;;
+901;LR009366;Clutch kit;1;;
+901;STC8358;Clutch kit;1;LR009366;
+
+## camshaft
+1;ERR3547;Camshaft;1;;
+2;ERR3754;Plate, camshaft retaining;1;;
+3;FS106167;Bolt, M6 x 16, flanged;2;;
+3;FS106167L;Bolt, M6 x 16, flanged;2;;
+4;ERR3545;Pulley, camshaft (timing belt);1;;
+5;BX112091;Bolt, M12 x 45;1;;to VIN TA999222 (1996)
+5;FS112401L;Bolt, M12 x 40;1;FS112406;from VIN VA999223 (1997)
+5;FS112406;Bolt, M12 x 40;1;;
+6;BDU1496L;Washer, special;1;;to VIN TA999222 (1996)
+7;ERR2216;Plate, camshaft pulley retaining;1;;
+8;ERR4709;Dowel pin, camshaft;1;;
+9;FS108161L;Screw, M8 x 16, flanged;3;;
+10;ERR3756;Hub, camshaft pulley;1;;
+11;FS112401L;Bolt, M12 x 40;1;FS112406;from VIN VA999223 (1997)
+11;FS112406;Bolt, M12 x 40;1;;
+
+## valves-tappets
+1;RTC6564;Tappet (listed as hydraulic);8;;
+2;502473;Slide, tappet guide;8;;
+3;ETC4246;Bolt;8;;
+4;ERR561;Roller, tappet guide;8;;
+5;ERR607;Tappet (listed as mechanical);8;;
+6;ERR3777;Inlet valve;4;;
+7;ERR1156;Exhaust valve;4;;
+8;ERR4640;Valve spring, single;8;;
+9;ETC4068;Cap, valve spring;8;;
+10;ETC4069;Cotter, valve;16;;
+11;546799;Push rod;8;;
+12;ETC8193;Seat, valve spring;8;;
+13;ETC8663;Seal, valve stem;8;;
+14;ERR4175;Cap, valve stem;8;LJC100270;to VIN VA128878 (1997)
+14;LJC100270;Cap, valve stem;8;;from VIN VA128879 (1997)
+900;273069;Washer, sealing;8;;
+
+## rockershaft
+1;ERR3343;Rocker assembly, RH;4;;
+2;ERR3342;Rocker assembly, LH;4;;
+3;ERR1203;Bush, rocker arm;8;;
+4;ERR2405;Spring, rocker shaft;4;;
+5;ERR4848;Rocker shaft;1;;
+6;ERR3457;Plug;2;;
+7;ERR1209;Spacer, rocker shaft;6;;
+8;ERR2732;Spacer;2;;
+9;ERR4883;Screw, tappet adjustment;8;;
+10;ERR560;Nut, locking;8;;
+11;ERR3779;Clamp, rocker shaft;5;;
+12;ERR4687;Stud, rocker shaft;3;;
+13;FB108101L;Bolt, M8 x 50, flanged;2;;
+14;FN108046;Nut, M8, flanged;3;;
+14;FN108047L;Nut, M8, flanged;3;FN108046;
+
+## cylinder-head
+1;ERR5027;Cylinder head, less core plugs;1;LDF500180;
+1;LDF500180;Cylinder head;1;;
+2;LGJ100880;Valve guide;8;;
+3;ERR2396;Insert, inlet valve seat;4;;from engine 16L00088L
+4;ERR3753;Insert, exhaust valve seat;4;;
+5;525497;Core plug;1;;
+6;524765;Core plug;1;;
+7;TE108051L;Stud, M8 x 25;2;TE108052;
+7;TE108052;Stud, M8 x 25;2;;
+8;TE110071;Stud, M10 x 35;10;;
+9;ETC8808;Bolt, cylinder head;4;;
+10;ERR1939;Bolt, cylinder head, M12 x 140;10;;
+11;ETC8810;Bolt, cylinder head;4;;
+12;ERR5261;Cylinder head gasket, 1 hole, 1.30 mm;X;LVB500200;
+12;ERR5262;Cylinder head gasket, 2 holes, 1.40 mm;X;LVB500210;
+12;ERR5263;Cylinder head gasket, 3 holes, 1.50 mm;X;LVB500220;
+12;ERR7154;Cylinder head gasket, 1.60 mm;X;LVB500230;
+12;LVB500200;Cylinder head gasket, 1 hole, 1.30 mm;X;;
+12;LVB500210;Cylinder head gasket, 2 holes, 1.40 mm;X;;
+12;LVB500220;Cylinder head gasket, 3 holes, 1.50 mm;X;;
+12;LVB500230;Cylinder head gasket, no hole, 1.60 mm;X;;
+13;AMR2425;Glow plug cable;1;;
+14;NH104041L;Nut, M4;4;;
+15;WA104001L;Washer, M4, plain;4;WA104002;
+15;WA104002;Washer, M4, plain;4;;
+16;WE104001L;Washer, M4, shakeproof;4;;
+17;ETC8847;Glow plug;4;;
+18;ETC8036;Lifting bracket, rear;1;;
+19;FS108256;Bolt, M8 x 25, flanged;2;;
+19;FS108257L;Bolt, M8 x 25, flanged;2;FS108256;
+20;CP108251L;P clip;1;;
+21;PRC2979;Clipping bracket, steel;1;;
+22;390939;Bush;1;;
+23;ETC8031;Lifting bracket, front;1;;
+24;FS108207L;Bolt, M8 x 20, flanged;2;;
+25;624091;Adaptor, coolant pipe;1;;
+26;ERR1019;Stud, injector clamp;4;;
+27;ERC9404;Harness bracket;1;;
+28;FS108161L;Screw, M8 x 16, flanged;1;;
+29;ETC5577;Drain plug;1;;
+30;FRC4808;Washer, sealing;1;;
+31;ERR2081;Temperature sensor;1;;
+32;ERR894;Washer, copper;1;;
+
+## rocker-cover
+1;8510243;Rocker cover assembly;1;;
+1;ERR4691;Rocker cover assembly;1;8510243;
+2;ERR2409;Gasket, rocker cover;1;;
+3;ERR5041;Oil filler cap;1;;
+4;ERR4834;Screw;3;;
+5;ERR3424;Sealing washer, rocker cover;3;;
+6;ERR4632;Engine top cover;1;;
+
+## front-cover
+1;ERR4664;Timing belt cover, inner (timing gear housing);1;;
+2;ERR1040;Oil pump rotor, outer;1;;
+2;STC3407;Oil pump rotor, outer;1;;
+3;ERR1041;Oil pump rotor, inner;1;;
+4;ERR1084;Oil pressure relief spring;1;;
+5;ERR1085;Plunger, oil pump relief valve;1;;
+6;ERR1086;Plug;1;;
+7;ERR3356;Camshaft oil seal;1;;
+8;ERR4575;Crankshaft front oil seal, inner;1;;
+9;6395L;Pin;4;;
+10;ERR4860;Gasket, timing gear housing;1;;
+11;FB108161L;Bolt, M8 x 80, flanged;2;;
+12;FB108071L;Bolt, M8 x 35, flanged;3;;
+13;FS108256;Bolt, M8 x 25, flanged;5;;
+13;FS108257L;Bolt, M8 x 25, flanged;5;FS108256;
+14;ERR7146;Timing case front cover (includes the fan pulley bearing);1;;
+15;ERR4576;Seal, timing case outer, Viton;1;;to engine 15L01620A
+15;ERR7143;Seal, timing case outer, dual lipped;1;;from engine 15L01621A
+16;FB108071L;Bolt, M8 x 35, flanged;5;;
+16b;FB108081L;Bolt, M8 x 40, flanged;2;;
+17;FB108201L;Bolt, M8 x 100, flanged;2;;
+18;FB108221;Bolt, M8 x 110, flanged;2;;
+19;FB108101;Bolt, M8 x 50, flanged;2;;
+20;FS108256;Bolt, M8 x 25, flanged;1;;
+20;FS108257L;Bolt, M8 x 25, flanged;1;FS108256;
+21;ERR1560;Timing case inspection plate;1;;
+21;ERR7249;Timing case inspection plate;1;;without air conditioning
+22;ERR1561;Gasket, timing case inspection plate;1;ERR7250;
+22;ERR7250;Gasket, timing case inspection plate;1;;
+23;FS108256;Bolt, M8 x 25, flanged;3;;
+23;FS108257L;Bolt, M8 x 25, flanged;3;FS108256;
+24;ERR4120;Gasket, timing case front cover;1;ERR7293;
+24;ERR7293;Gasket, timing case front cover;1;;
+25;TE108061L;Stud, M8 x 30;3;;
+26;TE110051L;Stud, M10 x 25;1;;
+27;ERR3286;Pin, front cover securing;2;;
+28;ERR2344;Washer, sealing;1;;
+29;ERR4824;Clip, coolant hose;2;;
+30;STC3407;Oil pump rotor, outer;1;;
+
+## timing-belt-tensioner
+1;ERR1092;Timing belt;1;;
+2;ERR1972;Tensioner, timing belt;1;LHP100860;to VIN VA117353 (1997)
+2;LHP100860;Tensioner, timing belt;1;;from VIN VA117354 (1997)
+3;ERR900;Washer, timing belt tensioner;1;;early tensioner only
+4;FB110131;Bolt, flanged;1;;early tensioner only
+4;SS110201E;Socket head bolt, M10 x 20;1;;
+5;ETC8560;Idler, timing belt;1;;to VIN VA117353 (1997)
+5;LHV100150;Idler pulley, timing belt;1;;from VIN VA117354 (1997)
+6;ERR1973;Washer, slotted;1;;early idler only
+7;TE110051L;Stud, M10 x 25;1;;to engine 23L38372B
+7;TE110061L;Stud, M10 x 30;1;;to engine 23L38372B
+8;FN110046;Nut, M10, flanged;1;;
+8;FN110047;Nut, M10, flanged;1;FN110046;
+8;FX110041L;Nut, M10, flanged;1;;to engine 23L38372B
+8;FX110047L;Nut, M10, locking flange;1;FY110046;
+8;FY110041;Nut, M10, flanged;1;FY110046;
+8;FY110046;Nut, M10, nyloc, flanged;1;;
+8;LYH100500;Nut, M10, flanged;1;FY110041;from engine 23L38373B
+999;STC4095K;Timing cover replacement kit;1;STC4095L;VIN MA939976 to VA101256 (1995 to 1997)
+999;STC4095L;Timing belt kit;1;;VIN MA939976 to VA101256 (1995 to 1997)
+999;STC4096K;Timing belt conversion kit;1;STC4096L;VIN VA101257 to VA129096 (1997)
+999;STC4096L;Timing belt kit;1;;VIN VA101257 to VA129096 (1997)
+
+## oil-filter
+1;ERR2317;Adaptor, oil filter;1;;
+2;ERC5923;Engine oil thermostat;1;;
+3;ERR2241;Waxstat adaptor;1;;
+4;ERC5913;O ring;1;;
+5;PRC6387;Oil pressure switch;1;;
+6;FS106167L;Bolt, M6 x 16, flanged;2;;
+7;ADU6847L;Washer, copper;1;;
+7;AFU1887L;Washer, sealing;1;;
+7;MDY100080L;Washer, sealing, 12 x 18;1;;
+8;ERR3340;Engine oil filter;1;;
+9;FS110301L;Bolt, M10 x 30, flanged;4;FS110306;
+9;FS110306;Bolt, M10 x 30, flanged;4;;
+10;ERR3283;Gasket, cylinder block to oil filter adaptor;1;;
+11;ERC3727;Spring;1;;
+12;ERC3725;Washer;2;;
+900;LQS105070;Adaptor, oil pressure switch;1;;
+
+## sump
+1;ERR4696;Sump;1;LSB102610;to VIN 1A619169 (2001)
+1;LSB102610;Sump;1;;from VIN 1A619170 (2001)
+2;UAM2857L;Sump plug, M14 bolt;1;;to VIN 1A619169 (2001)
+2;LSF100040L;Sump plug, M14 x 1.5 flanged bolt;1;;from VIN 1A619170 (2001)
+3;UAM2957L;Washer, sump plug;1;;to VIN 1A619169 (2001)
+3;ALU1403L;Sealing washer, aluminium;1;;from engine 16L88229A
+4;ERR3809;Oil dipstick;1;;
+5;ERR4697;Tube, oil dipstick;1;;
+6;ERR3683;O ring, dipstick tube to engine;1;;
+7;FS108161L;Screw, M8 x 16, flanged;1;;
+8;FS108161L;Screw, M8 x 16, flanged;22;;
+9;ERR3633;Pipe, sump oil drain;1;;
+10;ERR1653;Gasket, external drain pipe;1;;
+11;FS108207L;Bolt, M8 x 20, flanged;2;;
+12;ERR3299;Strainer and pipe assembly, oil;1;;to engine 16L48869A
+12;ERR7002;Strainer and pipe assembly, oil;1;;from engine 16L48870A
+13;ERR3417;O ring, oil suction pipe;1;;
+14;FS108161L;Screw, M8 x 16, flanged;1;;
+15;FS106161ML;Bolt, M6 x 16, flanged;2;;
+16;STC50550;Sealant, 50 ml;X;;
+
+## jet-adaptors
+1;ETC6531;Piston cooling jet, No 1 and No 3;2;;
+2;ETC6532;Piston cooling jet, No 2 and No 4;2;;
+3;ETC5592;Valve, bearing housing jet;4;;
+4;ERC9410;Drain plug;1;;
+5;AFU1882L;Washer, drain plug;1;;
+6;ERR1653;Gasket, external drain pipe;1;;
+7;ERR1094;Pipe, drain for oil breather;1;;
+8;FS108207L;Bolt, M8 x 20, flanged;2;;
+
+## coolant-pump
+1;PEB500090;Coolant pump;1;;
+1;STC1086;Coolant pump;1;PEB500090;
+2;ERR3284;Gasket, coolant pump;1;;
+3;1372612;Bolt, M8 x 30, flanged;5;;
+3;FS108307L;Bolt, M8 x 30, flanged;5;1372612;
+4;PEP102840;Pipe assembly, engine coolant;1;PEP102841;VIN WA138480 to 3A653064 (1998 to 2003)
+4;PEP102841;Pipe assembly, engine coolant;1;;from VIN 3A653065 (2003)
+5;ERR3736;Bracket, coolant pump support;1;;
+6;FC108247;Bolt, M8 x 120, flanged;3;;
+7;ERR5259;Bracket, coolant hose;1;;
+8;TE110151;Stud, M10 x 75;1;;
+9;ERR4708;Tensioner, automatic, ancillary drive;1;;
+10;FN110047L;Nut, M10, flanged;1;;
+11;PET100790;P gasket (pump bracket to block);1;;
+12;ERR5691;Stud, M8 x 52;1;;
+13;FC108137;Bolt, M8 x 65, flanged;1;;
+14;FB108261;Bolt, M8 x 130, flanged;1;;
+15;FX108041L;Nut, M8, flanged;2;FX108046;
+15;FX108046;Nut, M8, flanged;2;;
+16;ERR3734;Pulley, coolant pump;1;;
+17;FS108126;Bolt, M8 x 12, flanged;3;;
+17;FS108127;Bolt, M8 x 12, flanged;3;FS108126;
+17;FS108127L;Bolt, M8 x 12, flanged;3;FS108127;
+18;ERR5099;Hose, bypass to pump;1;;
+19;CN100308L;Hose clip;2;;
+
+## cooling-fan-belt
+1;ERR2789;Cooling fan;1;;
+2;ERR2266;Viscous coupling, fan;1;;
+3;ERR3735;Pulley, viscous fan;1;;
+4;FS108126;Bolt, M8 x 12, flanged;4;;
+4;FS108127;Bolt, M8 x 12, flanged;4;FS108126;
+4;FS108127L;Bolt, M8 x 12, flanged;4;FS108127;
+5;ERR3287;Ancillary drive belt, 1595 mm (61 mm alternator pulley);1;;to engine 16L25164 (1995)
+5;ERR5911;Ancillary drive belt, 1580 mm (49 mm alternator pulley);1;;from engine 16L25165 (1996)
+5;HYM1174;Ancillary drive belt;1;;from engine 16L25165
+5;HYM895;Ancillary drive belt;1;;to engine 16L25164
+6;SH108161L;Bolt, M8 x 16, hexagon;4;;
+6;SS108161L;Screw, M8 x 16, socket head;4;;
+
+## thermostat-housing
+1;ERR3479;Thermostat housing;1;;
+1;ERR5098;Thermostat housing and elbow, complete;1;;with air conditioning
+2;ERR3291;Thermostat, 88 degrees;1;;
+3;ERR4685;O ring;1;;
+4;ERR4686;Plug, thermostat housing;1;;
+5;ERR3622;Pipe assembly, engine coolant;1;;to VIN WA138479 (1998)
+5;PEP102840;Pipe assembly, engine coolant;1;PEP102841;from VIN WA138480 (1998)
+5;PEP102841;Pipe assembly, engine coolant;1;;
+6;ERR3737;Thermostat elbow;1;;without air conditioning
+6;ERR3738;Thermostat elbow;1;;with air conditioning
+7;FS108256;Bolt, M8 x 25, flanged;2;;
+7;FS108257L;Bolt, M8 x 25, flanged;2;FS108256;
+8;ERR3490;Gasket, thermostat housing;1;;
+9;FS108256;Bolt, M8 x 25, flanged;4;;
+9;FS108257L;Bolt, M8 x 25, flanged;4;FS108256;
+10;AMR1425;Temperature sensor, green;1;;VIN XA159807 to 6A999999 (1999 to 2006)
+10;AMR3321;Temperature sensor, black;1;;VIN MA939976 to WA159806 (1995 to 1998)
+900;ERR3479;Thermostat housing;1;;
+900;ERR4821;Thermostat housing;1;ERR3479;
+901;PRC3359;Thermostat switch, green;1;;
+901;PRC3505;Thermostat switch, yellow;1;;
+
+## fuel-pump
+1;ERR5057;Fuel lift pump;1;;
+2;ERR2028;Gasket, fuel lift pump;1;;
+3;1372612;Bolt, M8 x 30, flanged;2;;
+3;FS108307L;Bolt, M8 x 30, flanged;2;1372612;
+
+## injection-pump
+1;ERR4046;Fuel injection pump, EGR;1;;with EGR
+1;ERR4046E;Fuel injection pump, EGR, exchange;1;;with EGR
+1;ERR4419;Fuel injection pump, non-EGR;1;;without EGR
+1;ERR4419E;Fuel injection pump, non-EGR, exchange;1;;without EGR
+2;RTC6702;Switch, electronic diesel control;1;;
+3;STC3597;Banjo bolt, fuel lines;1;;
+4;STC3624;Throttle potentiometer;1;STC4389;
+4;STC4389;Throttle potentiometer;1;;
+5;ERR6700;Fuel injection pump, EGR and DDS;1;;with EGR
+5;ERR6700E;Fuel injection pump, EGR and DDS, exchange;1;;with EGR
+6;STC3252;Fuel cut valve;1;;
+7;STC3253;Shear head bolt;2;;
+8;STC3254;Shut off solenoid, injection pump;1;;
+9;STC4389;Throttle potentiometer;1;;
+10;ERR2023;Gasket, injection pump;1;;
+11;FN108041L;Nut, M8, flanged;3;;
+12;ERR4725;Bracket, injection pump, early;1;ERR6835;
+12;ERR6835;Bracket, injection pump, late;1;;
+13;FN108041L;Nut, M8, flanged;2;;
+14;FS108207L;Bolt, M8 x 20, flanged;2;;
+15;FB108051;Bolt, M8 x 25, flanged;3;;
+15;FB108101L;Bolt, M8 x 50, flanged;3;;
+16;ERR3545;Pulley, injection pump (timing belt, listed as camshaft pulley);1;;
+17;ERR2216;Plate, pulley retaining;1;;
+18;FS108161L;Screw, M8 x 16, flanged;3;;
+19;ERR1125;Banjo bolt;X;;
+20;ERR894;Washer, copper;2;;
+21;ERC9404;Harness bracket;1;;
+22;ERR894;Washer, copper;2;;
+23;ERR1125;Banjo bolt;1;;
+23;ERR886;Banjo bolt;1;;
+
+## injectors-pipes
+1;MJN100910;Pipe, spill return;1;;from engine 16L77713B
+2;STC1694;High pressure pipe, cylinder 1;1;;
+3;STC1695;High pressure pipe, cylinder 2;1;;
+4;STC1696;High pressure pipe, cylinder 3;1;;
+5;STC1697;High pressure pipe, cylinder 4;1;;
+6;ERR3339;Injector, holder and nozzle;4;;
+6;ERR3339E;Injector, holder and nozzle, exchange;4;;
+7;ERR3780;Clamp, fuel injector;4;;
+8;ERR1200;Banjo bolt, 6 mm;4;STC3297;
+8;STC3297;Banjo bolt;1;;
+9;ERR1304;Washer, sealing;8;;
+10;FN108046;Nut, M8, flanged;4;;
+10;FN108047L;Nut, M8, flanged;4;FN108046;
+11;STC1738;Pipe clip;2;;
+12;STC1739;Pipe clip;2;;
+13;ERR3468;Roll pin;4;;
+14;ERR4621;Washer, sealing, injector to cylinder head;4;;
+15;DCP7384L;Cable clip;1;;
+900;ERR1304;Washer, sealing;8;;
+
+## manifolds
+1;ERR3481;Inlet manifold;1;;
+2;ETC5577;Drain plug;1;;
+3;524765;Core plug;1;;
+4;ERR894;Washer, copper;1;;
+5;ERR3785;Gasket, inlet and exhaust manifold;1;;
+6;TE108051L;Stud, M8 x 25;2;TE108052;
+6;TE108052;Stud, M8 x 25;2;;
+7;FB108171;Bolt, M8 x 85, flanged;2;;
+8;FN108041L;Nut, M8, flanged;2;;
+8;FN108046;Nut, M8, flanged;2;;
+8;FN108047L;Nut, M8, flanged;2;FN108046;
+9;ERR4699;Pipe, boost control;1;;
+10;UKC3803L;Hose clip;1;;
+11;ERR886;Banjo bolt;1;;
+12;273069;Washer, sealing;2;;
+13;TE110071L;Stud, M10 x 35;7;;
+14;FX110047L;Nut, M10, locking flange;7;FY110046;
+14;FY110046;Nut, M10, nyloc, flanged;7;;
+15;ESR2422;Heatshield, exhaust manifold;1;;
+16;FS105101;Bolt, M5 x 10, flanged;2;;
+16;FS105101L;Bolt, M5 x 10, flanged;2;;
+16;FS105107L;Bolt, M5 x 10, heatshield;2;;
+17;ERR4000;Exhaust manifold, LH;1;;
+18;ERR4001;Exhaust manifold, RH;1;;
+
+## turbocharger
+1;ERR4802;Turbocharger assembly;1;;
+1;ERR4802E;Turbocharger assembly, exchange;1;;
+2;STC3159;Stud;3;;
+3;STC3084;Actuator, wastegate;1;;
+4;LR008722;Clamp;1;;
+4;STC3592;Clamp;1;LR008722;
+5;STC4614;Nut;3;;
+6;STC4615;End yoke;1;;
+7;PYC101800L;Hose clip;2;;
+8;STC4617;Hose, wastegate control;1;;
+9;ERR1125;Banjo bolt;1;;
+10;FRC4808;Washer, sealing;2;;
+11;ERR4894;Pipe, turbocharger oil feed;1;;
+12;ERR4895;Pipe, turbocharger oil drain;1;;
+13;ERR2109;Gasket, turbocharger oil drain;1;;
+14;ERR335;Adaptor, turbocharger oil drain pipe;1;;
+15;FS108207L;Bolt, M8 x 20, flanged;2;;
+16;ETC8820;Pipe adaptor, turbocharger;1;;
+17;ERR4698;Blanking plate, turbocharger;1;;
+18;ERR4852;Gasket, EGR valve to pipe;1;;
+19;SS108201;Screw, M8 x 20, socket head;2;;
+
+## engine-breather
+1;ERR4690;Breather plate;1;;Discovery
+1;ERR4706;Breather cover (cylinder block side cover);1;;
+2;FS108256;Bolt, M8 x 25, flanged;3;;
+2;FS108257L;Bolt, M8 x 25, flanged;3;FS108256;
+3;ERR2026;Gasket, cylinder block side cover;1;;
+4;ERR874;Baffle, oil separator, side cover;1;;
+5;79027;Bolt, M8 x 25;1;;
+6;ERR3084;Hose, crankcase breather;1;LLH500170;
+6;ERR7340;Hose, crankcase breather;1;ERR3084;
+6;LLH500170;Hose, crankcase breather;1;;
+7;CN100258L;Hose clip, 25 mm;2;;
+8;ERR1471;Oil separator (breather cyclone);1;;
+9;FB106111L;Bolt, M6 x 55, flanged;1;;
+10;ERR1351;Hose, oil separator drain;1;LLH500190;
+10;LLH500190;Hose, oil separator drain;1;;
+11;CN100208L;Hose clip, 20 mm;2;;
+12;ERR4926;Hose, cyclone to air cleaner;1;LLH500200;
+12;LLH500200;Hose, cyclone to air cleaner;1;;
+13;CN100258L;Hose clip, 25 mm;2;;
+14;LLO100000;O ring;1;;
+
+## vacuum-pump
+1;ERR3539;Vacuum pump;1;;
+2;FS108207L;Bolt, M8 x 20, flanged;5;;
+3;ERR2027;Gasket, vacuum pump;1;;
+4;ERC9404;Harness bracket;1;;
+
+## starter-motor
+1;ERR5009;Starter motor, Bosch;1;NAD500210;
+1;ERR5009E;Starter motor, Bosch, exchange;1;;
+1;LR005962;Starter motor, Bosch, exchange;1;NAD500210;
+1;NAD500210;Starter motor, Bosch;1;;
+2;STC1246;Brush box, starter motor;1;;
+3;STC1254;Spring, coil;4;;
+4;STC1247;Guide, starter motor brush;4;;
+5;STC1244;Drive assembly, starter motor;1;;
+6;STC1245;Solenoid, starter motor;1;;
+6;STC3715;Solenoid, starter motor;1;;
+7;STC1250;Bush, starter motor;2;;
+8;STC1251;Bush, starter motor, rear;1;;
+9;STC1255;Bush, starter motor, front;1;;
+10;FN110046;Nut, M10, flanged;1;;
+10;FN110047;Nut, M10, flanged;1;FN110046;
+11;FS110301L;Bolt, M10 x 30, flanged;2;FS110306;
+11;FS110306;Bolt, M10 x 30, flanged;2;;
+12;FN108046;Nut, M8, flanged;1;;
+12;FN108047L;Nut, M8, flanged;1;FN108046;
+
+## alternator
+1;AMR3412;Alternator, A127 65 amp;1;AMR4249;to VIN MA969102 (1995)
+1;AMR3412E;Alternator, A127 65 amp, exchange;1;;to VIN MA969102 (1995)
+1;AMR4249;Alternator, A127 65 amp;1;;from VIN TA969103 (1996)
+1;AMR4249E;Alternator, A127 65 amp, exchange;1;;from VIN TA969103 (1996)
+2;FB108251;Bolt, M8 x 125, flanged;1;;
+3;1372612;Bolt, M8 x 30, flanged;1;;
+3;FS108307L;Bolt, M8 x 30, flanged;1;1372612;
+4;FX108046;Nut, M8, flanged;1;;
+4;FX108047L;Nut, M8, flanged;1;FX108046;
+5;ERR4859;Heatshield, alternator;1;;
+6;AMR2217;Nut and washer set, M5;3;;
+7;FN105041L;Nut, M5, flanged, D terminal;1;;
+7;FN105047L;Nut, M5, flanged;1;;
+900;STC1796;Alternator pulley, 61 mm;1;;to VIN MA969102 (1995)
+900;STC3202;Alternator pulley, 49 mm;1;;from VIN TA969103 (1996)
+
+## power-steering-pump
+1;ANR2157;Power steering pump;1;;
+1;ANR2157E;Power steering pump, exchange;1;;
+2;ERR2228;Bracket, power steering pump;1;;
+3;FS108161L;Screw, M8 x 16, flanged;3;;
+4;FS108207L;Bolt, M8 x 20, flanged;4;;
+5;ERR3733;Pulley, power steering pump;1;;
+6;FS108126;Bolt, M8 x 12, flanged;3;;
+6;FS108127;Bolt, M8 x 12, flanged;3;FS108126;
+6;FS108127L;Bolt, M8 x 12, flanged;3;FS108127;
+
+## air-conditioning-compressor
+1;BTR8505;Air conditioning compressor;1;;to VIN WA159806 (1998)
+1;JPB101200;Air conditioning compressor;1;;from VIN XA159807 (1999)
+2;ERR2215;Belt, air conditioning compressor;1;;
+3;TE108221;Stud, M8 x 120;3;;
+4;FN108046;Nut, M8, flanged;3;;
+4;FN108047L;Nut, M8, flanged;3;FN108046;
+5;ERR4638;Mounting bracket, compressor;1;;from VIN XA159807 (1999)
+6;FS110301L;Bolt, M10 x 30, flanged;4;FS110306;
+6;FS110306;Bolt, M10 x 30, flanged;4;;
+7;ERR4639;Shroud, compressor;1;;
+
+## air-conditioning-idlers
+1;ERR4543;Tensioner arm and pulley;1;;
+2;ERR7387;Tensioner arm and pulley;1;;
+3;ERR7296;Tensioner pulley;1;;
+4;ERR3807;Pulley cover, with hole;1;;to VIN VA111544 (1997)
+4;ERR7297;Pulley cover, solid;2;;from VIN VA111545 (1997)
+5;WJ110001;Washer, M10, plain;1;;
+6;FS110301L;Bolt, M10 x 30, flanged;1;FS110306;
+6;FS110306;Bolt, M10 x 30, flanged;1;;
+7;ERR7386;Tensioner arm;1;;
+8;FS110301L;Bolt, M10 x 30, flanged;1;FS110306;
+8;FS110306;Bolt, M10 x 30, flanged;1;;
+9;ERR2798;Idler pulley;1;ERR7295;
+9;ERR7295;Idler pulley;1;;
+10;FS108256;Bolt, M8 x 25, flanged;3;;
+10;FS108257L;Bolt, M8 x 25, flanged;3;FS108256;
+
+## gasket-kits
+1;STC2802;Gasket kit, decarbonising;1;;
+2;STC2801;Gasket kit, overhaul;1;;
+
+## engine-short
+1;STC1675;Engine assembly, short;1;;
+
+## engine-stripped
+1;STC1736E;Engine unit, stripped, exchange;1;;
+1;STC1736N;Engine unit, stripped;1;STC4723N;
+1;STC4723N;Engine unit, stripped;1;;
