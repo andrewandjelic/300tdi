@@ -11,6 +11,8 @@
   // The page is published from GitHub (andrewandjelic/300tdi) and shown on andrewandjelic.com/300tdi/,
   // which uses the site's fonts and styles: anyone landing on the GitHub Pages copy goes there.
   if (location.hostname.endsWith('github.io')) location.replace('https://andrewandjelic.com/300tdi/' + location.hash);
+  // /300tdi without the slash would break the page's relative links
+  else if (location.pathname.endsWith('/300tdi')) location.replace(location.pathname + '/' + location.search + location.hash);
 </script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://andrewandjelic.com/300tdi/">
