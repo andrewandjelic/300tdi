@@ -29,12 +29,12 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 6 oil system (built) | 42 | 33 | 6 |  | 1 |  |  |  | 1 |  | 1 |
 | 7 cooling (built) | 37 | 21 | 9 | 1 | 4 |  |  | 1 | 1 |  |  |
 | 8 fuel (built) | 34 | 12 | 13 |  | 1 |  | 1 | 5 | 2 |  |  |
-| 9 manifolds, turbo and breather (partly built) | 46 | 21 | 12 |  | 1 | 9 |  | 1 | 2 |  |  |
+| 9 manifolds, turbo and breather (partly built) | 46 | 19 | 12 |  | 1 | 9 |  | 3 | 2 |  |  |
 | 10 ancillaries and mounts (partly built) | 69 | 8 | 6 | 1 | 3 | 34 |  |  |  | 17 |  |
 |  not engine parts | 4 |  |  |  |  |  |  |  |  |  | 4 |
-| all | 393 | 211 | 71 | 6 | 14 | 43 | 1 | 8 | 10 | 22 | 7 |
+| all | 393 | 209 | 71 | 6 | 14 | 43 | 1 | 10 | 10 | 22 | 7 |
 
-The model has 894 part files; 888 of them stand for a catalogue line.
+The model has 893 part files; 886 of them stand for a catalogue line.
 
 ## Not drawn in the sections already built
 
@@ -121,12 +121,12 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 | 8 fuel | Pipe clip | STC1739 | 2 | pipe clip [34] | where the clips sit is an estimate |
 | 9 manifolds, turbo and breather | Inlet manifold | ERR3481 | 1 | inlet manifold | a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10 |
 | 9 manifolds, turbo and breather | Inlet manifold nut, M8 flanged | FN108041L / FN108046 | 2 | inlet manifold nut ? / inlet manifold washer ? | drawn as a plain nut on a washer in place of the flanged nut |
-| 9 manifolds, turbo and breather | Boost pipe to the injection pump | ERR4699 | 1 | boost pipe / boost pipe hose | from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates |
+| 9 manifolds, turbo and breather | Boost pipe to the injection pump | ERR4699 | 1 | boost pipe / boost pipe hose / boost pipe T hose | on the owner's modified turbo it starts at a brass T in the compressor outlet (a short hose joins them), runs back, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the route is an estimate |
 | 9 manifolds, turbo and breather | Exhaust manifold nut, M10 | FY110046 | 7 | exhaust manifold nut ? / exhaust manifold washer ? | drawn as a plain nut on a washer in place of the flanged nyloc nut |
 | 9 manifolds, turbo and breather | Heat shield | ESR2422 | 1 | inlet manifold heat shield | the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe |
 | 9 manifolds, turbo and breather | Exhaust manifold, rear pipe | ERR4000 | 1 | exhaust manifold rear | the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing |
 | 9 manifolds, turbo and breather | Exhaust manifold, front pipe | ERR4001 | 1 | exhaust manifold front | the cast pipe from port 1 into the turbine housing, with a slip joint there |
-| 9 manifolds, turbo and breather | Turbocharger, Garrett T250-04 | ERR4802 / ERR4802E | 1 | turbine housing / turbo bearing housing / compressor housing / compressor wheel / compressor wheel nut / turbine wheel and shaft / turbo clamp bolt ? / turbo clamp plate ? / wastegate lever / wastegate actuator bracket / wastegate actuator bracket bolt | drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates |
+| 9 manifolds, turbo and breather | Turbocharger, Garrett T250-04 | ERR4802 / ERR4802E | 1 | turbine housing / turbo bearing housing / compressor housing / compressor wheel / compressor wheel nut / turbine wheel and shaft / turbo clamp bolt ? / turbo clamp plate ? / wastegate lever / wastegate actuator bracket / wastegate actuator bracket bolt | drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe (drawn as his) |
 | 9 manifolds, turbo and breather | Clamp | LR008722 | 1 | wastegate rod locknut | drawn as a locknut on the actuator's rod |
 | 9 manifolds, turbo and breather | Turbo oil feed pipe | ERR4894 | 1 | turbo oil feed pipe / turbo oil feed union nut | braided; its route is an estimate |
 | 9 manifolds, turbo and breather | Turbo oil feed adaptor in the block | ETC8820 | 1 | turbo oil feed adaptor | in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine |
@@ -140,7 +140,8 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 
 ## Model parts with no catalogue line
 
-- exhaust temperature probe (09 manifolds/v4)
+- boost T (09 manifolds/v5)
+- exhaust temperature probe (09 manifolds/v5)
 - fuel feed pipe end (08 fuel/v2)
 - jacket plug 1 (01 block/v13)
 - jacket plug 2 (01 block/v13)
@@ -473,24 +474,24 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 | manifolds | 6 | Stud, M8 x 25 | TE108052 | TE108051L | 2 |  | duplicate |  | the two M8 studs of cylinder-head 7 |
 | manifolds | 7 | Inlet manifold bolt, M8 x 85 | FB108171 |  | 2 |  | modelled | 2 of 2 | through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting |
 | manifolds | 8 | Inlet manifold nut, M8 flanged | FN108041L / FN108046 | FN108047L | 2 |  | modelled, to check | 4 of 4 | drawn as a plain nut on a washer in place of the flanged nut |
-| manifolds | 9 | Boost pipe to the injection pump | ERR4699 |  | 1 |  | modelled, to check | 2 of 2 | from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates |
+| manifolds | 9 | Boost pipe to the injection pump | ERR4699 |  | 1 |  | modelled, to check | 3 of 3 | on the owner's modified turbo it starts at a brass T in the compressor outlet (a short hose joins them), runs back, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the route is an estimate |
 | manifolds | 10 | Hose clip | UKC3803L |  | 1 |  | modelled | 1 of 1 |  |
-| manifolds | 11 | Banjo bolt | ERR886 |  | 1 |  | modelled | 1 of 1 |  |
-| manifolds | 12 | Washer, sealing | 273069 |  | 2 |  | modelled | 2 of 2 |  |
+| manifolds | 11 | Banjo bolt | ERR886 |  | 1 |  | variant |  | stock engines: holds the pipe's banjo on the compressor housing; the owner's modified turbo has a T there instead, so it is not drawn |
+| manifolds | 12 | Washer, sealing | 273069 |  | 2 |  | variant |  | stock engines: either side of the pipe's banjo; not on the owner's engine (a T instead), so not drawn |
 | manifolds | 13 | Stud, M10 x 35 | TE110071L |  | 7 |  | duplicate |  | seven of the ten studs of cylinder-head 8 |
 | manifolds | 14 | Exhaust manifold nut, M10 | FY110046 | FX110047L | 7 |  | modelled, to check | 14 of 14 | drawn as a plain nut on a washer in place of the flanged nyloc nut |
 | manifolds | 15 | Heat shield | ESR2422 |  | 1 |  | modelled, to check | 1 of 1 | the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe |
 | manifolds | 16 | Heat shield bolt, M5 | FS105101 / FS105101L / FS105107L |  | 2 |  | modelled | 2 of 2 |  |
 | manifolds | 17 | Exhaust manifold, rear pipe | ERR4000 |  | 1 |  | modelled, to check | 1 of 1 | the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing |
 | manifolds | 18 | Exhaust manifold, front pipe | ERR4001 |  | 1 |  | modelled, to check | 1 of 1 | the cast pipe from port 1 into the turbine housing, with a slip joint there |
-| turbocharger | 1 | Turbocharger, Garrett T250-04 | ERR4802 / ERR4802E |  | 1 |  | modelled, to check | 17 of 17 | drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates |
+| turbocharger | 1 | Turbocharger, Garrett T250-04 | ERR4802 / ERR4802E |  | 1 |  | modelled, to check | 17 of 17 | drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe (drawn as his) |
 | turbocharger | 2 | Down pipe stud | STC3159 |  | 3 |  | modelled | 3 of 3 |  |
 | turbocharger | 3 | Wastegate actuator | STC3084 |  | 1 |  | modelled | 2 of 2 |  |
 | turbocharger | 4 | Clamp | LR008722 | STC3592 | 1 |  | modelled, to check | 1 of 1 | drawn as a locknut on the actuator's rod |
 | turbocharger | 5 | Down pipe nut | STC4614 |  | 3 |  | missing |  | on the down pipe's flange: the down pipe is not in the model |
 | turbocharger | 6 | Wastegate rod end yoke | STC4615 |  | 1 |  | modelled | 2 of 2 |  |
 | turbocharger | 7 | Hose clip | PYC101800L |  | 2 |  | modelled | 2 of 2 |  |
-| turbocharger | 8 | Wastegate hose | STC4617 |  | 1 |  | modelled | 1 of 1 | from the compressor outlet to the actuator |
+| turbocharger | 8 | Wastegate hose | STC4617 |  | 1 |  | modelled | 1 of 1 | from the compressor outlet to the actuator; on the owner's modified turbo it starts at the brass T in the outlet |
 | turbocharger | 9 | Banjo bolt | ERR1125 |  | 1 |  | modelled | 1 of 1 |  |
 | turbocharger | 10 | Washer, sealing | FRC4808 |  | 2 |  | modelled | 2 of 2 |  |
 | turbocharger | 11 | Turbo oil feed pipe | ERR4894 |  | 1 |  | modelled, to check | 2 of 2 | braided; its route is an estimate |

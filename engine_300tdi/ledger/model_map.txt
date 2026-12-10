@@ -272,24 +272,24 @@ manifolds;5;;;manifold gasket;1;Inlet and exhaust manifold gasket;one sheet for 
 manifolds;6;;duplicate;;;;the two M8 studs of cylinder-head 7
 manifolds;7;;;inlet manifold bolt ?;2;Inlet manifold bolt, M8 x 85;through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting
 manifolds;8;;check;inlet manifold nut ?|inlet manifold washer ?;4;Inlet manifold nut, M8 flanged;drawn as a plain nut on a washer in place of the flanged nut
-manifolds;9;;check;boost pipe|boost pipe hose;2;Boost pipe to the injection pump;from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates
+manifolds;9;;check;boost pipe|boost pipe hose|boost pipe T hose;3;Boost pipe to the injection pump;on the owner's modified turbo it starts at a brass T in the compressor outlet (a short hose joins them), runs back, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the route is an estimate
 manifolds;10;;;boost pipe hose clip;1;;
-manifolds;11;;;boost pipe banjo bolt;1;;
-manifolds;12;;;boost pipe washer ?;2;;
+manifolds;11;;variant;;;;stock engines: holds the pipe's banjo on the compressor housing; the owner's modified turbo has a T there instead, so it is not drawn
+manifolds;12;;variant;;;;stock engines: either side of the pipe's banjo; not on the owner's engine (a T instead), so not drawn
 manifolds;13;;duplicate;;;;seven of the ten studs of cylinder-head 8
 manifolds;14;;check;exhaust manifold nut ?|exhaust manifold washer ?;14;Exhaust manifold nut, M10;drawn as a plain nut on a washer in place of the flanged nyloc nut
 manifolds;15;;check;inlet manifold heat shield;1;Heat shield;the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe
 manifolds;16;;;inlet heat shield bolt ?;2;Heat shield bolt, M5;
 manifolds;17;;check;exhaust manifold rear;1;Exhaust manifold, rear pipe;the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
 manifolds;18;;check;exhaust manifold front;1;Exhaust manifold, front pipe;the cast pipe from port 1 into the turbine housing, with a slip joint there
-turbocharger;1;;check;turbine housing|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|wastegate lever|wastegate actuator bracket|wastegate actuator bracket bolt;17;Turbocharger, Garrett T250-04;drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates
+turbocharger;1;;check;turbine housing|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|wastegate lever|wastegate actuator bracket|wastegate actuator bracket bolt;17;Turbocharger, Garrett T250-04;drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe (drawn as his)
 turbocharger;2;;;down pipe stud ?;3;Down pipe stud;
 turbocharger;3;;;wastegate actuator|wastegate actuator rod;2;Wastegate actuator;
 turbocharger;4;;check;wastegate rod locknut;1;;drawn as a locknut on the actuator's rod
 turbocharger;5;;;;3;Down pipe nut;on the down pipe's flange: the down pipe is not in the model
 turbocharger;6;;;wastegate end yoke|wastegate end yoke pin;2;Wastegate rod end yoke;
 turbocharger;7;;;wastegate hose clip ?;2;;
-turbocharger;8;;;wastegate hose;1;Wastegate hose;from the compressor outlet to the actuator
+turbocharger;8;;;wastegate hose;1;Wastegate hose;from the compressor outlet to the actuator; on the owner's modified turbo it starts at the brass T in the outlet
 turbocharger;9;;;turbo oil feed banjo bolt;1;;
 turbocharger;10;;;turbo oil feed washer ?;2;;
 turbocharger;11;;check;turbo oil feed pipe|turbo oil feed union nut;2;Turbo oil feed pipe;braided; its route is an estimate
