@@ -121,7 +121,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 | 8 fuel | Pipe clip | STC1739 | 2 | pipe clip [34] | where the clips sit is an estimate |
 | 9 manifolds, turbo and breather | Inlet manifold | ERR3481 | 1 | inlet manifold | a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10 |
 | 9 manifolds, turbo and breather | Inlet manifold nut, M8 flanged | FN108041L / FN108046 | 2 | inlet manifold nut ? / inlet manifold washer ? | drawn as a plain nut on a washer in place of the flanged nut |
-| 9 manifolds, turbo and breather | Boost pipe to the injection pump | ERR4699 | 1 | boost pipe / boost pipe hose | from a banjo under the inlet manifold (above the turbo), back under it, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; v3 route from the catalogue drawing and the owner's description, an estimate |
+| 9 manifolds, turbo and breather | Boost pipe to the injection pump | ERR4699 | 1 | boost pipe / boost pipe hose | from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates |
 | 9 manifolds, turbo and breather | Exhaust manifold nut, M10 | FY110046 | 7 | exhaust manifold nut ? / exhaust manifold washer ? | drawn as a plain nut on a washer in place of the flanged nyloc nut |
 | 9 manifolds, turbo and breather | Heat shield | ESR2422 | 1 | inlet manifold heat shield | the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe |
 | 9 manifolds, turbo and breather | Exhaust manifold, rear pipe | ERR4000 | 1 | exhaust manifold rear | the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing |
@@ -140,7 +140,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 
 ## Model parts with no catalogue line
 
-- exhaust temperature probe (09 manifolds/v3)
+- exhaust temperature probe (09 manifolds/v4)
 - fuel feed pipe end (08 fuel/v2)
 - jacket plug 1 (01 block/v13)
 - jacket plug 2 (01 block/v13)
@@ -473,7 +473,7 @@ The model has 894 part files; 888 of them stand for a catalogue line.
 | manifolds | 6 | Stud, M8 x 25 | TE108052 | TE108051L | 2 |  | duplicate |  | the two M8 studs of cylinder-head 7 |
 | manifolds | 7 | Inlet manifold bolt, M8 x 85 | FB108171 |  | 2 |  | modelled | 2 of 2 | through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting |
 | manifolds | 8 | Inlet manifold nut, M8 flanged | FN108041L / FN108046 | FN108047L | 2 |  | modelled, to check | 4 of 4 | drawn as a plain nut on a washer in place of the flanged nut |
-| manifolds | 9 | Boost pipe to the injection pump | ERR4699 |  | 1 |  | modelled, to check | 2 of 2 | from a banjo under the inlet manifold (above the turbo), back under it, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; v3 route from the catalogue drawing and the owner's description, an estimate |
+| manifolds | 9 | Boost pipe to the injection pump | ERR4699 |  | 1 |  | modelled, to check | 2 of 2 | from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates |
 | manifolds | 10 | Hose clip | UKC3803L |  | 1 |  | modelled | 1 of 1 |  |
 | manifolds | 11 | Banjo bolt | ERR886 |  | 1 |  | modelled | 1 of 1 |  |
 | manifolds | 12 | Washer, sealing | 273069 |  | 2 |  | modelled | 2 of 2 |  |

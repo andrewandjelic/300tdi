@@ -272,7 +272,7 @@ manifolds;5;;;manifold gasket;1;Inlet and exhaust manifold gasket;one sheet for 
 manifolds;6;;duplicate;;;;the two M8 studs of cylinder-head 7
 manifolds;7;;;inlet manifold bolt ?;2;Inlet manifold bolt, M8 x 85;through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting
 manifolds;8;;check;inlet manifold nut ?|inlet manifold washer ?;4;Inlet manifold nut, M8 flanged;drawn as a plain nut on a washer in place of the flanged nut
-manifolds;9;;check;boost pipe|boost pipe hose;2;Boost pipe to the injection pump;from a banjo under the inlet manifold (above the turbo), back under it, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; v3 route from the catalogue drawing and the owner's description, an estimate
+manifolds;9;;check;boost pipe|boost pipe hose;2;Boost pipe to the injection pump;from a banjo on the turbo's compressor housing (owner's engine), back under the heat shield, across behind the head and forward along the pump side to the boost compensator, joined to its connection by a short hose; the spot on the housing and the route are estimates
 manifolds;10;;;boost pipe hose clip;1;;
 manifolds;11;;;boost pipe banjo bolt;1;;
 manifolds;12;;;boost pipe washer ?;2;;
