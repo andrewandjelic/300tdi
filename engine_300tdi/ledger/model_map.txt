@@ -165,7 +165,7 @@ rocker-cover;2;;;rocker cover gasket;1;;
 rocker-cover;3;;;oil filler cap;1;;
 rocker-cover;4;;;rocker cover bolt ?;3;;
 rocker-cover;5;;;rocker cover bolt washer ?;3;;
-rocker-cover;6;;variant;;;;the plastic cover with Tdi lettering over the rocker cover: not on every engine
+rocker-cover;6;;check;engine top cover|engine top cover badge|engine top cover badge lettering;3;Engine top cover, with its Land Rover badge;the plastic cover over the rocker cover and the inlet manifold, on the owner's engine (not every 300Tdi has one; the web viewer shows it with its Engine cover button); shaped from his photos and the seller's photos of the bare part (Rovers North PLX339, which replaces ERR4632), sized from the parts under it: +/- 10; how it is held is reasoned
 injectors-pipes;6;4;check;injector body ?|injector nozzle nut ?|injector nozzle ?|injector needle ?|injector intermediate disc ?|injector stop sleeve ?|injector lower spring ?|injector guide piece ?|injector pressure pin ?|injector upper spring ?|injector shim ?|injector edge filter ?;48;Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar);drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate
 injectors-pipes;7;4;;injector clamp ?;4;;
 injectors-pipes;10;4;;injector clamp nut ?;4;;

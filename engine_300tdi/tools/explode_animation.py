@@ -71,6 +71,8 @@ def load_parts():
     fs = json.loads((ENGINE / "engine.fsass").read_text(encoding="utf-8"))
     parts = []
     for p in fs["parts"]:
+        if pathlib.Path(p["path"]).stem.startswith("engine top cover"):     # the owner's plastic cover: not in the stock engine's animation
+            continue
         m = trimesh.load(PROJECT / p["path"], force="mesh")
         section = pathlib.Path(p["path"]).parts[1]
         lo, hi = m.bounds

@@ -166,6 +166,8 @@ const hidden = new Set();
 let isolated = null;      // Set of pids, or null
 let outlines = true;      // the drawing-style edge lines
 let lastHidden = null;    // the part just hidden, for the card's Undo
+let cover = false;        // the plastic engine top cover (on my engine, not on every 300Tdi): shown only when asked for
+const isCover = (pid) => data.parts[pid].name.startsWith('engine top cover');
 let focus = null;         // the chosen system: { id, name, about, set }, or null for the whole engine
 
 // The selected part is drawn a second time on top of everything, faint, so it can be found
@@ -190,7 +192,7 @@ function showOverlay() {
 function refresh() {
   const sibs = selected ? new Set(lineParts[parts[selected].info.line] || []) : new Set();
   for (const p of Object.values(parts)) {
-    const visible = sections[p.section].visible && !hidden.has(p.pid) && (!isolated || isolated.has(p.pid));
+    const visible = sections[p.section].visible && !hidden.has(p.pid) && (!isolated || isolated.has(p.pid)) && (cover || !isCover(p.pid));
     p.node.visible = visible;
     for (const m of p.meshes) {
       const v = variants(m.userData.material);
@@ -216,6 +218,12 @@ function refresh() {
 }
 
 $('xray').addEventListener('click', () => { xray = !xray; refresh(); });
+$('cover').addEventListener('click', () => {
+  cover = !cover;
+  $('cover').setAttribute('aria-pressed', String(cover));
+  if (!cover && selected && isCover(selected)) select(null);
+  else refresh();
+});
 $('outlines').addEventListener('click', () => {
   outlines = !outlines;
   $('outlines').setAttribute('aria-pressed', String(outlines));
@@ -380,6 +388,7 @@ const STATUS = {
 
 function select(pid, { zoom = false, updateHash = true } = {}) {
   selected = pid && parts[pid] ? pid : null;
+  if (selected && isCover(selected) && !cover) { cover = true; $('cover').setAttribute('aria-pressed', 'true'); }   // found by search or a link: show it
   refresh();
   renderCard();
   if (selected && zoom) zoomTo([selected]);

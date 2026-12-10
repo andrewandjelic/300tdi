@@ -15,6 +15,7 @@ and saving a photo's camera rewrites only the file that photo is in):
       "lens_mm": null,                               35 mm equivalent focal length if known; else the photo's own data, else 26
       "hide": ["inlet manifold"],                    parts of the model that are not in the photo (name prefixes)
       "differs": ["compressor housing"],             parts the photo shows as a different unit: drawn, but not judged
+      "cover": true,                                 the engine wears the plastic engine top cover: draw it (otherwise left out)
       "points": [                                    points whose position the model already knows, picked in the photo
         {"name": "inlet port 2", "xyz": [136.75, 79.5, 574.0], "uv": [196.7, 338.3]},
         {"name": "nut", "xyz": [38.2, null, 606.6], "uv": [459, 291], "guess": 100, "sigma": 15}   null = not known: solved
@@ -357,6 +358,8 @@ def cmd_overlay(args):
     W, H = cam.size
     photo = np.array(load_photo(e).convert("RGB"))
     hide = tuple(e.get("hide", [])) + tuple(args.hide or ())
+    if not e.get("cover"):                      # the plastic engine top cover is drawn only over photos marked "cover": true
+        hide += ("engine top cover",)
     differs = tuple(e.get("differs", []))
     folders = [ENGINE / f for f in args.folder] if args.folder else newest_folders(args.use or [])
     parts, cols = [], {}

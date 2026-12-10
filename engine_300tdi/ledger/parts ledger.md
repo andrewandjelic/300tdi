@@ -24,7 +24,7 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 1 block (built) | 22 | 14 | 4 | 2 | 2 |  |  |  |  |  |  |
 | 2 crank and pistons (built) | 30 | 22 | 1 |  |  |  |  |  | 1 | 5 | 1 |
 | 3 valve gear (built) | 33 | 30 | 2 |  |  |  |  |  | 1 |  |  |
-| 4 head (built) | 35 | 23 | 8 | 1 | 2 |  |  | 1 |  |  |  |
+| 4 head (built) | 35 | 23 | 9 | 1 | 2 |  |  |  |  |  |  |
 | 5 timing case (built) | 45 | 29 | 12 | 1 |  |  |  |  | 2 |  | 1 |
 | 6 oil system (built) | 42 | 33 | 6 |  | 1 |  |  |  | 1 |  | 1 |
 | 7 cooling (built) | 37 | 21 | 9 | 1 | 4 |  |  | 1 | 1 |  |  |
@@ -32,9 +32,9 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 9 manifolds, turbo and breather (built) | 46 | 20 | 16 |  | 3 |  |  | 3 | 2 | 2 |  |
 | 10 ancillaries and mounts (partly built) | 65 | 8 | 6 | 1 | 3 | 30 |  |  |  | 17 |  |
 |  not engine parts | 4 |  |  |  |  |  |  |  |  |  | 4 |
-| all | 393 | 212 | 77 | 6 | 16 | 30 | 1 | 10 | 10 | 24 | 7 |
+| all | 393 | 212 | 78 | 6 | 16 | 30 | 1 | 9 | 10 | 24 | 7 |
 
-The model has 932 part files; 924 of them stand for a catalogue line.
+The model has 935 part files; 927 of them stand for a catalogue line.
 
 ## Not drawn in the sections already built
 
@@ -82,6 +82,7 @@ The model has 932 part files; 924 of them stand for a catalogue line.
 | 4 head | Glow plug cable | AMR2425 | 1 | glow plug cable | drawn as one bare lead with four ring terminals; its route is a guess |
 | 4 head | Rear lifting bracket | ETC8036 | 1 | rear lifting bracket | a zinc plate with an oval eye on the head's rear face, pump side, placed from the photo check of 2026-12-10 (eye within about 3 mm in two photos); where its two bolts sit is an estimate |
 | 4 head | Front lifting bracket | ETC8031 | 1 | front lifting bracket | a bent zinc plate with the lifting eye on the head's front face, shaped from the owner's reference photo of a crated engine; v8: stands nearly upright with an oval eye, from the photo check of 2026-12-10; where its two bolts sit is an estimate |
+| 4 head | Engine top cover, with its Land Rover badge | ERR4632 | 1 | engine top cover / engine top cover badge / engine top cover badge lettering | the plastic cover over the rocker cover and the inlet manifold, on the owner's engine (not every 300Tdi has one; the web viewer shows it with its Engine cover button); shaped from his photos and the seller's photos of the bare part (Rovers North PLX339, which replaces ERR4632), sized from the parts under it: +/- 10; how it is held is reasoned |
 | 4 head | Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar) | ERR3339 / ERR3339E | 4 | injector body ? / injector nozzle nut ? / injector nozzle ? / injector needle ? / injector intermediate disc ? / injector stop sleeve ? / injector lower spring ? / injector guide piece ? / injector pressure pin ? / injector upper spring ? / injector shim ? / injector edge filter ? | drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate |
 | 5 timing case | Bolt, M8 x 80, flanged | FB108161L | 2 | housing bolt [89] | which holes take the 80, 35 and 25 mm bolts is not in any source found: the choice is HOUSING_BOLT_L in timing.py |
 | 5 timing case | Bolt, M8 x 35, flanged | FB108071L | 3 | housing bolt [145] | as ref 11 |
@@ -290,7 +291,7 @@ The model has 932 part files; 924 of them stand for a catalogue line.
 | rocker-cover | 3 | Oil filler cap | ERR5041 |  | 1 |  | modelled | 1 of 1 |  |
 | rocker-cover | 4 | Screw | ERR4834 |  | 3 |  | modelled | 3 of 3 |  |
 | rocker-cover | 5 | Sealing washer, rocker cover | ERR3424 |  | 3 |  | modelled | 3 of 3 |  |
-| rocker-cover | 6 | Engine top cover | ERR4632 |  | 1 |  | variant |  | the plastic cover with Tdi lettering over the rocker cover: not on every engine |
+| rocker-cover | 6 | Engine top cover, with its Land Rover badge | ERR4632 |  | 1 |  | modelled, to check | 3 of 3 | the plastic cover over the rocker cover and the inlet manifold, on the owner's engine (not every 300Tdi has one; the web viewer shows it with its Engine cover button); shaped from his photos and the seller's photos of the bare part (Rovers North PLX339, which replaces ERR4632), sized from the parts under it: +/- 10; how it is held is reasoned |
 | injectors-pipes | 6 | Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar) | ERR3339 / ERR3339E |  | 4 |  | modelled, to check | 48 of 48 | drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate |
 | injectors-pipes | 7 | Clamp, fuel injector | ERR3780 |  | 4 |  | modelled | 4 of 4 |  |
 | injectors-pipes | 10 | Nut, M8, flanged | FN108046 | FN108047L | 4 |  | modelled | 4 of 4 |  |

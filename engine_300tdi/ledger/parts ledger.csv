@@ -133,7 +133,7 @@
 4,head,rocker-cover,3,ERR5041,,Oil filler cap,1,,modelled,oil filler cap,1 of 1,
 4,head,rocker-cover,4,ERR4834,,Screw,3,,modelled,rocker cover bolt ?,3 of 3,
 4,head,rocker-cover,5,ERR3424,,"Sealing washer, rocker cover",3,,modelled,rocker cover bolt washer ?,3 of 3,
-4,head,rocker-cover,6,ERR4632,,Engine top cover,1,,variant,,,the plastic cover with Tdi lettering over the rocker cover: not on every engine
+4,head,rocker-cover,6,ERR4632,,"Engine top cover, with its Land Rover badge",1,,"modelled, to check",engine top cover | engine top cover badge | engine top cover badge lettering,3 of 3,"the plastic cover over the rocker cover and the inlet manifold, on the owner's engine (not every 300Tdi has one; the web viewer shows it with its Engine cover button); shaped from his photos and the seller's photos of the bare part (Rovers North PLX339, which replaces ERR4632), sized from the parts under it: +/- 10; how it is held is reasoned"
 5,timing case,front-cover,1,ERR4664,,"Timing gear housing (the catalogue's inner timing belt cover), with the oil pump's cover plate and its seven screws",1,,modelled,timing gear housing | oil pump cover plate | oil pump cover screw ?,9 of 9,the cover plate and screws are not listed apart from the housing; they are drawn with the oil system
 6,oil system,front-cover,2,ERR1040 / STC3407,,"Oil pump rotor, outer",1,,modelled,oil pump outer rotor,1 of 1,"tooth shape and size are estimates (9 teeth, from photos)"
 6,oil system,front-cover,3,ERR1041,,"Oil pump rotor, inner",1,,modelled,oil pump inner rotor,1 of 1,"tooth shape and size are estimates (8 teeth, from photos)"
