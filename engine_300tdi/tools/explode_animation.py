@@ -82,14 +82,17 @@ def load_parts():
 
 
 def explode_offsets(parts):
-    """Each part's offset at full explosion, the web viewer's layout (explode_layout.py). Returns the engine's centre."""
+    """Each part's offset at full explosion, the web viewer's layout (explode_layout.py). Returns the
+    centre of the assembled engine and the centre of the fully exploded one."""
     import explode_layout
     off = explode_layout.layout(parts, PROJECT, meshes={p["path"]: p["mesh"] for p in parts}, report=True)
     for p, o in zip(parts, off):
         p["offset"] = o
     lo = np.min([p["lo"] for p in parts], axis=0)
     hi = np.max([p["hi"] for p in parts], axis=0)
-    return (lo + hi) / 2
+    elo = np.min([p["lo"] + p["offset"] for p in parts], axis=0)
+    ehi = np.max([p["hi"] + p["offset"] for p in parts], axis=0)
+    return (lo + hi) / 2, (elo + ehi) / 2
 
 
 def camera_at(focal, turn, dist):
@@ -189,11 +192,13 @@ def main():
         return encode(args, frames_dir, H)
     t0 = time.time()
     parts = load_parts()
-    focal = explode_offsets(parts)
+    c0, c1 = explode_offsets(parts)
+    focal_at = lambda k: c0 + (c1 - c0) * k      # the camera looks at the middle of what is on screen
+    focal = c0
     print(f"{len(parts)} parts loaded in {time.time() - t0:.0f} s")
     aspect = W / H
-    d_far = max(fit_distance(parts, 1.0, focal, a / 36, aspect) for a in range(36))
-    d_near = max(fit_distance(parts, 0.0, focal, a / 36, aspect) for a in range(36)) * 1.04
+    d_far = max(fit_distance(parts, 1.0, focal_at(1.0), a / 36, aspect) for a in range(36))
+    d_near = max(fit_distance(parts, 0.0, c0, a / 36, aspect) for a in range(36)) * 1.04
     print(f"camera distance: {d_near:.0f} mm assembled, {d_far:.0f} mm fully apart (lap 1 stays there)")
 
     vtk, ns, ren, win, actors = build_scene(parts, (W, H))
@@ -216,6 +221,7 @@ def main():
             a.SetPosition(*off)
             e.SetPosition(*off)
         dist = d_near + (d_far - d_near) * z
+        focal = focal_at(z)
         cam.SetPosition(*camera_at(focal, turn, dist))
         cam.SetFocalPoint(*focal)
         cam.SetViewUp(0, 0, 1)

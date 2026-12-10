@@ -298,6 +298,8 @@ def layout(parts, project, meshes=None, report=False, info=None):
                 w = np.cross(d, u)
                 pi = (S[i]["v"] + start) @ np.stack([u, w]).T
                 for g in groups[gkey(j, d)]:        # beyond the parts in its line that came off this way before
+                    if solid[g] < SOLID:
+                        continue                    # a bent pipe or a ring: mostly air, nothing to stack on
                     pg = (S[g]["v"] + off[g]) @ np.stack([u, w]).T
                     if (pi.max(axis=0) < pg.min(axis=0)).any() or (pg.max(axis=0) < pi.min(axis=0)).any():
                         continue                    # not in its line
