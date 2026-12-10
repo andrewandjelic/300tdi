@@ -30,7 +30,7 @@ cylinder-block;7;;;main cap bolt [78];2;Main cap bolt with a tapped head;the two
 cylinder-block;8;6;;;;;an oil jet for the camshaft, somewhere in the block: where is not known
 cylinder-block;9;;;front gallery plug 1;2;;the drawing shows both at the front end; the one seen in photos is drawn
 cylinder-block;10;10;;;;;on the rear face (the drawing): they locate the flywheel housing and come with it
-cylinder-block;11;;;gallery plug;2;;the drawing shows them at the rear end; one is drawn, the hex plug seen on the skirt in photos
+cylinder-block;11;;check;;2;;the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now
 cylinder-block;12;;;;;;a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as "jacket plug"
 cylinder-block;13;;check;head dowel ?;2;;which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
 cylinder-block;14;;;T seal ?;2;Side seal of the rear main cap (T seal);in a groove down each side of the rear cap; its section is an estimate
@@ -262,10 +262,45 @@ jet-adaptors;8;;;breather drain pipe bolt ?;2;;
 injection-pump;5;;variant;;;;another version of the pump in ref 1
 injection-pump;9;;duplicate;;;;second listing of ref 4
 thermostat-housing;900;;duplicate;;;;second listing of ref 1
+
+# ---- 9 manifolds and turbo ----------------------------------------------------------------------
+manifolds;1;;check;inlet manifold;1;Inlet manifold;a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated
+manifolds;2;;;inlet manifold drain plug;1;Drain plug in the inlet manifold's rear end;
+manifolds;3;;;inlet manifold core plug;1;Core plug in the inlet manifold's rear end;
+manifolds;4;;;inlet manifold drain plug washer;1;Copper washer under the drain plug;
+manifolds;5;;;manifold gasket;1;Inlet and exhaust manifold gasket;one sheet for all eight ports
 manifolds;6;;duplicate;;;;the two M8 studs of cylinder-head 7
+manifolds;7;;;inlet manifold bolt ?;2;Inlet manifold bolt, M8 x 85;through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting
+manifolds;8;;check;inlet manifold nut ?|inlet manifold washer ?;4;Inlet manifold nut, M8 flanged;drawn as a plain nut on a washer in place of the flanged nut
+manifolds;9;;check;boost pipe|boost pipe hose;2;Boost pipe to the injection pump;from a banjo on top of the inlet manifold, over the rocker cover and down to the boost compensator, joined to its connection by a short hose; the route is an estimate
+manifolds;10;;;boost pipe hose clip;1;;
+manifolds;11;;;boost pipe banjo bolt;1;;
+manifolds;12;;;boost pipe washer ?;2;;
 manifolds;13;;duplicate;;;;seven of the ten studs of cylinder-head 8
-turbocharger;17;;;;;;the owner's engine has its EGR blanked off with a plate, and his exhaust temperature probe is fitted in that plate: draw it so in section 9 (whether this catalogue plate is that one is to settle then)
+manifolds;14;;check;exhaust manifold nut ?|exhaust manifold washer ?;14;Exhaust manifold nut, M10;drawn as a plain nut on a washer in place of the flanged nyloc nut
+manifolds;15;;check;inlet manifold heat shield;1;Heat shield;the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe
+manifolds;16;;;inlet heat shield bolt ?;2;Heat shield bolt, M5;
+manifolds;17;;check;exhaust manifold rear;1;Exhaust manifold, rear pipe;the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
+manifolds;18;;check;exhaust manifold front;1;Exhaust manifold, front pipe;the cast pipe from port 1 into the turbine housing, with a slip joint there
+turbocharger;1;;check;turbine housing|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|wastegate lever|wastegate actuator bracket|wastegate actuator bracket bolt;17;Turbocharger, Garrett T250-04;drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates
+turbocharger;2;;;down pipe stud ?;3;Down pipe stud;
+turbocharger;3;;;wastegate actuator|wastegate actuator rod;2;Wastegate actuator;
+turbocharger;4;;check;wastegate rod locknut;1;;drawn as a locknut on the actuator's rod
+turbocharger;5;;;;3;Down pipe nut;on the down pipe's flange: the down pipe is not in the model
+turbocharger;6;;;wastegate end yoke|wastegate end yoke pin;2;Wastegate rod end yoke;
+turbocharger;7;;;wastegate hose clip ?;2;;
+turbocharger;8;;;wastegate hose;1;Wastegate hose;from the compressor outlet to the actuator
+turbocharger;9;;;turbo oil feed banjo bolt;1;;
+turbocharger;10;;;turbo oil feed washer ?;2;;
+turbocharger;11;;check;turbo oil feed pipe|turbo oil feed union nut;2;Turbo oil feed pipe;braided; its route is an estimate
+turbocharger;12;;;turbo oil drain pipe|turbo oil drain union nut;2;Turbo oil drain pipe;
+turbocharger;13;;;turbo oil drain gasket;1;;
+turbocharger;14;;;turbo oil drain adaptor;1;Turbo oil drain adaptor in the block;in the middle of the two-bolt boss on the block's ledge
+turbocharger;15;;;turbo oil drain bolt ?;2;;
+turbocharger;16;;check;turbo oil feed adaptor;1;Turbo oil feed adaptor in the block;in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine
+turbocharger;17;;check;EGR blanking plate;1;EGR blanking plate;the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known)
 turbocharger;18;;variant;;;;EGR: blanked off on the owner's engine
+turbocharger;19;;;EGR blanking plate screw ?;2;;
 
 # ---- 7 cooling ----------------------------------------------------------------------------------
 coolant-pump;1;;;coolant pump|coolant pump rotor;2;Water pump;drawn as two parts: the body with its long arm, and the rotor (shaft, impeller, hub)

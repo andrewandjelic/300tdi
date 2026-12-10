@@ -436,3 +436,23 @@ AUX_BELT = (7, 3.56, 1580.0)            # [C] ERR5911 = Dayco 7PK1580: ribs, rib
 AUX_BELT_CORD = (1.0, 2.0)              # [E] the belt's cord line (where its length is measured) beyond a grooved pulley's outside, beyond a smooth pulley the belt's back runs on
 AUX_BELT_X1 = CRANK_FRONT_X + 36.0      # [E] front edge of the belt: 2 mm behind the front of the crank pulley's rim, so the ribs are at the rim's front (the damper ring behind them): the water pump's long bolts fix how far forward its pulley can be
 AUX_BELT_X0 = AUX_BELT_X1 - AUX_BELT[0] * AUX_BELT[1]
+
+
+# ---- manifolds and turbo (section 9 v1; 2026-12-10) -------------------------------------------------
+# From the factory drawings (JLR Classic catalogue: manifolds, turbocharger; the 300Tdi manual's
+# exhaust manifold figures RR4213 and RR4214) and a drawing of the exhaust manifold with its turbo:
+# the Garrett T250-04's turbine housing is cast with the middle of the exhaust manifold and bolts
+# straight onto exhaust ports 4 and 5 (three of the seven M10 studs); the pipes from ports 1 and 8
+# push into it from the front and the back. The turbo hangs under it with its shaft along the
+# engine, the turbine to the front (its outlet turns down to the three-stud down-pipe flange) and
+# the compressor to the back (its inlet faces back, to the air filter hose). The inlet manifold
+# ERR3481 is a long ribbed box above the exhaust, on two twin-port runners. Positions are [E]
+# unless marked.
+MANIFOLD_GASKET_T = 1.2                 # [E] ERR3785, one sheet for all eight ports
+EXHAUST_PIPE_LINE = (130.0, 280.0)      # [E] Y, height above the crank of the two exhaust pipes' straight runs: under the inlet runners' bends, outboard of their lower studs' nuts
+TURBO_AXIS = (160.0, 190.0)             # [P+E] Y, height above the crank of the turbo's shaft (RR4213: under the middle of the exhaust manifold)
+TURBO_TURBINE_X = 0.0                   # [P+E] the turbine wheel under the middle of ports 4 and 5
+INLET_PLENUM = (-232.0, 195.0, 104.0, 174.0, 362.0, 432.0)   # [P+E] the inlet manifold's box: X from, to; Y from, to; height from, to (above the crank)
+INLET_NECK = (228.0, 210.0, 405.0, 62.0)  # [P+E] its intake spigot: X of its end, Y, height above the crank, outside diameter: outboard of the dipstick's handle (his photo from above)
+TURBO_OIL_FEED_AT = (47.2, 28.3)        # [P] X, height: the turbo's oil feed adaptor goes into the hex-plugged hole on the skirt (block v3 to v12's "gallery plug"; block v13 leaves the plug out). A reading, not a sighting
+TURBO_OIL_DRAIN_AT = (1.0, 89.5)        # [P] X, height: the drain pipe's adaptor goes into the middle of the two-bolt boss on the ledge (block's TURBO_DRAIN)

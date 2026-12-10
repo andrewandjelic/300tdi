@@ -38,7 +38,7 @@ GROUP_KIND = {"gasket-kits": "not a part", "engine-short": "not a part", "engine
 GROUP_REMARK = {"air-conditioning-compressor": "air conditioning: left out at the owner's wish (2026-12-07)",
                 "air-conditioning-idlers": "air conditioning: left out at the owner's wish (2026-12-07)"}
 # a section built in stages: only these of its groups are drawn so far; its other groups' lines stay "to do"
-GROUPS_BUILT = {10: {"alternator", "power-steering-pump"}}
+GROUPS_BUILT = {9: {"manifolds", "turbocharger"}, 10: {"alternator", "power-steering-pump"}}
 ORDER = ("modelled", "modelled, to check", "partly", "missing", "to do", "unclear", "variant", "duplicate", "outside the plan", "not a part")
 
 

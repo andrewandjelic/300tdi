@@ -2,7 +2,7 @@
  "name": "300Tdi engine",
  "parts": [
   {
-   "path": "engine_300tdi/01 block/v12/block front core plug.stl",
+   "path": "engine_300tdi/01 block/v13/block front core plug.stl",
    "position": [
     0,
     0,
@@ -18,7 +18,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather baffle bolt.stl",
+   "path": "engine_300tdi/01 block/v13/breather baffle bolt.stl",
    "position": [
     0,
     0,
@@ -34,7 +34,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather baffle.stl",
+   "path": "engine_300tdi/01 block/v13/breather baffle.stl",
    "position": [
     0,
     0,
@@ -50,7 +50,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather cover bolt 1.stl",
+   "path": "engine_300tdi/01 block/v13/breather cover bolt 1.stl",
    "position": [
     0,
     0,
@@ -66,7 +66,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather cover bolt 2.stl",
+   "path": "engine_300tdi/01 block/v13/breather cover bolt 2.stl",
    "position": [
     0,
     0,
@@ -82,7 +82,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather cover bolt 3.stl",
+   "path": "engine_300tdi/01 block/v13/breather cover bolt 3.stl",
    "position": [
     0,
     0,
@@ -98,7 +98,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather cover gasket.stl",
+   "path": "engine_300tdi/01 block/v13/breather cover gasket.stl",
    "position": [
     0,
     0,
@@ -114,7 +114,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/breather cover.stl",
+   "path": "engine_300tdi/01 block/v13/breather cover.stl",
    "position": [
     0,
     0,
@@ -130,7 +130,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/coolant drain plug washer.stl",
+   "path": "engine_300tdi/01 block/v13/coolant drain plug washer.stl",
    "position": [
     0,
     0,
@@ -146,7 +146,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/coolant drain plug.stl",
+   "path": "engine_300tdi/01 block/v13/coolant drain plug.stl",
    "position": [
     0,
     0,
@@ -162,7 +162,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/core plug 1.stl",
+   "path": "engine_300tdi/01 block/v13/core plug 1.stl",
    "position": [
     0,
     0,
@@ -178,7 +178,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/core plug 2.stl",
+   "path": "engine_300tdi/01 block/v13/core plug 2.stl",
    "position": [
     0,
     0,
@@ -194,7 +194,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/core plug 3.stl",
+   "path": "engine_300tdi/01 block/v13/core plug 3.stl",
    "position": [
     0,
     0,
@@ -210,7 +210,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/cylinder block.stl",
+   "path": "engine_300tdi/01 block/v13/cylinder block.stl",
    "position": [
     0,
     0,
@@ -226,7 +226,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/front gallery plug 1.stl",
+   "path": "engine_300tdi/01 block/v13/front gallery plug 1.stl",
    "position": [
     0,
     0,
@@ -242,23 +242,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/gallery plug.stl",
-   "position": [
-    0,
-    0,
-    0
-   ],
-   "rotation": [
-    0,
-    0,
-    0
-   ],
-   "scale": 1,
-   "color": "#c9ccd1",
-   "visible": true
-  },
-  {
-   "path": "engine_300tdi/01 block/v12/head dowel 1.stl",
+   "path": "engine_300tdi/01 block/v13/head dowel 1.stl",
    "position": [
     0,
     0,
@@ -274,7 +258,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/head dowel 2.stl",
+   "path": "engine_300tdi/01 block/v13/head dowel 2.stl",
    "position": [
     0,
     0,
@@ -290,7 +274,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/jacket plug 1.stl",
+   "path": "engine_300tdi/01 block/v13/jacket plug 1.stl",
    "position": [
     0,
     0,
@@ -306,7 +290,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/jacket plug 2.stl",
+   "path": "engine_300tdi/01 block/v13/jacket plug 2.stl",
    "position": [
     0,
     0,
@@ -322,7 +306,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/jacket plug 3.stl",
+   "path": "engine_300tdi/01 block/v13/jacket plug 3.stl",
    "position": [
     0,
     0,
@@ -338,7 +322,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap 1.stl",
+   "path": "engine_300tdi/01 block/v13/main cap 1.stl",
    "position": [
     0,
     0,
@@ -354,7 +338,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap 2.stl",
+   "path": "engine_300tdi/01 block/v13/main cap 2.stl",
    "position": [
     0,
     0,
@@ -370,7 +354,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap 3.stl",
+   "path": "engine_300tdi/01 block/v13/main cap 3.stl",
    "position": [
     0,
     0,
@@ -386,7 +370,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap 4.stl",
+   "path": "engine_300tdi/01 block/v13/main cap 4.stl",
    "position": [
     0,
     0,
@@ -402,7 +386,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap 5.stl",
+   "path": "engine_300tdi/01 block/v13/main cap 5.stl",
    "position": [
     0,
     0,
@@ -418,7 +402,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 1.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 1.stl",
    "position": [
     0,
     0,
@@ -434,7 +418,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 10.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 10.stl",
    "position": [
     0,
     0,
@@ -450,7 +434,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 2.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 2.stl",
    "position": [
     0,
     0,
@@ -466,7 +450,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 3.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 3.stl",
    "position": [
     0,
     0,
@@ -482,7 +466,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 4.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 4.stl",
    "position": [
     0,
     0,
@@ -498,7 +482,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 5.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 5.stl",
    "position": [
     0,
     0,
@@ -514,7 +498,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 6.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 6.stl",
    "position": [
     0,
     0,
@@ -530,7 +514,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 7.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 7.stl",
    "position": [
     0,
     0,
@@ -546,7 +530,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 8.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 8.stl",
    "position": [
     0,
     0,
@@ -562,7 +546,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap bolt 9.stl",
+   "path": "engine_300tdi/01 block/v13/main cap bolt 9.stl",
    "position": [
     0,
     0,
@@ -578,7 +562,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 1.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 1.stl",
    "position": [
     0,
     0,
@@ -594,7 +578,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 10.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 10.stl",
    "position": [
     0,
     0,
@@ -610,7 +594,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 2.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 2.stl",
    "position": [
     0,
     0,
@@ -626,7 +610,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 3.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 3.stl",
    "position": [
     0,
     0,
@@ -642,7 +626,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 4.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 4.stl",
    "position": [
     0,
     0,
@@ -658,7 +642,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 5.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 5.stl",
    "position": [
     0,
     0,
@@ -674,7 +658,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 6.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 6.stl",
    "position": [
     0,
     0,
@@ -690,7 +674,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 7.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 7.stl",
    "position": [
     0,
     0,
@@ -706,7 +690,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 8.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 8.stl",
    "position": [
     0,
     0,
@@ -722,7 +706,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/main cap dowel 9.stl",
+   "path": "engine_300tdi/01 block/v13/main cap dowel 9.stl",
    "position": [
     0,
     0,
@@ -738,7 +722,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/rear oil seal housing gasket.stl",
+   "path": "engine_300tdi/01 block/v13/rear oil seal housing gasket.stl",
    "position": [
     0,
     0,
@@ -754,7 +738,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/rear oil seal housing.stl",
+   "path": "engine_300tdi/01 block/v13/rear oil seal housing.stl",
    "position": [
     0,
     0,
@@ -770,7 +754,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/rear oil seal.stl",
+   "path": "engine_300tdi/01 block/v13/rear oil seal.stl",
    "position": [
     0,
     0,
@@ -786,7 +770,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/seal housing bolt 1.stl",
+   "path": "engine_300tdi/01 block/v13/seal housing bolt 1.stl",
    "position": [
     0,
     0,
@@ -802,7 +786,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/seal housing bolt 2.stl",
+   "path": "engine_300tdi/01 block/v13/seal housing bolt 2.stl",
    "position": [
     0,
     0,
@@ -818,7 +802,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/seal housing bolt 3.stl",
+   "path": "engine_300tdi/01 block/v13/seal housing bolt 3.stl",
    "position": [
     0,
     0,
@@ -834,7 +818,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/seal housing bolt 4.stl",
+   "path": "engine_300tdi/01 block/v13/seal housing bolt 4.stl",
    "position": [
     0,
     0,
@@ -850,7 +834,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/seal housing bolt 5.stl",
+   "path": "engine_300tdi/01 block/v13/seal housing bolt 5.stl",
    "position": [
     0,
     0,
@@ -866,7 +850,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/skirt plug.stl",
+   "path": "engine_300tdi/01 block/v13/skirt plug.stl",
    "position": [
     0,
     0,
@@ -882,7 +866,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/T seal 1.stl",
+   "path": "engine_300tdi/01 block/v13/T seal 1.stl",
    "position": [
     0,
     0,
@@ -898,7 +882,7 @@
    "visible": true
   },
   {
-   "path": "engine_300tdi/01 block/v12/T seal 2.stl",
+   "path": "engine_300tdi/01 block/v13/T seal 2.stl",
    "position": [
     0,
     0,
@@ -12527,6 +12511,1286 @@
    ],
    "scale": 1,
    "color": "#c8743c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe banjo bolt.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe hose clip.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe hose.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1b1c1e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c8a24a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/boost pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/compressor housing.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c2c5c9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/compressor wheel nut.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/compressor wheel.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d8dade",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/down pipe stud 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/down pipe stud 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/down pipe stud 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/EGR blanking plate screw 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/EGR blanking plate screw 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#2f3134",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/EGR blanking plate.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3c40",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold front.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5b5550",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold nut 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold rear.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#5b5550",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 5.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 6.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust manifold washer 7.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/exhaust temperature probe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet heat shield bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet heat shield bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold core plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold drain plug washer.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold drain plug.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold heat shield.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#d4d6d9",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold nut 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold nut 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/inlet manifold.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#b9bcc0",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/manifold gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a6f5c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbine housing.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#4a4642",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbine wheel and shaft.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#6c7176",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo bearing housing.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp bolt 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp bolt 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp plate 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp plate 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp plate 3.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo clamp plate 4.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain adaptor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain bolt 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain bolt 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain gasket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#7a6f5c",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#8d9399",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil drain union nut.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed adaptor.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed banjo bolt.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed pipe.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9ea3a8",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed union nut.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed washer 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/turbo oil feed washer 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9a44a",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate actuator bracket bolt.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3c40",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate actuator bracket.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3c40",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate actuator rod.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3c40",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate actuator.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#3a3c40",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate end yoke pin.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9ea3a8",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate end yoke.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9ea3a8",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate hose clip 1.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate hose clip 2.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#c9ccd1",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate hose.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#1b1c1e",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate lever.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9ea3a8",
+   "visible": true
+  },
+  {
+   "path": "engine_300tdi/09 manifolds/v1/wastegate rod locknut.stl",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1,
+   "color": "#9ea3a8",
    "visible": true
   },
   {

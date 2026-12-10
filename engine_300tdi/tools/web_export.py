@@ -62,9 +62,12 @@ SYSTEMS = [
     dict(id="timing", name="Timing", sections=[5], diagrams=[], names=[r"^(camshaft|crankshaft|injection pump)$"],
          about="The toothed belt at the front turns the camshaft and the injection pump in step with the crankshaft, "
                "both at half engine speed, so the valves open and the fuel arrives at the right moment."),
-    dict(id="fuel", name="Fuel", sections=[8], diagrams=["injectors-pipes", "fuel-pump"], names=[r"^(injection pump gear|injection pump hub|pump hub nut)"],
+    dict(id="fuel", name="Fuel", sections=[8], diagrams=["injectors-pipes", "fuel-pump"], names=[r"^(injection pump gear|injection pump hub|pump hub nut)", r"^boost pipe"],
          about="The lift pump draws diesel from the tank, the Bosch VE injection pump raises it to high pressure and meters it, "
                "and the four injectors spray it straight into the cylinders."),
+    dict(id="air", name="Air and exhaust", sections=[9], diagrams=["manifolds", "turbocharger"], names=[r"^manifold stud"],
+         about="The turbocharger's turbine, spun by the exhaust, drives a compressor that pushes air through the intercooler into the "
+               "inlet manifold; a wastegate caps the boost, and a pipe tells the injection pump how much boost there is."),
     dict(id="cooling", name="Cooling", sections=[7], diagrams=["coolant-pump", "cooling-fan-belt", "thermostat-housing"],
          names=[r"core plug", r"^(jacket plug|coolant drain plug|head gasket)"],
          about="The water pump pushes coolant through the jackets in the block and head; the thermostat holds it back "
@@ -74,7 +77,7 @@ SYSTEMS = [
          about="One ribbed belt from the crankshaft pulley turns the fan, the water pump, the alternator and the power steering pump; "
                "an automatic tensioner keeps it tight."),
     dict(id="oil", name="Lubrication", sections=[6], diagrams=["oil-filter", "sump", "jet-adaptors", "engine-breather"],
-         names=[r"oil seal|oil filler cap|^(T seal)$"], exclude=[r"^coolant drain plug"],
+         names=[r"oil seal|oil filler cap|^(T seal)$", r"^turbo oil"], exclude=[r"^coolant drain plug"],
          about="The oil pump on the crankshaft draws oil from the sump through a strainer, and sends it through the filter "
                "to the bearings, the camshaft, the valve gear and the jets under the pistons."),
     dict(id="valves", name="Valve train", sections=[3], diagrams=["camshaft", "valves-tappets", "rockershaft"],

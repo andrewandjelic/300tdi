@@ -9,7 +9,7 @@
 6,oil system,cylinder-block,8,ERR2767,,"Jet, camshaft oil",1,,missing,,,"an oil jet for the camshaft, somewhere in the block: where is not known"
 1,block,cylinder-block,9,247127,,"Plug, cylinder block oil way",2,,partly (1 of 2),front gallery plug 1,1 of 2,the drawing shows both at the front end; the one seen in photos is drawn
 10,ancillaries and mounts,cylinder-block,10,FRC2482,,"Ring dowel, 15.0 mm",2,,to do,,,on the rear face (the drawing): they locate the flywheel housing and come with it
-1,block,cylinder-block,11,ETC4922,,"Plug, gallery pipe",2,,partly (1 of 2),gallery plug,1 of 2,"the drawing shows them at the rear end; one is drawn, the hex plug seen on the skirt in photos"
+1,block,cylinder-block,11,ETC4922,,"Plug, gallery pipe",2,,missing,,,"the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now"
 1,block,cylinder-block,12,ERR5034,,"Plug, camshaft blanking",3,,missing,,,"a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as ""jacket plug"""
 1,block,cylinder-block,13,ETC8352,,"Ring dowel, head to block",2,,"modelled, to check",head dowel ?,2 of 2,which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
 1,block,cylinder-block,14,ERR913,,Side seal of the rear main cap (T seal),2,,modelled,T seal ?,2 of 2,in a groove down each side of the rear cap; its section is an estimate
@@ -290,43 +290,43 @@
 4,head,injectors-pipes,14,ERR4621,,"Washer, sealing, injector to cylinder head",4,,modelled,injector washer ?,4 of 4,
 8,fuel,injectors-pipes,15,DCP7384L,,Cable clip,1,,missing,,,
 8,fuel,injectors-pipes,900,ERR1304,,"Washer, sealing",8,,duplicate,,,second listing of ref 9
-9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,2,ETC5577,,Drain plug,1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,3,524765,,Core plug,1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,4,ERR894,,"Washer, copper",1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,5,ERR3785,,"Gasket, inlet and exhaust manifold",1,,to do,,,
+9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,"modelled, to check",inlet manifold,1 of 1,"a ribbed box on four runners and two twin-port flanges, with the intake spigot at the front; shape from the catalogue's drawing and photos, sizes estimated"
+9,"manifolds, turbo and breather",manifolds,2,ETC5577,,Drain plug in the inlet manifold's rear end,1,,modelled,inlet manifold drain plug,1 of 1,
+9,"manifolds, turbo and breather",manifolds,3,524765,,Core plug in the inlet manifold's rear end,1,,modelled,inlet manifold core plug,1 of 1,
+9,"manifolds, turbo and breather",manifolds,4,ERR894,,Copper washer under the drain plug,1,,modelled,inlet manifold drain plug washer,1 of 1,
+9,"manifolds, turbo and breather",manifolds,5,ERR3785,,Inlet and exhaust manifold gasket,1,,modelled,manifold gasket,1 of 1,one sheet for all eight ports
 9,"manifolds, turbo and breather",manifolds,6,TE108052,TE108051L,"Stud, M8 x 25",2,,duplicate,,,the two M8 studs of cylinder-head 7
-9,"manifolds, turbo and breather",manifolds,7,FB108171,,"Bolt, M8 x 85, flanged",2,,to do,,,
-9,"manifolds, turbo and breather",manifolds,8,FN108041L / FN108046,FN108047L,"Nut, M8, flanged",2,,to do,,,
-9,"manifolds, turbo and breather",manifolds,9,ERR4699,,"Pipe, boost control",1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,10,UKC3803L,,Hose clip,1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,11,ERR886,,Banjo bolt,1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,12,273069,,"Washer, sealing",2,,to do,,,
+9,"manifolds, turbo and breather",manifolds,7,FB108171,,"Inlet manifold bolt, M8 x 85",2,,modelled,inlet manifold bolt ?,2 of 2,through the manifold into the head above each pair of inlet ports; the heads sit at the bottom of pockets in the casting
+9,"manifolds, turbo and breather",manifolds,8,FN108041L / FN108046,FN108047L,"Inlet manifold nut, M8 flanged",2,,"modelled, to check",inlet manifold nut ? | inlet manifold washer ?,4 of 4,drawn as a plain nut on a washer in place of the flanged nut
+9,"manifolds, turbo and breather",manifolds,9,ERR4699,,Boost pipe to the injection pump,1,,"modelled, to check",boost pipe | boost pipe hose,2 of 2,"from a banjo on top of the inlet manifold, over the rocker cover and down to the boost compensator, joined to its connection by a short hose; the route is an estimate"
+9,"manifolds, turbo and breather",manifolds,10,UKC3803L,,Hose clip,1,,modelled,boost pipe hose clip,1 of 1,
+9,"manifolds, turbo and breather",manifolds,11,ERR886,,Banjo bolt,1,,modelled,boost pipe banjo bolt,1 of 1,
+9,"manifolds, turbo and breather",manifolds,12,273069,,"Washer, sealing",2,,modelled,boost pipe washer ?,2 of 2,
 9,"manifolds, turbo and breather",manifolds,13,TE110071L,,"Stud, M10 x 35",7,,duplicate,,,seven of the ten studs of cylinder-head 8
-9,"manifolds, turbo and breather",manifolds,14,FY110046,FX110047L,"Nut, M10, nyloc, flanged",7,,to do,,,
-9,"manifolds, turbo and breather",manifolds,15,ESR2422,,"Heatshield, exhaust manifold",1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,16,FS105101 / FS105101L / FS105107L,,"Bolt, M5 x 10, flanged",2,,to do,,,
-9,"manifolds, turbo and breather",manifolds,17,ERR4000,,"Exhaust manifold, LH",1,,to do,,,
-9,"manifolds, turbo and breather",manifolds,18,ERR4001,,"Exhaust manifold, RH",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,1,ERR4802 / ERR4802E,,Turbocharger assembly,1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,2,STC3159,,Stud,3,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,3,STC3084,,"Actuator, wastegate",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,4,LR008722,STC3592,Clamp,1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,5,STC4614,,Nut,3,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,6,STC4615,,End yoke,1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,7,PYC101800L,,Hose clip,2,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,8,STC4617,,"Hose, wastegate control",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,9,ERR1125,,Banjo bolt,1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,10,FRC4808,,"Washer, sealing",2,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,11,ERR4894,,"Pipe, turbocharger oil feed",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,12,ERR4895,,"Pipe, turbocharger oil drain",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,13,ERR2109,,"Gasket, turbocharger oil drain",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,14,ERR335,,"Adaptor, turbocharger oil drain pipe",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,15,FS108207L,,"Bolt, M8 x 20, flanged",2,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,16,ETC8820,,"Pipe adaptor, turbocharger",1,,to do,,,
-9,"manifolds, turbo and breather",turbocharger,17,ERR4698,,"Blanking plate, turbocharger",1,,to do,,,"the owner's engine has its EGR blanked off with a plate, and his exhaust temperature probe is fitted in that plate: draw it so in section 9 (whether this catalogue plate is that one is to settle then)"
+9,"manifolds, turbo and breather",manifolds,14,FY110046,FX110047L,"Exhaust manifold nut, M10",7,,"modelled, to check",exhaust manifold nut ? | exhaust manifold washer ?,14 of 14,drawn as a plain nut on a washer in place of the flanged nyloc nut
+9,"manifolds, turbo and breather",manifolds,15,ESR2422,,Heat shield,1,,"modelled, to check",inlet manifold heat shield,1 of 1,"the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe"
+9,"manifolds, turbo and breather",manifolds,16,FS105101 / FS105101L / FS105107L,,"Heat shield bolt, M5",2,,modelled,inlet heat shield bolt ?,2 of 2,
+9,"manifolds, turbo and breather",manifolds,17,ERR4000,,"Exhaust manifold, rear pipe",1,,"modelled, to check",exhaust manifold rear,1 of 1,the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
+9,"manifolds, turbo and breather",manifolds,18,ERR4001,,"Exhaust manifold, front pipe",1,,"modelled, to check",exhaust manifold front,1 of 1,"the cast pipe from port 1 into the turbine housing, with a slip joint there"
+9,"manifolds, turbo and breather",turbocharger,1,ERR4802 / ERR4802E,,"Turbocharger, Garrett T250-04",1,,"modelled, to check",turbine housing | turbo bearing housing | compressor housing | compressor wheel | compressor wheel nut | turbine wheel and shaft | turbo clamp bolt ? | turbo clamp plate ? | wastegate lever | wastegate actuator bracket | wastegate actuator bracket bolt,17 of 17,drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates
+9,"manifolds, turbo and breather",turbocharger,2,STC3159,,Down pipe stud,3,,modelled,down pipe stud ?,3 of 3,
+9,"manifolds, turbo and breather",turbocharger,3,STC3084,,Wastegate actuator,1,,modelled,wastegate actuator | wastegate actuator rod,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,4,LR008722,STC3592,Clamp,1,,"modelled, to check",wastegate rod locknut,1 of 1,drawn as a locknut on the actuator's rod
+9,"manifolds, turbo and breather",turbocharger,5,STC4614,,Down pipe nut,3,,missing,,,on the down pipe's flange: the down pipe is not in the model
+9,"manifolds, turbo and breather",turbocharger,6,STC4615,,Wastegate rod end yoke,1,,modelled,wastegate end yoke | wastegate end yoke pin,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,7,PYC101800L,,Hose clip,2,,modelled,wastegate hose clip ?,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,8,STC4617,,Wastegate hose,1,,modelled,wastegate hose,1 of 1,from the compressor outlet to the actuator
+9,"manifolds, turbo and breather",turbocharger,9,ERR1125,,Banjo bolt,1,,modelled,turbo oil feed banjo bolt,1 of 1,
+9,"manifolds, turbo and breather",turbocharger,10,FRC4808,,"Washer, sealing",2,,modelled,turbo oil feed washer ?,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,11,ERR4894,,Turbo oil feed pipe,1,,"modelled, to check",turbo oil feed pipe | turbo oil feed union nut,2 of 2,braided; its route is an estimate
+9,"manifolds, turbo and breather",turbocharger,12,ERR4895,,Turbo oil drain pipe,1,,modelled,turbo oil drain pipe | turbo oil drain union nut,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,13,ERR2109,,"Gasket, turbocharger oil drain",1,,modelled,turbo oil drain gasket,1 of 1,
+9,"manifolds, turbo and breather",turbocharger,14,ERR335,,Turbo oil drain adaptor in the block,1,,modelled,turbo oil drain adaptor,1 of 1,in the middle of the two-bolt boss on the block's ledge
+9,"manifolds, turbo and breather",turbocharger,15,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,turbo oil drain bolt ?,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,16,ETC8820,,Turbo oil feed adaptor in the block,1,,"modelled, to check",turbo oil feed adaptor,1 of 1,"in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine"
+9,"manifolds, turbo and breather",turbocharger,17,ERR4698,,EGR blanking plate,1,,"modelled, to check",EGR blanking plate,1 of 1,"the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known)"
 9,"manifolds, turbo and breather",turbocharger,18,ERR4852,,"Gasket, EGR valve to pipe",1,,variant,,,EGR: blanked off on the owner's engine
-9,"manifolds, turbo and breather",turbocharger,19,SS108201,,"Screw, M8 x 20, socket head",2,,to do,,,
+9,"manifolds, turbo and breather",turbocharger,19,SS108201,,"Screw, M8 x 20, socket head",2,,modelled,EGR blanking plate screw ?,2 of 2,
 1,block,engine-breather,1,ERR4690 / ERR4706,,Breather cover (cylinder block side cover),1,ERR4690: Discovery,modelled,breather cover,1 of 1,"on the front side opening of the cam side; shape from sellers' photos, sizes estimated"
 1,block,engine-breather,2,FS108256,FS108257L,"Bolt, M8 x 25, flanged",3,,"modelled, to check",breather cover bolt ?,3 of 3,the cover has six holes; which three take these bolts is a choice
 1,block,engine-breather,3,ERR2026,,"Gasket, cylinder block side cover",1,,modelled,breather cover gasket,1 of 1,
