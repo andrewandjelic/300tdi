@@ -63,7 +63,8 @@ What is drawn (catalogue: manifolds and turbocharger; numbers in tdi300.py, "man
               turbo's turbine housing, which bolts straight onto ports 4 and 5 (the manual: seven M10
               fixings, the manifold comes off complete with the turbo). Nuts and washers on the
               head's studs.
-    turbo     Garrett T250-04 (ERR4802) as its parts: turbine housing (the middle of the manifold,
+    turbo     the stock Garrett T250-04 (ERR4802) as its parts, with the features of the owner's TurboTechnics
+              replacement that his photo shows (it was taken before the turbo was seated: shapes and order, not sizes): turbine housing (the middle of the manifold,
               with the EGR flange), the outlet elbow with the down-pipe flange and its three studs, bearing housing clamped
               to it by four bolts and plates, compressor housing, compressor wheel and its nut, the
               turbine wheel and shaft, the outlet elbow on four studs, the wastegate actuator on its
