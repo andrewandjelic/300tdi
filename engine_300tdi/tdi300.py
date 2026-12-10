@@ -467,3 +467,12 @@ TURBO_OIL_DRAIN_AT = (1.0, 89.5)        # [P] X, height: the drain pipe's adapto
 # compressor, not under it.
 INLET_BOX_V2 = (-212.0, 198.0, 120.0, 234.0, 376.0, 442.0)   # [P+E] the box: X from, to; Y from, to; height from, to (above the crank). About 410 long and 114 wide on top (photos from above, +/- 10); its side 40 to 50 tall in a photo square to the flanges, and the runners rise about 55 from the ports to its bottom
 INLET_SPIGOT_V2 = (232.0, 190.0, 414.0, 51.0)  # [P+E] intake spigot out of the box's front end along +X: X of its end, Y, height above the crank, outside diameter (a 40-60 mm hose clip on it in the clean engine photo)
+
+# ---- section 9 v6: the inlet manifold again, from photos of whole engines from above and from the front (a crated engine, two
+# rebuilt engines on a stand, one in a Defender). Against the rocker cover in those photos the box is about as wide as the cover,
+# its inboard wall is some 20 mm from the head's manifold face (the heater rail just fits between), its sides are about 48 tall,
+# and the finned top is only three quarters of the length: the front quarter is a neck tapering to the hose spigot, whose
+# outboard side carries straight on from the box's outboard wall. The V2 values above stay for the versions that used them.
+INLET_BOX_V3 = (-205.0, 160.0, 98.0, 220.0, 394.0, 442.0)   # [P] the finned box: X from, to; Y from, to; height from, to (above the crank), +/- 8
+INLET_SPIGOT_V3 = (236.0, 190.0, 408.0, 57.0)   # [P] hose spigot along +X: X of its end, Y, height above the crank, outside diameter (about half the box's width in the photos)
+INLET_NECK_V3 = 198.0                            # [P] X where the tapered neck has become the round spigot

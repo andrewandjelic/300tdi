@@ -22,7 +22,7 @@
 2,crank and pistons,crankshaft-bearings,4,ERR1630,,"Dowel, flywheel to crankshaft",1,,modelled,flywheel dowel,1 of 1,
 2,crank and pistons,crankshaft-bearings,5,RTC478310 / STC3395,RTC4783,"Main bearing shells, set of ten halves",1,,modelled,main shell *,10 of 10,
 2,crank and pistons,crankshaft-bearings,6,538131 / 538132 / RTC2825,,"Crankshaft thrust washers, pair, 0.0025 in oversize",as required,,modelled,thrust washer ?,2 of 2,
-2,crank and pistons,crankshaft-bearings,7,ERR2220,,Crankshaft pulley with torsional vibration damper,1,,modelled,crank pulley,1 of 1,drawn as one piece; the real one has a rubber damper ring between hub and rim
+2,crank and pistons,crankshaft-bearings,7,ERR2220,,Crankshaft pulley with torsional vibration damper,1,,modelled,crank pulley,1 of 1,"drawn as one piece with a thin front lip round a deep dish; the real one has a rubber damper ring between hub and rim, and the owner's has a second grooved section behind for air conditioning (left out)"
 2,crank and pistons,crankshaft-bearings,8,ERR2100,,"Mud flinger, crankshaft pulley",1,,"modelled, to check",mud flinger,1 of 1,"sellers' photos show a dished ring; drawn on the pulley hub behind the pulley, over the cover's seal boss (the catalogue draws it in front); sizes estimated"
 5,timing case,crankshaft-bearings,9,LHH100660,ERR4707,Crankshaft timing gear,1,from VIN VA117354 (1997),modelled,crankshaft gear,1 of 1,
 5,timing case,crankshaft-bearings,10,ERR4710,,O ring behind the crankshaft timing gear,1,,modelled,crank gear O-ring,1 of 1,
@@ -118,8 +118,8 @@
 10,ancillaries and mounts,cylinder-head,20,CP108251L,,P clip,1,,to do,,,
 10,ancillaries and mounts,cylinder-head,21,PRC2979,,"Clipping bracket, steel",1,,to do,,,
 10,ancillaries and mounts,cylinder-head,22,390939,,Bush,1,,to do,,,
-10,ancillaries and mounts,cylinder-head,23,ETC8031,,"Lifting bracket, front",1,,to do,,,
-10,ancillaries and mounts,cylinder-head,24,FS108207L,,"Bolt, M8 x 20, flanged",2,,to do,,,
+4,head,cylinder-head,23,ETC8031,,Front lifting bracket,1,,"modelled, to check",front lifting bracket,1 of 1,"a bent zinc plate with the lifting eye on the head's front face, shaped from the owner's reference photo of a crated engine; where its two bolts sit is an estimate"
+4,head,cylinder-head,24,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,front lifting bracket bolt ?,2 of 2,
 7,cooling,cylinder-head,25,624091,,"Adaptor, coolant pipe",1,,missing,,,"the coolant pipe adaptor: not drawn, nothing shows where on the head it goes"
 4,head,cylinder-head,26,ERR1019,,"Stud, injector clamp",4,,modelled,injector clamp stud ?,4 of 4,
 10,ancillaries and mounts,cylinder-head,27,ERC9404,,Harness bracket,1,,to do,,,
@@ -209,17 +209,17 @@
 1,block,jet-adaptors,4,ERC9410,,Coolant drain plug in the block,1,,modelled,coolant drain plug,1 of 1,
 1,block,jet-adaptors,5,AFU1882L,,"Washer, drain plug",1,,modelled,coolant drain plug washer,1 of 1,
 6,oil system,jet-adaptors,6,ERR1653,,"Gasket, external drain pipe",1,,modelled,breather drain pipe gasket,1 of 1,
-6,oil system,jet-adaptors,7,ERR1094,,Breather drain pipe on the outside of the block,1,,modelled,breather drain pipe,1 of 1,on the two-bolt oval port of the cam side; its shape is from the catalogue's drawing
+6,oil system,jet-adaptors,7,ERR1094,,Breather drain pipe on the outside of the block,1,,modelled,breather drain pipe,1 of 1,"on the two-bolt oval port of the cam side, under the lift pump; it slants back under the pump and stands up behind the pump's flange, where the cyclone's drain hose reaches it: only its two ends are known, the route is an estimate"
 6,oil system,jet-adaptors,8,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,breather drain pipe bolt ?,2 of 2,
 7,cooling,coolant-pump,1,PEB500090,STC1086,Water pump,1,,modelled,coolant pump | coolant pump rotor,2 of 2,"drawn as two parts: the body with its long arm, and the rotor (shaft, impeller, hub)"
 7,cooling,coolant-pump,2,ERR3284,,"Gasket, coolant pump",1,,modelled,coolant pump gasket,1 of 1,
 7,cooling,coolant-pump,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",5,,modelled,coolant pump bolt ?,5 of 5,
-7,cooling,coolant-pump,4,PEP102841,PEP102840,"Pipe assembly, engine coolant",1,from VIN 3A653065 (2003),"modelled, to check",bypass pipe stub 1,1 of 1,"drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's ""pipe assembly"" has the same number as the one at the thermostat housing and may be one longer pipe"
+7,cooling,coolant-pump,4,PEP102841,PEP102840,"Pipe assembly, engine coolant",1,from VIN 3A653065 (2003),"modelled, to check",bypass pipe stub 1,1 of 1,"drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's ""pipe assembly"" has the same number as the one at the thermostat housing and may be one longer pipe; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which"
 7,cooling,coolant-pump,5,ERR3736,,Water pump housing,1,,"modelled, to check",coolant pump housing,1 of 1,"shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate"
 7,cooling,coolant-pump,6,FC108247,,"Bolt, M8 x 120, flanged",3,,modelled,coolant pump long bolt ?,3 of 3,"through the pump's arm, the housing and the P gasket into the block"
 7,cooling,coolant-pump,7,ERR5259,,"Bracket, coolant hose",1,,missing,,,"hose bracket: not drawn, nothing shows where it sits"
 10,ancillaries and mounts,coolant-pump,8,TE110151,,"Stud, M10 x 75",1,,modelled,belt tensioner stud,1 of 1,
-10,ancillaries and mounts,coolant-pump,9,ERR4708,,Ancillary belt tensioner,1,,"modelled, to check",belt tensioner body | belt tensioner arm | belt tensioner pulley | belt tensioner pulley bolt,4 of 4,"drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm"
+10,ancillaries and mounts,coolant-pump,9,ERR4708,,Ancillary belt tensioner,1,,"modelled, to check",belt tensioner body | belt tensioner arm | belt tensioner pulley | belt tensioner pulley bolt,4 of 4,"drawn as four parts (fixed cup with its spring case, arm, pulley, pulley bolt); the pulley is black pressed steel with eight round holes, as the owner's photos show; sizes are estimates, the arm's angle is set so the belt is 1580 mm"
 10,ancillaries and mounts,coolant-pump,10,FN110047L,,"Nut, M10, flanged",1,,modelled,belt tensioner stud nut,1 of 1,
 7,cooling,coolant-pump,11,PET100790,,P gasket (pump bracket to block),1,,modelled,P gasket,1 of 1,
 7,cooling,coolant-pump,12,ERR5691,,"Stud, M8 x 52",1,,"modelled, to check",pump housing stud,1 of 1,drawn at the lower end of the P gasket's leg; where it really sits is an estimate
@@ -240,7 +240,7 @@
 7,cooling,thermostat-housing,2,ERR3291,,"Thermostat, 88 degrees",1,,modelled,thermostat,1 of 1,
 7,cooling,thermostat-housing,3,ERR4685,,O ring,1,,modelled,thermostat housing plug O-ring,1 of 1,
 7,cooling,thermostat-housing,4,ERR4686,,"Plug, thermostat housing",1,,modelled,thermostat housing plug,1 of 1,drawn as a hexagon plug
-7,cooling,thermostat-housing,5,ERR3622 / PEP102841,PEP102840,"Pipe assembly, engine coolant",1,ERR3622: to VIN WA138479 (1998),"modelled, to check",bypass pipe stub 2,1 of 1,as coolant-pump 4
+7,cooling,thermostat-housing,5,ERR3622 / PEP102841,PEP102840,"Pipe assembly, engine coolant",1,ERR3622: to VIN WA138479 (1998),"modelled, to check",bypass pipe stub 2,1 of 1,"as coolant-pump 4; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which"
 7,cooling,thermostat-housing,6,ERR3737 / ERR3738,,Thermostat elbow,1,ERR3737: without air conditioning; ERR3738: with air conditioning,modelled,thermostat elbow,1 of 1,the version without air conditioning
 7,cooling,thermostat-housing,7,FS108256,FS108257L,"Bolt, M8 x 25, flanged",2,,modelled,thermostat elbow bolt ?,2 of 2,
 7,cooling,thermostat-housing,8,ERR3490,,"Gasket, thermostat housing",1,,modelled,thermostat housing gasket,1 of 1,
@@ -274,8 +274,8 @@
 8,fuel,injection-pump,21,ERC9404,,Harness bracket,1,,"modelled, to check",harness bracket,1 of 1,under the outer flange nut; shape from the catalogue's drawing
 8,fuel,injection-pump,22,ERR894,,"Washer, copper",2,,modelled,pump banjo washer [34],2 of 2,
 8,fuel,injection-pump,23,ERR1125 / ERR886,,Banjo bolt of the pump's return union,1,,"modelled, to check",pump return banjo bolt,1 of 1,it holds the end of the injectors' spill return pipe; where the union sits is an estimate
-8,fuel,injectors-pipes,1,MJN100910,,"Pipe, spill return",1,from engine 16L77713B,"modelled, to check",spill return pipe,1 of 1,hose between a banjo eye on each injector and on down to the pump's return union (the drawing and a photo of an engine); its run down to the pump is an estimate
-8,fuel,injectors-pipes,2,STC1694,,"High pressure pipe, cylinder 1",1,,"modelled, to check",injector pipe 1,1 of 1,the four pipes take the shortest tidy route here; real ones are bent to equal lengths
+8,fuel,injectors-pipes,1,MJN100910,,"Pipe, spill return",1,from engine 16L77713B,"modelled, to check",spill return pipe,1 of 1,"hose between a banjo eye on each injector, in shallow arches, and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it dips under the breather cyclone's fixing and rises over the crankcase breather hose"
+8,fuel,injectors-pipes,2,STC1694,,"High pressure pipe, cylinder 1",1,,"modelled, to check",injector pipe 1,1 of 1,"the four pipes run as two pairs side by side up from the pump and part near the top, each ending in a neck over its injector; lengths agree to 5 %; real ones have more and gentler bends, and on a real engine the pump sits further forward, so the pairs run together for longer"
 8,fuel,injectors-pipes,3,STC1695,,"High pressure pipe, cylinder 2",1,,"modelled, to check",injector pipe 2,1 of 1,see cylinder 1
 8,fuel,injectors-pipes,4,STC1696,,"High pressure pipe, cylinder 3",1,,"modelled, to check",injector pipe 3,1 of 1,see cylinder 1
 8,fuel,injectors-pipes,5,STC1697,,"High pressure pipe, cylinder 4",1,,"modelled, to check",injector pipe 4,1 of 1,see cylinder 1
@@ -284,13 +284,13 @@
 8,fuel,injectors-pipes,8,STC3297,ERR1200,Banjo bolt,4,,modelled,spill banjo bolt ?,4 of 4,
 8,fuel,injectors-pipes,9,ERR1304,,"Washer, sealing",8,,modelled,spill washer ?,8 of 8,
 4,head,injectors-pipes,10,FN108046,FN108047L,"Nut, M8, flanged",4,,modelled,injector clamp nut ?,4 of 4,
-8,fuel,injectors-pipes,11,STC1738,,Pipe clip,2,,"modelled, to check",pipe clip [12],2 of 2,where the clips sit is an estimate
-8,fuel,injectors-pipes,12,STC1739,,Pipe clip,2,,"modelled, to check",pipe clip [34],2 of 2,where the clips sit is an estimate
+8,fuel,injectors-pipes,11,STC1738,,Pipe clip,2,,"modelled, to check",pipe clip [12],2 of 2,folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
+8,fuel,injectors-pipes,12,STC1739,,Pipe clip,2,,"modelled, to check",pipe clip [34],2 of 2,folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
 4,head,injectors-pipes,13,ERR3468,,Roll pin,4,,modelled,injector roll pin ?,4 of 4,under the heel of each injector clamp (the drawing); size estimated
 4,head,injectors-pipes,14,ERR4621,,"Washer, sealing, injector to cylinder head",4,,modelled,injector washer ?,4 of 4,
 8,fuel,injectors-pipes,15,DCP7384L,,Cable clip,1,,missing,,,
 8,fuel,injectors-pipes,900,ERR1304,,"Washer, sealing",8,,duplicate,,,second listing of ref 9
-9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,"modelled, to check",inlet manifold,1 of 1,"a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10"
+9,"manifolds, turbo and breather",manifolds,1,ERR3481,,Inlet manifold,1,,"modelled, to check",inlet manifold,1 of 1,"a finned sand-cast box outboard of the head, rounded at its edges, its front end narrowing in a tapered neck to the round intake spigot; on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom; drawn from seller photos of ERR3481 and photos of whole engines, sizes +/- 8"
 9,"manifolds, turbo and breather",manifolds,2,ETC5577,,Drain plug in the inlet manifold's rear end,1,,modelled,inlet manifold drain plug,1 of 1,
 9,"manifolds, turbo and breather",manifolds,3,524765,,Core plug in the inlet manifold's rear end,1,,modelled,inlet manifold core plug,1 of 1,
 9,"manifolds, turbo and breather",manifolds,4,ERR894,,Copper washer under the drain plug,1,,modelled,inlet manifold drain plug washer,1 of 1,
@@ -308,12 +308,12 @@
 9,"manifolds, turbo and breather",manifolds,16,FS105101 / FS105101L / FS105107L,,"Heat shield bolt, M5",2,,modelled,inlet heat shield bolt ?,2 of 2,
 9,"manifolds, turbo and breather",manifolds,17,ERR4000,,"Exhaust manifold, rear pipe",1,,"modelled, to check",exhaust manifold rear,1 of 1,the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
 9,"manifolds, turbo and breather",manifolds,18,ERR4001,,"Exhaust manifold, front pipe",1,,"modelled, to check",exhaust manifold front,1 of 1,"the cast pipe from port 1 into the turbine housing, with a slip joint there"
-9,"manifolds, turbo and breather",turbocharger,1,ERR4802 / ERR4802E,,"Turbocharger, Garrett T250-04",1,,"modelled, to check",turbine housing | turbo bearing housing | compressor housing | compressor wheel | compressor wheel nut | turbine wheel and shaft | turbo clamp bolt ? | turbo clamp plate ? | wastegate lever | wastegate actuator bracket | wastegate actuator bracket bolt,17 of 17,"drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe (drawn as his)"
+9,"manifolds, turbo and breather",turbocharger,1,ERR4802 / ERR4802E,,"Turbocharger, Garrett T250-04",1,,"modelled, to check",turbine housing | turbo outlet elbow | turbo outlet elbow stud ? | turbo outlet elbow nut ? | turbo bearing housing | compressor housing | compressor wheel | compressor wheel nut | turbine wheel and shaft | turbo clamp bolt ? | turbo clamp plate ? | turbo compressor clamp bolt ? | turbo compressor clamp plate ? | wastegate actuator bracket | wastegate actuator bracket bolt,37 of 37,"drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe, and its wastegate can faces outboard on a bent bracket bolted to the manifold (drawn as his, from his photo); the wastegate lever is not drawn: it does not show from outboard on his turbo"
 9,"manifolds, turbo and breather",turbocharger,2,STC3159,,Down pipe stud,3,,modelled,down pipe stud ?,3 of 3,
-9,"manifolds, turbo and breather",turbocharger,3,STC3084,,Wastegate actuator,1,,modelled,wastegate actuator | wastegate actuator rod,2 of 2,
-9,"manifolds, turbo and breather",turbocharger,4,LR008722,STC3592,Clamp,1,,"modelled, to check",wastegate rod locknut,1 of 1,drawn as a locknut on the actuator's rod
+9,"manifolds, turbo and breather",turbocharger,3,STC3084,,Wastegate actuator,1,,"modelled, to check",wastegate actuator,1 of 1,"the owner's can: it lies across the engine, closed face outboard, above the compressor (his photo); its rod is not drawn, because where it runs on his turbo is not known"
+9,"manifolds, turbo and breather",turbocharger,4,LR008722,STC3592,Wastegate rod locknut,1,,missing,,,not drawn: where the actuator's rod runs on the owner's turbo is not known
 9,"manifolds, turbo and breather",turbocharger,5,STC4614,,Down pipe nut,3,,missing,,,on the down pipe's flange: the down pipe is not in the model
-9,"manifolds, turbo and breather",turbocharger,6,STC4615,,Wastegate rod end yoke,1,,modelled,wastegate end yoke | wastegate end yoke pin,2 of 2,
+9,"manifolds, turbo and breather",turbocharger,6,STC4615,,Wastegate rod end yoke,1,,missing,,,not drawn: where the actuator's rod runs on the owner's turbo is not known
 9,"manifolds, turbo and breather",turbocharger,7,PYC101800L,,Hose clip,2,,modelled,wastegate hose clip ?,2 of 2,
 9,"manifolds, turbo and breather",turbocharger,8,STC4617,,Wastegate hose,1,,modelled,wastegate hose,1 of 1,from the compressor outlet to the actuator; on the owner's modified turbo it starts at the brass T in the outlet
 9,"manifolds, turbo and breather",turbocharger,9,ERR1125,,Banjo bolt,1,,modelled,turbo oil feed banjo bolt,1 of 1,
@@ -324,7 +324,7 @@
 9,"manifolds, turbo and breather",turbocharger,14,ERR335,,Turbo oil drain adaptor in the block,1,,modelled,turbo oil drain adaptor,1 of 1,in the middle of the two-bolt boss on the block's ledge
 9,"manifolds, turbo and breather",turbocharger,15,FS108207L,,"Bolt, M8 x 20, flanged",2,,modelled,turbo oil drain bolt ?,2 of 2,
 9,"manifolds, turbo and breather",turbocharger,16,ETC8820,,Turbo oil feed adaptor in the block,1,,"modelled, to check",turbo oil feed adaptor,1 of 1,"in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine"
-9,"manifolds, turbo and breather",turbocharger,17,ERR4698,,EGR blanking plate,1,,"modelled, to check",EGR blanking plate,1 of 1,"the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known)"
+9,"manifolds, turbo and breather",turbocharger,17,ERR4698,,EGR blanking plate,1,,"modelled, to check",EGR blanking plate,1 of 1,"the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it"
 9,"manifolds, turbo and breather",turbocharger,18,ERR4852,,"Gasket, EGR valve to pipe",1,,variant,,,EGR: blanked off on the owner's engine
 9,"manifolds, turbo and breather",turbocharger,19,SS108201,,"Screw, M8 x 20, socket head",2,,modelled,EGR blanking plate screw ?,2 of 2,
 1,block,engine-breather,1,ERR4690 / ERR4706,,Breather cover (cylinder block side cover),1,ERR4690: Discovery,modelled,breather cover,1 of 1,"on the front side opening of the cam side; shape from sellers' photos, sizes estimated"
@@ -332,15 +332,15 @@
 1,block,engine-breather,3,ERR2026,,"Gasket, cylinder block side cover",1,,modelled,breather cover gasket,1 of 1,
 1,block,engine-breather,4,ERR874,,"Baffle, oil separator, side cover",1,,"modelled, to check",breather baffle,1 of 1,a plain plate inside the opening: its real shape is not known
 1,block,engine-breather,5,79027,,"Bolt, M8 x 25",1,,"modelled, to check",breather baffle bolt,1 of 1,taken to be the bolt that holds the baffle to the cover
-9,"manifolds, turbo and breather",engine-breather,6,LLH500170,ERR3084 / ERR7340,"Hose, crankcase breather",1,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,7,CN100258L,,"Hose clip, 25 mm",2,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,8,ERR1471,,Oil separator (breather cyclone),1,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,9,FB106111L,,"Bolt, M6 x 55, flanged",1,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,10,LLH500190,ERR1351,"Hose, oil separator drain",1,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,11,CN100208L,,"Hose clip, 20 mm",2,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,12,LLH500200,ERR4926,"Hose, cyclone to air cleaner",1,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,13,CN100258L,,"Hose clip, 25 mm",2,,to do,,,
-9,"manifolds, turbo and breather",engine-breather,14,LLO100000,,O ring,1,,to do,,,
+9,"manifolds, turbo and breather",engine-breather,6,LLH500170,ERR3084 / ERR7340,Crankcase breather hose,1,,"modelled, to check",crankcase breather hose,1 of 1,"from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short"
+9,"manifolds, turbo and breather",engine-breather,7,CN100258L,,"Hose clip, 25 mm",2,,modelled,crankcase breather hose clip ?,2 of 2,
+9,"manifolds, turbo and breather",engine-breather,8,ERR1471,,Oil separator (breather cyclone),1,,"modelled, to check",breather cyclone,1 of 1,"black plastic canister beside the rocker cover on the pump side, sized and placed from the owner's reference photos (right to about 10 mm); its outlet stub is drawn about 15 mm lower than the photos show, to clear injector pipe 2; how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen"
+9,"manifolds, turbo and breather",engine-breather,9,FB106111L,,"Bolt, M6 x 55, flanged",1,,"modelled, to check",breather cyclone bolt,1 of 1,"through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen"
+9,"manifolds, turbo and breather",engine-breather,10,LLH500190,ERR1351,Drain hose from the cyclone,1,,"modelled, to check",breather drain hose,1 of 1,"down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate"
+9,"manifolds, turbo and breather",engine-breather,11,CN100208L,,"Hose clip, 20 mm",2,,modelled,breather drain hose clip ?,2 of 2,
+9,"manifolds, turbo and breather",engine-breather,12,LLH500200,ERR4926,"Hose, cyclone to air cleaner",1,,outside the plan,,,hose from the cyclone to the air cleaner: it leaves the engine
+9,"manifolds, turbo and breather",engine-breather,13,CN100258L,,"Hose clip, 25 mm",2,,outside the plan,,,that hose's two clips
+9,"manifolds, turbo and breather",engine-breather,14,LLO100000,,O ring on the cyclone's spigot,1,,modelled,breather cyclone O-ring,1 of 1,between the cyclone and its port in the rocker cover
 10,ancillaries and mounts,vacuum-pump,1,ERR3539,,Vacuum pump,1,,to do,,,
 10,ancillaries and mounts,vacuum-pump,2,FS108207L,,"Bolt, M8 x 20, flanged",5,,to do,,,
 10,ancillaries and mounts,vacuum-pump,3,ERR2027,,"Gasket, vacuum pump",1,,to do,,,
@@ -357,7 +357,7 @@
 10,ancillaries and mounts,starter-motor,10,FN110046,FN110047,"Nut, M10, flanged",1,,to do,,,
 10,ancillaries and mounts,starter-motor,11,FS110306,FS110301L,"Bolt, M10 x 30, flanged",2,,to do,,,
 10,ancillaries and mounts,starter-motor,12,FN108046,FN108047L,"Nut, M8, flanged",1,,to do,,,
-10,ancillaries and mounts,alternator,1,AMR3412E / AMR4249 / AMR4249E,AMR3412,"Alternator, Lucas A127",1,AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996),"modelled, to check",alternator stator | alternator drive end bracket | alternator slip ring end bracket | alternator fan | alternator shaft | alternator output stud | alternator pulley nut,7 of 7,drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing
+10,ancillaries and mounts,alternator,1,AMR3412E / AMR4249 / AMR4249E,AMR3412,Alternator,1,AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996),"modelled, to check",alternator stator | alternator drive end bracket | alternator slip ring end bracket | alternator fan | alternator shaft | alternator output stud | alternator pulley nut | alternator rotor and windings | alternator rear cover | alternator through bolt ?,13 of 13,"drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is the catalogue's belt drawing (in the owner's photo it hangs from an arm above it: see the notes)"
 10,ancillaries and mounts,alternator,2,FB108251,,"Bolt, M8 x 125, flanged",1,,modelled,alternator bolt,1 of 1,the long bolt through both feet into the pump housing's boss
 10,ancillaries and mounts,alternator,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",1,,missing,,,"the second fixing (M8 x 30): not drawn, where it goes is not known"
 10,ancillaries and mounts,alternator,4,FX108046,FX108047L,"Nut, M8, flanged",1,,modelled,alternator bolt nut,1 of 1,

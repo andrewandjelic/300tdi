@@ -50,7 +50,7 @@ crankshaft-bearings;3;;;crank key ?;2;;
 crankshaft-bearings;4;;;flywheel dowel;1;;
 crankshaft-bearings;5;;;main shell *;10;Main bearing shells, set of ten halves;
 crankshaft-bearings;6;;;thrust washer ?;2;;
-crankshaft-bearings;7;;;crank pulley;1;;drawn as one piece; the real one has a rubber damper ring between hub and rim
+crankshaft-bearings;7;;;crank pulley;1;;drawn as one piece with a thin front lip round a deep dish; the real one has a rubber damper ring between hub and rim, and the owner's has a second grooved section behind for air conditioning (left out)
 crankshaft-bearings;8;;check;mud flinger;1;;sellers' photos show a dished ring; drawn on the pulley hub behind the pulley, over the cover's seal boss (the catalogue draws it in front); sizes estimated
 crankshaft-bearings;9;5;;crankshaft gear;1;Crankshaft timing gear;
 crankshaft-bearings;10;5;;crank gear O-ring;1;O ring behind the crankshaft timing gear;
@@ -150,8 +150,8 @@ cylinder-head;19;10;;;;;
 cylinder-head;20;10;;;;;
 cylinder-head;21;10;;;;;
 cylinder-head;22;10;;;;;
-cylinder-head;23;10;;;;;
-cylinder-head;24;10;;;;;
+cylinder-head;23;;check;front lifting bracket;1;Front lifting bracket;a bent zinc plate with the lifting eye on the head's front face, shaped from the owner's reference photo of a crated engine; where its two bolts sit is an estimate
+cylinder-head;24;;;front lifting bracket bolt ?;2;;
 cylinder-head;25;7;;;;;the coolant pipe adaptor: not drawn, nothing shows where on the head it goes
 cylinder-head;26;;;injector clamp stud ?;4;;
 cylinder-head;27;10;;;;;
@@ -255,7 +255,7 @@ jet-adaptors;3;;;piston cooling jet bolt ?;4;Banjo bolt of a piston cooling jet 
 jet-adaptors;4;1;;coolant drain plug;1;Coolant drain plug in the block;
 jet-adaptors;5;1;;coolant drain plug washer;1;;
 jet-adaptors;6;;;breather drain pipe gasket;1;;
-jet-adaptors;7;;;breather drain pipe;1;Breather drain pipe on the outside of the block;on the two-bolt oval port of the cam side; its shape is from the catalogue's drawing
+jet-adaptors;7;;;breather drain pipe;1;Breather drain pipe on the outside of the block;on the two-bolt oval port of the cam side, under the lift pump; it slants back under the pump and stands up behind the pump's flange, where the cyclone's drain hose reaches it: only its two ends are known, the route is an estimate
 jet-adaptors;8;;;breather drain pipe bolt ?;2;;
 
 # ---- later sections -----------------------------------------------------------------------------
@@ -264,7 +264,7 @@ injection-pump;9;;duplicate;;;;second listing of ref 4
 thermostat-housing;900;;duplicate;;;;second listing of ref 1
 
 # ---- 9 manifolds and turbo ----------------------------------------------------------------------
-manifolds;1;;check;inlet manifold;1;Inlet manifold;a finned box outboard of the head on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom, intake spigot at the front; v2 redrawn from seller photos of ERR3481 and engine photos, sizes +/- 10
+manifolds;1;;check;inlet manifold;1;Inlet manifold;a finned sand-cast box outboard of the head, rounded at its edges, its front end narrowing in a tapered neck to the round intake spigot; on two legs of two runners each, twin-port flanges with a bolt hole at the top and an open slot at the bottom; drawn from seller photos of ERR3481 and photos of whole engines, sizes +/- 8
 manifolds;2;;;inlet manifold drain plug;1;Drain plug in the inlet manifold's rear end;
 manifolds;3;;;inlet manifold core plug;1;Core plug in the inlet manifold's rear end;
 manifolds;4;;;inlet manifold drain plug washer;1;Copper washer under the drain plug;
@@ -282,12 +282,12 @@ manifolds;15;;check;inlet manifold heat shield;1;Heat shield;the catalogue calls
 manifolds;16;;;inlet heat shield bolt ?;2;Heat shield bolt, M5;
 manifolds;17;;check;exhaust manifold rear;1;Exhaust manifold, rear pipe;the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
 manifolds;18;;check;exhaust manifold front;1;Exhaust manifold, front pipe;the cast pipe from port 1 into the turbine housing, with a slip joint there
-turbocharger;1;;check;turbine housing|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|wastegate lever|wastegate actuator bracket|wastegate actuator bracket bolt;17;Turbocharger, Garrett T250-04;drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe (drawn as his)
+turbocharger;1;;check;turbine housing|turbo outlet elbow|turbo outlet elbow stud ?|turbo outlet elbow nut ?|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|turbo compressor clamp bolt ?|turbo compressor clamp plate ?|wastegate actuator bracket|wastegate actuator bracket bolt;37;Turbocharger, Garrett T250-04;drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; how far below the manifold it hangs and every size are estimates; the owner's is a modified turbo: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe, and its wastegate can faces outboard on a bent bracket bolted to the manifold (drawn as his, from his photo); the wastegate lever is not drawn: it does not show from outboard on his turbo
 turbocharger;2;;;down pipe stud ?;3;Down pipe stud;
-turbocharger;3;;;wastegate actuator|wastegate actuator rod;2;Wastegate actuator;
-turbocharger;4;;check;wastegate rod locknut;1;;drawn as a locknut on the actuator's rod
+turbocharger;3;;check;wastegate actuator;1;Wastegate actuator;the owner's can: it lies across the engine, closed face outboard, above the compressor (his photo); its rod is not drawn, because where it runs on his turbo is not known
+turbocharger;4;;;;1;Wastegate rod locknut;not drawn: where the actuator's rod runs on the owner's turbo is not known
 turbocharger;5;;;;3;Down pipe nut;on the down pipe's flange: the down pipe is not in the model
-turbocharger;6;;;wastegate end yoke|wastegate end yoke pin;2;Wastegate rod end yoke;
+turbocharger;6;;;;2;Wastegate rod end yoke;not drawn: where the actuator's rod runs on the owner's turbo is not known
 turbocharger;7;;;wastegate hose clip ?;2;;
 turbocharger;8;;;wastegate hose;1;Wastegate hose;from the compressor outlet to the actuator; on the owner's modified turbo it starts at the brass T in the outlet
 turbocharger;9;;;turbo oil feed banjo bolt;1;;
@@ -298,20 +298,29 @@ turbocharger;13;;;turbo oil drain gasket;1;;
 turbocharger;14;;;turbo oil drain adaptor;1;Turbo oil drain adaptor in the block;in the middle of the two-bolt boss on the block's ledge
 turbocharger;15;;;turbo oil drain bolt ?;2;;
 turbocharger;16;;check;turbo oil feed adaptor;1;Turbo oil feed adaptor in the block;in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine
-turbocharger;17;;check;EGR blanking plate;1;EGR blanking plate;the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known)
+turbocharger;17;;check;EGR blanking plate;1;EGR blanking plate;the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it
 turbocharger;18;;variant;;;;EGR: blanked off on the owner's engine
 turbocharger;19;;;EGR blanking plate screw ?;2;;
+engine-breather;6;;check;crankcase breather hose;1;Crankcase breather hose;from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short
+engine-breather;7;;;crankcase breather hose clip ?;2;;
+engine-breather;8;;check;breather cyclone;1;Oil separator (breather cyclone);black plastic canister beside the rocker cover on the pump side, sized and placed from the owner's reference photos (right to about 10 mm); its outlet stub is drawn about 15 mm lower than the photos show, to clear injector pipe 2; how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen
+engine-breather;9;;check;breather cyclone bolt;1;;through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen
+engine-breather;10;;check;breather drain hose;1;Drain hose from the cyclone;down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate
+engine-breather;11;;;breather drain hose clip ?;2;;
+engine-breather;12;;outside;;;;hose from the cyclone to the air cleaner: it leaves the engine
+engine-breather;13;;outside;;;;that hose's two clips
+engine-breather;14;;;breather cyclone O-ring;1;O ring on the cyclone's spigot;between the cyclone and its port in the rocker cover
 
 # ---- 7 cooling ----------------------------------------------------------------------------------
 coolant-pump;1;;;coolant pump|coolant pump rotor;2;Water pump;drawn as two parts: the body with its long arm, and the rotor (shaft, impeller, hub)
 coolant-pump;2;;;coolant pump gasket;1;;
 coolant-pump;3;;;coolant pump bolt ?;5;;
-coolant-pump;4;;check;bypass pipe stub 1;1;;drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe
+coolant-pump;4;;check;bypass pipe stub 1;1;;drawn as a short stub in the top of the pump housing for the bypass hose; the catalogue's "pipe assembly" has the same number as the one at the thermostat housing and may be one longer pipe; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which
 coolant-pump;5;;check;coolant pump housing;1;Water pump housing;shape from sellers' photos; where the pump, the tensioner pad and the steering pump's frame sit is from one square-on photo, and agrees with the catalogue's belt drawing ST3468 measured to scale (the belt comes out 1580 mm); everything along the engine is an estimate
 coolant-pump;6;;;coolant pump long bolt ?;3;;through the pump's arm, the housing and the P gasket into the block
 coolant-pump;7;;;;;;hose bracket: not drawn, nothing shows where it sits
 coolant-pump;8;10;;belt tensioner stud;1;;
-coolant-pump;9;10;check;belt tensioner body|belt tensioner arm|belt tensioner pulley|belt tensioner pulley bolt;4;Ancillary belt tensioner;drawn as four parts (body with its spring, arm, smooth pulley, pulley bolt); sizes are estimates, the arm's angle is set so the belt is 1580 mm
+coolant-pump;9;10;check;belt tensioner body|belt tensioner arm|belt tensioner pulley|belt tensioner pulley bolt;4;Ancillary belt tensioner;drawn as four parts (fixed cup with its spring case, arm, pulley, pulley bolt); the pulley is black pressed steel with eight round holes, as the owner's photos show; sizes are estimates, the arm's angle is set so the belt is 1580 mm
 coolant-pump;10;10;;belt tensioner stud nut;1;;
 coolant-pump;11;;;P gasket;1;;
 coolant-pump;12;;check;pump housing stud;1;;drawn at the lower end of the P gasket's leg; where it really sits is an estimate
@@ -332,7 +341,7 @@ thermostat-housing;1;;check;thermostat housing;1;;the version without air condit
 thermostat-housing;2;;;thermostat;1;;
 thermostat-housing;3;;;thermostat housing plug O-ring;1;;
 thermostat-housing;4;;;thermostat housing plug;1;;drawn as a hexagon plug
-thermostat-housing;5;;check;bypass pipe stub 2;1;;as coolant-pump 4
+thermostat-housing;5;;check;bypass pipe stub 2;1;;as coolant-pump 4; or it may be the zinc heater rail along the inlet manifold's inboard side, which section 7 v3 draws as its own part ('heater rail') and no line claims yet: the catalogue drawing does not settle which
 thermostat-housing;6;;;thermostat elbow;1;;the version without air conditioning
 thermostat-housing;7;;;thermostat elbow bolt ?;2;;
 thermostat-housing;8;;;thermostat housing gasket;1;;
@@ -362,18 +371,18 @@ injection-pump;20;;;pump banjo washer [12];2;;
 injection-pump;21;;check;harness bracket;1;;under the outer flange nut; shape from the catalogue's drawing
 injection-pump;22;;;pump banjo washer [34];2;;
 injection-pump;23;;check;pump return banjo bolt;1;Banjo bolt of the pump's return union;it holds the end of the injectors' spill return pipe; where the union sits is an estimate
-injectors-pipes;1;;check;spill return pipe;1;;hose between a banjo eye on each injector and on down to the pump's return union (the drawing and a photo of an engine); its run down to the pump is an estimate
-injectors-pipes;2;;check;injector pipe 1;1;;the four pipes take the shortest tidy route here; real ones are bent to equal lengths
+injectors-pipes;1;;check;spill return pipe;1;;hose between a banjo eye on each injector, in shallow arches, and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it dips under the breather cyclone's fixing and rises over the crankcase breather hose
+injectors-pipes;2;;check;injector pipe 1;1;;the four pipes run as two pairs side by side up from the pump and part near the top, each ending in a neck over its injector; lengths agree to 5 %; real ones have more and gentler bends, and on a real engine the pump sits further forward, so the pairs run together for longer
 injectors-pipes;3;;check;injector pipe 2;1;;see cylinder 1
 injectors-pipes;4;;check;injector pipe 3;1;;see cylinder 1
 injectors-pipes;5;;check;injector pipe 4;1;;see cylinder 1
 injectors-pipes;8;;;spill banjo bolt ?;4;;
 injectors-pipes;9;;;spill washer ?;8;;
-injectors-pipes;11;;check;pipe clip [12];2;;where the clips sit is an estimate
-injectors-pipes;12;;check;pipe clip [34];2;;where the clips sit is an estimate
+injectors-pipes;11;;check;pipe clip [12];2;;folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
+injectors-pipes;12;;check;pipe clip [34];2;;folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
 
 # ---- 10 ancillaries and mounts (alternator, power steering pump, belt and tensioner so far) ---------------------
-alternator;1;;check;alternator stator|alternator drive end bracket|alternator slip ring end bracket|alternator fan|alternator shaft|alternator output stud|alternator pulley nut;7;Alternator, Lucas A127;drawn as its outside parts; sizes from sellers' photos and the A127's published sizes are estimates; where it sits is the catalogue's belt drawing
+alternator;1;;check;alternator stator|alternator drive end bracket|alternator slip ring end bracket|alternator fan|alternator shaft|alternator output stud|alternator pulley nut|alternator rotor and windings|alternator rear cover|alternator through bolt ?;13;Alternator;drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is the catalogue's belt drawing (in the owner's photo it hangs from an arm above it: see the notes)
 alternator;2;;;alternator bolt;1;;the long bolt through both feet into the pump housing's boss
 alternator;3;;;;;;the second fixing (M8 x 30): not drawn, where it goes is not known
 alternator;4;;;alternator bolt nut;1;;

@@ -1,0 +1,22 @@
+{
+ "lines": {
+  "rocker-cover;1": "The rocker cover closes the top of the cylinder head over the rocker gear, keeping the oil in and dirt out. It is a sand-cast aluminium lid with nine ribs along its flat top, a round land under each of its three fixings, and \"TDi\" cast into a plain panel in the rear half. On the pump side it is cut back in a rounded bay at each injector. It carries the oil filler at the front. On the pump side it has two breather connections: a pipe between the first two injectors for the hose from the block's side cover, and a round port between the middle two that the cyclone breather plugs into, with a threaded boss beside it for the cyclone's bolt.",
+  "rocker-cover;3": "The big yellow cap on the rocker cover's oil filler, where engine oil is topped up. Its eight-lobed rim gives a grip for an oily hand, and an oil can is moulded into its top.",
+  "rocker-cover;4": "Three screws that hold the rocker cover down onto the head. Each sits over a rocker shaft pedestal: at the front, in the middle and at the rear.",
+  "rocker-cover;5": "Wide dished sealing washers under the three rocker cover screws, so oil cannot seep out round them.",
+  "cylinder-head;23": "The front lifting bracket: a zinc-plated steel plate bolted to the front of the cylinder head beside the thermostat housing. It bends back over the corner of the head and ends in a round eye for a lifting hook. With the rear bracket it is what the engine hangs from when it is lifted in or out.",
+  "cylinder-head;24": "Two flanged M8 bolts that hold the front lifting bracket to the cylinder head."
+ },
+ "notes": {
+  "rocker-cover;1": "Recast in section 4 v7 from two photos: a rebuilt engine in its crate seen from above, and a cover in a Defender. The count and spacing of the ribs, the lands, the lettering and the line of the manifold-side edge are read off those photos; sizes are good to a few millimetres. The lettering is built from plain blocks: the T's bar runs on over the D, as on the casting. In the photos the cover's top reaches about 10 mm further forward of its front fixing than it is drawn here; the head's length was not changed to suit. The breather pipe points outward and slightly down so that its hose passes under the injectors' leak-off line; no photo shows the pipe itself, only the hose leaving the cover sideways. The cyclone port and its bolt boss are placed to suit the cyclone as drawn in section 9, not measured from a casting.",
+  "rocker-cover;3": "Its size (85 mm across, 20 mm tall) is read off the same two photos. The oil can on top is a simple outline, and the fine grooves round the foot of the real cap are left off.",
+  "rocker-cover;4": "Drawn as M8 hexagon screws, the size the hexagon has in the photos. The catalogue does not give the thread.",
+  "cylinder-head;1": "The cast part number HRC2666 and the Land Rover oval stand on the shelf beside the head bolts, where photos show them. The oval is drawn smaller than the real one, and the shelf also carries other small cast marks that are not drawn. Each head bolt on the shelf sits in a round machined spot face, drawn 1 mm deep; the depth is an estimate.",
+  "cylinder-head;23": "Its place and shape are read off one photo from above, which shows the eye over the front manifold-side corner of the head. Where its two bolts sit on the head's front face is an estimate.",
+  "cylinder-head;24": "Their place on the head's front face is an estimate."
+ },
+ "parts": {
+  "front lifting bracket": "A zinc-plated steel plate with a round eye for a lifting hook. It bolts to the front of the cylinder head beside the thermostat housing and bends back over the corner of the head.",
+  "front lifting bracket bolt": "One of the two flanged M8 bolts that hold the front lifting bracket to the cylinder head."
+ }
+}

@@ -1,9 +1,9 @@
 {
  "sections": {
-  "9": "The manifolds carry air in and exhaust out, and the turbocharger between them uses the exhaust to push more air in. The exhaust manifold is three pieces: two cast pipes from the end cylinders push into the turbo's turbine housing, which is cast as the middle of the manifold and bolts straight onto the two middle exhaust ports. The exhaust spins the turbine wheel and leaves through the elbow to the down pipe; on the same shaft, the compressor wheel at the back draws air from the air filter and blows it through the intercooler into the inlet manifold above: a finned aluminium box that stands outboard of the head on two legs of two runners each. A wastegate lets some exhaust bypass the turbine when boost is high, and a thin pipe takes the boost pressure to the injection pump, which adds fuel to match. The owner's turbo is a modified one: its compressor outlet points out of the side, and a brass T screwed into it feeds both the wastegate and the boost pipe. The turbo's bearings get oil through a braided pipe from the block and drain back into it. On this engine the EGR is blanked off, and an exhaust temperature probe sits in the blanking plate. The crankcase breather (cyclone and hoses) is still to come."
+  "9": "The manifolds carry air in and exhaust out, and the turbocharger between them uses the exhaust to push more air in. The exhaust manifold is three pieces: two cast pipes from the end cylinders push into the turbo's turbine housing, which is cast as the middle of the manifold and bolts straight onto the two middle exhaust ports. The exhaust spins the turbine wheel and leaves through the elbow to the down pipe; on the same shaft, the compressor wheel at the back draws air from the air filter and blows it through the intercooler into the inlet manifold above: a finned aluminium casting that stands outboard of the head on two legs of two runners each, its front end narrowing to the round spigot for the intercooler hose. A wastegate lets some exhaust bypass the turbine when boost is high, and a thin pipe takes the boost pressure to the injection pump, which adds fuel to match. The owner's turbo is a modified one: its compressor outlet points out of the side, a brass T screwed into it feeds both the wastegate and the boost pipe, and its wastegate can sits above the compressor with its closed face outboard. The turbo's bearings get oil through a braided pipe from the block and drain back into it. On this engine the EGR is blanked off, and an exhaust temperature probe sits in the blanking plate. The crankcase breather belongs here too: gases that leak past the pistons rise through a hose from the block's side cover into the rocker cover, and leave through the cyclone, a black plastic canister beside the rocker cover. It spins the oil mist out of them; the oil drains back to the sump through a hose, and the cleaned gases go to the air intake to be burnt."
  },
  "lines": {
-  "manifolds;1": "The inlet manifold: a cast aluminium box that stands outboard of the head, above the exhaust, with fins along its top and the Land Rover badge cast in the middle. Two legs, each two runners joined by a web, carry the air down to the head's two pairs of inlet ports. Air from the intercooler comes in through the round spigot at its front end.",
+  "manifolds;1": "The inlet manifold: a sand-cast aluminium box that stands outboard of the head, above the exhaust, with fins along its top and the Land Rover badge cast in the middle. Two legs, each two runners joined by a web, carry the air down to the head's two pairs of inlet ports. Air from the intercooler comes in at the front, where the box narrows in a tapered neck to a round hose spigot.",
   "manifolds;2": "A drain plug at the bottom of the inlet manifold's rear end, for oil mist and water that collect in the box.",
   "manifolds;3": "A core plug that closes the hole left in the inlet manifold's rear end by the casting core.",
   "manifolds;4": "The copper washer that seals the inlet manifold's drain plug.",
@@ -39,24 +39,41 @@
   "turbocharger;16": "The adaptor in the block that the turbo's oil feed pipe screws onto.",
   "turbocharger;17": "A plate that closes the EGR port on the exhaust manifold, for engines without exhaust gas recirculation.",
   "turbocharger;18": "The gasket between the EGR valve and its pipe, on engines that have EGR.",
-  "turbocharger;19": "The two socket screws that hold the EGR blanking plate."
+  "turbocharger;19": "The two socket screws that hold the EGR blanking plate.",
+  "engine-breather;6": "The crankcase breather hose joins the block's side cover to the rocker cover. Gases that blow past the piston rings leave the crankcase through the side cover's baffle and rise through this hose into the rocker cover, on their way to the cyclone.",
+  "engine-breather;7": "The two clips that hold the crankcase breather hose on its pipes, one on the block's side cover and one on the rocker cover.",
+  "engine-breather;8": "The breather cyclone, or oil separator: a black plastic canister beside the rocker cover. Crankcase gases enter it from the rocker cover and are made to spin; the oil mist is thrown against the wall and runs down to the drain at the bottom, and the cleaned gases leave through the stub on its side to the air intake, where the engine burns them.",
+  "engine-breather;9": "The one bolt that holds the cyclone to the rocker cover.",
+  "engine-breather;10": "The cyclone's drain hose: the oil the cyclone separates runs down it to a pipe on the side of the block and back into the sump.",
+  "engine-breather;11": "The two clips on the cyclone's drain hose.",
+  "engine-breather;12": "The hose from the cyclone's outlet stub to the air intake, between the air cleaner and the turbo. It leaves the engine, so the model does not draw it.",
+  "engine-breather;13": "The two clips on the hose from the cyclone to the air intake.",
+  "engine-breather;14": "The O ring that seals the cyclone's inlet spigot in its port in the rocker cover."
  },
  "notes": {
-  "manifolds;1": "Redrawn in section 9 v2 from seller photos of the part (ERR3481, cast number HRC2636) and photos of engines; its sizes are read off the photos, give or take 10 mm. Drawn solid, with no passages inside beyond the ports and the spigot. The plain oval on top stands for the cast badge. Each leg's flange has a hole at the top for the long bolt and an open slot at the bottom, so the manifold drops onto the stud. The round pad under the front end is where an EGR valve fits; on this engine it stays blank.",
+  "manifolds;1": "Recast in section 9 v6 from seller photos of the part (ERR3481, cast number HRC2636) and photos of whole engines from above and from the front; its sizes are read off the photos, give or take 8 mm. It is hollow: the box's chamber, the neck and the spigot are open to the four runners. The plain oval on top stands for the cast badge. Each leg's flange has a hole at the top for the long bolt and an open slot at the bottom, so the manifold drops onto the stud. The round pad under the front end is where an EGR valve fits; on this engine it stays blank.",
   "manifolds;9": "On the owner's modified turbo the pipe starts at a brass T screwed into the compressor outlet, joined to it by a short hose (a stock engine has a banjo on the compressor housing). From there it runs back, across behind the cylinder head and forward along the pump side, and ends in a short hose on the compensator's connection, which points backwards. The route is an estimate: no photo shows all of it.",
   "manifolds;15": "The catalogue calls it the exhaust manifold's heat shield, but the manual takes it off the rear of the inlet manifold, so that is where it is drawn.",
   "manifolds;17": "Which of the catalogue's LH and RH pipes is the rear one is read off its drawing.",
-  "turbocharger;1": "Drawn as its parts: turbine housing (with the outlet elbow, the down pipe flange and the EGR flange), bearing housing clamped to it by four bolts and plates, compressor housing, compressor wheel and nut, turbine wheel and shaft, the wastegate lever and the actuator's bracket. How far below the manifold it hangs and all sizes are estimates. The owner's turbo is a modified one, drawn as his: its compressor outlet comes out of the bottom of the housing and points out to the side instead of down, and a brass T screwed into the back of the outlet feeds the wastegate hose and the boost pipe.",
+  "turbocharger;1": "Drawn as its parts: turbine housing (with the EGR flange), the outlet elbow bolted to it by four studs, bearing housing clamped to the turbine housing by four bolts and plates, compressor housing held to the back plate by six small bolts and plates, compressor wheel and nut, turbine wheel and shaft, and the actuator's bracket. How far below the manifold it hangs and all sizes are estimates. The owner's turbo is a modified one, drawn as his from his photo of it going on: its compressor outlet comes out of the bottom of the housing and points out to the side instead of down, a brass T screwed into the back of the outlet feeds the wastegate hose and the boost pipe, and the wastegate can faces outboard above the compressor. The wastegate's lever is not drawn: it does not show from outboard on his turbo.",
   "turbocharger;5": "Not drawn: they sit on the down pipe, which is not in the model.",
   "turbocharger;11": "Its route round the turbo is an estimate.",
   "turbocharger;16": "It goes into the hex-plugged hole low on the block's skirt, which earlier versions of the block drew with a plug. That this is the feed's hole is a reading of the catalogue and photos, not seen on an engine.",
-  "turbocharger;17": "The owner's engine has its EGR blanked off with this plate, with his exhaust temperature probe fitted in it.",
-  "turbocharger;3": "Drawn above the compressor, as the owner's photo of his turbo shows; the angle of its rod and its bracket are estimates.",
+  "turbocharger;17": "The owner's engine has its EGR blanked off with this plate, with his exhaust temperature probe fitted in it. The flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it.",
+  "turbocharger;3": "Drawn as the owner's photo of his turbo shows it: the can lies across the engine with its closed face outboard, in front of the rear exhaust pipe and just above the compressor, on a bent zinc bracket bolted to the exhaust manifold; its hose drops from a nipple under the can to the brass T. Its rod is not drawn: where it runs on his turbo is not known.",
   "manifolds;11": "Not on the owner's engine: his modified turbo has a T in the compressor outlet instead of the banjo, so this bolt is not drawn.",
-  "manifolds;12": "Not on the owner's engine (a T instead of the banjo), so not drawn."
+  "manifolds;12": "Not on the owner's engine (a T instead of the banjo), so not drawn.",
+  "turbocharger;4": "Not drawn: where the actuator's rod runs on the owner's turbo is not known.",
+  "turbocharger;6": "Not drawn: where the actuator's rod runs on the owner's turbo is not known.",
+  "engine-breather;8": "Sized and placed from the owner's reference photos of whole engines: a canister about 74 mm across and 110 tall with a snap-on cap, standing between injector pipes 2 and 3, right to about 10 mm. The outlet stub is drawn about 15 mm lower than the photos show, because in the model injector pipe 2 climbs past the canister's front there. How it is fixed is reasoned, not seen: the catalogue gives it one bolt and one O ring, so the inlet spigot and the bolt are drawn side by side, both square to the rocker cover's wall.",
+  "engine-breather;9": "Drawn through a sleeve moulded on the canister into a tapped boss on the rocker cover. Reasoned from the catalogue, not seen in a photo.",
+  "engine-breather;6": "Its two ends are known: the pipe on the block's side cover and, from a photo of an engine from above, the rocker cover's wall between cylinders 1 and 2. The route between them is an estimate. It sits only 6 mm onto the block's pipe, which the model draws too short.",
+  "engine-breather;10": "Drawn down from the canister, back round the rear of the lift pump's flange, and onto the breather drain pipe on the block. The route is an estimate.",
+  "engine-breather;12": "Not drawn: it leaves the engine for the air intake hose.",
+  "engine-breather;13": "Not drawn: they belong to the hose to the air intake."
  },
  "parts": {
-  "turbine housing": "The turbo's hot side, cast as the middle of the exhaust manifold: it bolts to the two middle exhaust ports, takes the two end pipes, and wraps the exhaust round the turbine wheel in a snail-shaped scroll before it leaves through the elbow to the down pipe.",
+  "turbine housing": "The turbo's hot side, cast as the middle of the exhaust manifold: it bolts to the two middle exhaust ports, takes the two end pipes, and wraps the exhaust round the turbine wheel in a snail-shaped scroll before it leaves through the outlet elbow.",
   "turbo bearing housing": "The middle of the turbo, between the two wheels. It holds the shaft's bearings, which run on the oil fed in at the top and drained from the bottom.",
   "compressor housing": "The turbo's cold side: air comes in at the back, the compressor wheel flings it outward into the scroll, and it leaves under pressure through the outlet pointing down to the intercooler pipe.",
   "compressor wheel": "The aluminium wheel that compresses the intake air, spun by the turbine on the other end of the shaft.",
@@ -64,11 +81,8 @@
   "turbine wheel and shaft": "The turbine wheel, spun by the exhaust, and the shaft it is welded to, which turns the compressor wheel at the other end.",
   "turbo clamp bolt": "One of four bolts that clamp the bearing housing to the turbine housing.",
   "turbo clamp plate": "One of four plates that hold the bearing housing's flange against the turbine housing.",
-  "wastegate lever": "The lever on the wastegate's shaft. The actuator's rod pulls it to open the wastegate flap inside the turbine housing.",
-  "wastegate actuator bracket": "The bracket that holds the wastegate actuator above the compressor. It bolts to a boss on the bearing housing.",
-  "wastegate actuator bracket bolt": "The bolt that holds the wastegate actuator's bracket on the turbo.",
-  "wastegate actuator rod": "The rod from the actuator's diaphragm to the wastegate lever.",
-  "wastegate end yoke pin": "The pin through the end yoke and the wastegate lever.",
+  "wastegate actuator bracket": "The bent zinc bracket that holds the owner's wastegate actuator. One bolt fixes it to the exhaust manifold; the slot under the bolt is for adjusting it.",
+  "wastegate actuator bracket bolt": "The bolt that holds the wastegate actuator's bracket on the exhaust manifold.",
   "boost pipe hose": "The short rubber hose between the boost pipe and the injection pump's boost connection.",
   "turbo oil feed union nut": "The nut that holds the oil feed pipe on its adaptor in the block.",
   "turbo oil drain union nut": "The nut that holds the oil drain pipe on its adaptor in the block.",
@@ -76,6 +90,11 @@
   "inlet manifold washer": "The washer under each lower inlet manifold nut (drawn in place of the nut's flange).",
   "exhaust temperature probe": "The owner's exhaust gas temperature probe, screwed into the EGR blanking plate so it reads the exhaust just before the turbine; it feeds his EGT gauge. Drawn as a generic probe: the make of his is not known.",
   "boost T": "A brass T screwed into the back of the compressor outlet on the owner's modified turbo. Its branch takes boost pressure up the hose to the wastegate actuator; its other end feeds the boost pipe to the injection pump.",
-  "boost pipe T hose": "The short hose that joins the boost pipe to the brass T on the compressor outlet."
+  "boost pipe T hose": "The short hose that joins the boost pipe to the brass T on the compressor outlet.",
+  "turbo outlet elbow": "The cast elbow bolted to the turbine's outlet. It turns the exhaust down to the three-stud flange the down pipe bolts to.",
+  "turbo outlet elbow stud": "One of four studs in the turbine housing that hold the outlet elbow.",
+  "turbo outlet elbow nut": "One of four nuts that hold the outlet elbow on its studs.",
+  "turbo compressor clamp bolt": "One of six small bolts that clamp the compressor housing to the turbo's back plate.",
+  "turbo compressor clamp plate": "A small plate under each compressor clamp bolt. It bears on the edge of the back plate."
  }
 }
