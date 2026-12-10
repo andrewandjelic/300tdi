@@ -13,7 +13,7 @@
   "manifolds;8": "The flanged nuts on the inlet manifold's two lower studs.",
   "manifolds;9": "A thin steel pipe that takes boost pressure from the inlet manifold to the boost compensator on top of the injection pump, so the pump gives more fuel as the boost rises.",
   "manifolds;10": "The clip on the short hose that joins the boost pipe to the injection pump's boost connection.",
-  "manifolds;11": "The hollow bolt that holds the boost pipe's banjo to the top of the inlet manifold.",
+  "manifolds;11": "The hollow bolt that holds the boost pipe's banjo to the underside of the inlet manifold.",
   "manifolds;12": "The two sealing washers either side of the boost pipe's banjo.",
   "manifolds;13": "The studs that hold the exhaust manifold; listed again here, drawn with the head.",
   "manifolds;14": "The seven nuts that hold the exhaust manifold and turbo on the head's studs.",
@@ -43,7 +43,7 @@
  },
  "notes": {
   "manifolds;1": "Redrawn in section 9 v2 from seller photos of the part (ERR3481, cast number HRC2636) and photos of engines; its sizes are read off the photos, give or take 10 mm. Drawn solid, with no passages inside beyond the ports and the spigot. The plain oval on top stands for the cast badge. Each leg's flange has a hole at the top for the long bolt and an open slot at the bottom, so the manifold drops onto the stud. The round pad under the front end is where an EGR valve fits; on this engine it stays blank.",
-  "manifolds;9": "The route over the rocker cover and down past the injector pipes is an estimate; it ends in a short hose on the compensator's connection.",
+  "manifolds;9": "Its banjo is under the inlet manifold, just above the turbo: the catalogue drawing shows the banjo bolt pointing up, and seller photos of the manifold's underside show the tapped bosses. From there it runs back under the manifold, across behind the cylinder head and forward along the pump side, and ends in a short hose on the compensator's connection, which points backwards. The route is an estimate: no photo shows all of it.",
   "manifolds;15": "The catalogue calls it the exhaust manifold's heat shield, but the manual takes it off the rear of the inlet manifold, so that is where it is drawn.",
   "manifolds;17": "Which of the catalogue's LH and RH pipes is the rear one is read off its drawing.",
   "turbocharger;1": "Drawn as its parts: turbine housing (with the outlet elbow, the down pipe flange and the EGR flange), bearing housing clamped to it by four bolts and plates, compressor housing, compressor wheel and nut, turbine wheel and shaft, the wastegate lever and the actuator's bracket. How far below the manifold it hangs and all sizes are estimates.",
