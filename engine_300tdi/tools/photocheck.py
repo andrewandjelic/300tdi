@@ -13,7 +13,7 @@ and saving a photo's camera rewrites only the file that photo is in):
       "file": "turbo going on.webp",                 the photo, beside the registry
       "shows": "what it is a photo of, whose engine, what is missing or different from the model",
       "lens_mm": null,                               35 mm equivalent focal length if known; else the photo's own data, else 26
-      "hide": ["inlet manifold"],                    parts of the model that are not in the photo (name prefixes)
+      "hide": ["inlet manifold"],                    parts of the model that are not in the photo (name prefixes; "=fan" = that name only)
       "differs": ["compressor housing"],             parts the photo shows as a different unit: drawn, but not judged
       "cover": true,                                 the engine wears the plastic engine top cover: draw it (otherwise left out)
       "points": [                                    points whose position the model already knows, picked in the photo
@@ -265,6 +265,12 @@ def newest_folders(pinned):
     return out
 
 
+def hidden(stem, hide):
+    """A part is left out if its name starts with one of `hide`, or equals one written with a leading '=' ('=fan')."""
+    pre = tuple(h for h in hide if not h.startswith("="))
+    return bool(pre and stem.startswith(pre)) or ("=" + stem) in hide
+
+
 def colours(folder):
     cols = {}
     for fs in folder.glob("*.fsass"):
@@ -365,7 +371,7 @@ def cmd_overlay(args):
     parts, cols = [], {}
     for fo in folders:
         cols.update(colours(fo))
-        parts += [p for p in sorted(fo.glob("*.stl")) if not (hide and p.stem.startswith(hide))]
+        parts += [p for p in sorted(fo.glob("*.stl")) if not hidden(p.stem, hide)]
     print("model: " + ", ".join(str(f.relative_to(ENGINE)).replace("\\", "/") for f in folders) + f" ({len(parts)} parts)")
     ids, depth, shaded = render(cam, parts, cols)
     lab = cv2.cvtColor(photo, cv2.COLOR_RGB2LAB).astype(np.float32)

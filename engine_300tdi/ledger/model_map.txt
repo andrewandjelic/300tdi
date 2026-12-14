@@ -29,7 +29,7 @@ cylinder-block;6;;;main cap bolt [1-6]|main cap bolt 9|main cap bolt 10;8;Main c
 cylinder-block;7;;;main cap bolt [78];2;Main cap bolt with a tapped head;the two bolts of main cap 4: the bracket of the oil pick-up pipe bolts into their heads (the manual; which cap is from a photo)
 cylinder-block;8;6;;;;;an oil jet for the camshaft, somewhere in the block: where is not known
 cylinder-block;9;;;front gallery plug 1;2;;the drawing shows both at the front end; the one seen in photos is drawn
-cylinder-block;10;10;;;;;on the rear face (the drawing): they locate the flywheel housing and come with it
+cylinder-block;10;10;check;flywheel housing dowel ?;2;;on the rear face (the drawing): they locate the flywheel housing and come with it; drawn round two of the six bolts from behind (ancillaries v4, block v14's counterbores): which two is a choice
 cylinder-block;11;;check;;2;;the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now
 cylinder-block;12;;;;;;a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as "jacket plug"
 cylinder-block;13;;check;head dowel ?;2;;which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
@@ -66,14 +66,14 @@ piston-connecting-rod-bearings;7;;;big-end bolt ? cyl ?;8;;
 piston-connecting-rod-bearings;8;;;big-end nut ? cyl ?;8;;
 piston-connecting-rod-bearings;9;;;big-end shell * cyl ?;8;Big end bearing shells, set of eight halves;
 piston-connecting-rod-bearings;10;;duplicate;;;;the later fracture-split rod, same place as ref 5
-flywheel-clutch;1;10;;;;Flywheel housing;
-flywheel-clutch;2;10;;;;;in the flywheel housing
-flywheel-clutch;3;10;;;;;in the flywheel housing
-flywheel-clutch;4;10;;;;;in the flywheel housing
-flywheel-clutch;5;10;;;;;flywheel housing to block
-flywheel-clutch;6;10;;;;;flywheel housing to block
-flywheel-clutch;7;10;;;;;
-flywheel-clutch;8;10;;;;;
+flywheel-clutch;1;10;check;flywheel housing;1;Flywheel housing;cast bell drawn from sellers' photos of ERR4723 / HRC2491 from both sides and photos from behind (ancillaries v4): the front wall with its D-shaped opening, the bell, the rim, the starter's boss high on the manifold side, the lobe over the camshaft's end, ribs round the bottom; every size is an estimate
+flywheel-clutch;2;10;check;flywheel housing stud ?;9;;the gearbox studs, in the housing's rim: how they are spaced round it is an estimate
+flywheel-clutch;3;10;check;flywheel housing starter stud;1;;in the starter's boss: the starter's third fixing, with the nut FN110046 (starter motor diagram) on it; which of the three fixings is the stud is a choice
+flywheel-clutch;4;10;check;flywheel housing wading plug;1;;in a boss at the bottom of the bell; its thread and where it sits are estimates
+flywheel-clutch;5;10;;flywheel housing bolt ?;6;;from behind, their heads inside the bell, where the photos from behind show them (tdi300.FLYWHEEL_HOUSING_BOLTS)
+flywheel-clutch;6;10;check;flywheel housing front bolt ?;6;;from the front, through the block's flange into the housing's front wall: no photo shows them, where they are is a choice
+flywheel-clutch;7;10;check;flywheel housing bracket washer ?;2;;drawn under the harness brackets: where is not known
+flywheel-clutch;8;10;check;flywheel housing harness bracket ?;2;;drawn under two of the bolts from the front: where they go is not known
 flywheel-clutch;9;;;flywheel;1;;
 flywheel-clutch;10;;;starter ring gear;1;;
 flywheel-clutch;11;;;clutch dowel ?;3;Clutch cover dowel in the flywheel;
@@ -282,9 +282,9 @@ manifolds;15;;check;inlet manifold heat shield;1;Heat shield;the catalogue calls
 manifolds;16;;;inlet heat shield bolt ?;2;Heat shield bolt, M5;
 manifolds;17;;check;exhaust manifold rear;1;Exhaust manifold, rear pipe;the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing
 manifolds;18;;check;exhaust manifold front;1;Exhaust manifold, front pipe;the cast pipe from port 1 into the turbine housing, with a slip joint there
-turbocharger;1;;check;turbine housing|turbo outlet elbow|turbo outlet elbow stud ?|turbo outlet elbow nut ?|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo clamp bolt ?|turbo clamp plate ?|turbo compressor clamp bolt ?|turbo compressor clamp plate ?|wastegate actuator bracket|wastegate actuator bracket bolt;37;Turbocharger (stock: Garrett T250-04; the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; how far below the manifold it hangs and every size are estimates; the owner's is a TurboTechnics replacement, drawn with the features his photo shows and the stock unit's sizes: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe, and its wastegate can faces outboard on a bent bracket bolted to the manifold (drawn as his, from his photo); the wastegate lever is not drawn: it does not show from outboard on his turbo
+turbocharger;1;;check;turbine housing|turbo outlet elbow|turbo outlet elbow stud ?|turbo outlet elbow nut ?|turbo bearing housing|compressor housing|compressor wheel|compressor wheel nut|turbine wheel and shaft|turbo V-band clamp|turbo V-band clamp bolt|turbo V-band clamp nut|turbo compressor clamp bolt ?|turbo compressor clamp plate ?|wastegate actuator bracket|wastegate actuator bracket bolt;32;Turbocharger (stock: Garrett T250-04; the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; the owner's is a TurboTechnics replacement, placed from his walk-round video (shaft, outlet joint, EGR flange, wastegate can and the compressor inlet's length measured in three or four frames each); sizes the video does not give are the stock unit's or estimates; the turbine housing joins the bearing housing by a V-band clamp; its compressor outlet comes out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe; its wastegate can sits high on the outboard side on a zinc plate, whose fixing does not show (drawn bolted to the compressor housing); the wastegate lever is not drawn: it is out of the video's sight
 turbocharger;2;;;down pipe stud ?;3;Down pipe stud;
-turbocharger;3;;check;wastegate actuator;1;Wastegate actuator;the owner's can: it lies across the engine, closed face outboard, above the compressor (his photo); its rod is not drawn, because where it runs on his turbo is not known
+turbocharger;3;;check;wastegate actuator;1;Wastegate actuator;the owner's can: high on the outboard side under the inlet manifold, its face tilted 43 degrees up and outboard (his walk-round video; drawn 8 mm lower down its face so its back clears the inlet manifold); its rod is not drawn, because it is out of the video's sight
 turbocharger;4;;;;1;Wastegate rod locknut;not drawn: where the actuator's rod runs on the owner's turbo is not known
 turbocharger;5;;;;3;Down pipe nut;on the down pipe's flange: the down pipe is not in the model
 turbocharger;6;;;;2;Wastegate rod end yoke;not drawn: where the actuator's rod runs on the owner's turbo is not known
@@ -298,7 +298,7 @@ turbocharger;13;;;turbo oil drain gasket;1;;
 turbocharger;14;;;turbo oil drain adaptor;1;Turbo oil drain adaptor in the block;in the middle of the two-bolt boss on the block's ledge
 turbocharger;15;;;turbo oil drain bolt ?;2;;
 turbocharger;16;;check;turbo oil feed adaptor;1;Turbo oil feed adaptor in the block;in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine
-turbocharger;17;;check;EGR blanking plate;1;EGR blanking plate;the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it
+turbocharger;17;;check;EGR blanking plate;1;EGR blanking plate;the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on top of the turbine housing, its face tilted 40 degrees up and outboard (his walk-round video)
 turbocharger;18;;variant;;;;EGR: blanked off on the owner's engine
 turbocharger;19;;;EGR blanking plate screw ?;2;;
 engine-breather;6;;check;crankcase breather hose;1;Crankcase breather hose;from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short
@@ -396,3 +396,21 @@ power-steering-pump;3;;;power steering pump bolt ?;3;;
 power-steering-pump;4;;;power steering bracket bolt ?;;;three of the four drawn: the pump housing's arm covers the frame's fourth lug in the model, so where the fourth bolt really goes is to check
 power-steering-pump;5;;;power steering pump pulley;1;;a smooth pressed-steel cup: the belt's back drives it
 power-steering-pump;6;;;power steering pulley bolt ?;3;;
+
+# section 10 v4: the starter motor and the vacuum pump (flywheel housing: see the crank train's rows above)
+starter-motor;1;;check;starter motor drive end housing|starter motor output shaft|starter motor planet ?|starter motor gear ring|starter motor yoke|starter motor magnet ?|starter motor armature|starter motor commutator|starter motor brush ?|starter motor end cover|starter motor through bolt ?|starter motor engagement lever;23;Starter motor (Bosch gear reduction);drawn as its parts, every size inside an estimate (sellers' listings: 2.2 kW, 9-tooth pinion, 92 mm spigot, three fixings); its axis is 196 from the crank's at 36 degrees up on the manifold side, from a photo of a housing from behind; there it runs under the turbo, and in the model the turbo's compressor and the solenoid meet (see the section's notes)
+starter-motor;2;;;starter motor brush box;1;;
+starter-motor;3;;;starter motor brush spring ?;4;;
+starter-motor;4;;;starter motor brush guide ?;4;;
+starter-motor;5;;;starter motor drive;1;Starter drive (pinion and roller clutch);
+starter-motor;6;;;starter motor solenoid|starter motor solenoid plunger|starter motor battery terminal|starter motor motor terminal|starter motor link;5;Starter solenoid;with its plunger, the two terminals and the link to the motor; where it sits round the motor is an estimate
+starter-motor;7;;;starter motor bush ?;2;;one in the wall between the lever's chamber and the gears, one in the gear ring's cover
+starter-motor;8;;;starter motor rear bush;1;;
+starter-motor;9;;;starter motor front bush;1;;
+starter-motor;10;;;starter motor nut;1;;on the flywheel housing's stud
+starter-motor;11;;;starter motor bolt ?;2;;
+starter-motor;12;;;starter motor battery terminal nut;1;;on the solenoid's battery terminal
+vacuum-pump;1;;check;vacuum pump|vacuum pump cover|vacuum pump cover screw ?|vacuum pump plunger|vacuum pump spring;10;Brake vacuum pump;on the cam side's rear opening over the camshaft's eccentric; drawn from sellers' photos: a flange over the opening on four of its six holes, a body, a round ribbed cover with six screws, two hose spigots on its face; the plunger and spring inside; sizes are estimates
+vacuum-pump;2;;check;vacuum pump bolt ?;5;;four drawn: the opening has six holes and the catalogue lists five bolts, but the model's breather drain hose and pipe (both estimates, sections 6 and 9) run down over the two front holes; which hole the fifth takes waits on a photo
+vacuum-pump;3;;;vacuum pump gasket;1;;
+vacuum-pump;4;;check;vacuum pump harness bracket;1;;under the pump's top bolt: where it goes and its shape are estimates

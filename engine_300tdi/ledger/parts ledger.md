@@ -30,11 +30,11 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 7 cooling (built) | 37 | 21 | 9 | 1 | 4 |  |  | 1 | 1 |  |  |
 | 8 fuel (built) | 34 | 12 | 13 |  | 1 |  | 1 | 5 | 2 |  |  |
 | 9 manifolds, turbo and breather (built) | 46 | 20 | 16 |  | 3 |  |  | 3 | 2 | 2 |  |
-| 10 ancillaries and mounts (partly built) | 65 | 8 | 6 | 1 | 3 | 30 |  |  |  | 17 |  |
+| 10 ancillaries and mounts (partly built) | 65 | 21 | 17 | 2 | 3 | 5 |  |  |  | 17 |  |
 |  not engine parts | 4 |  |  |  |  |  |  |  |  |  | 4 |
-| all | 393 | 212 | 78 | 6 | 16 | 30 | 1 | 9 | 10 | 24 | 7 |
+| all | 393 | 225 | 89 | 7 | 16 | 5 | 1 | 9 | 10 | 24 | 7 |
 
-The model has 935 part files; 927 of them stand for a catalogue line.
+The model has 1023 part files; 1014 of them stand for a catalogue line.
 
 ## Not drawn in the sections already built
 
@@ -59,6 +59,7 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 | 9 manifolds, turbo and breather | Wastegate rod locknut | LR008722 | 1 | missing | not drawn: where the actuator's rod runs on the owner's turbo is not known |
 | 9 manifolds, turbo and breather | Down pipe nut | STC4614 | 3 | missing | on the down pipe's flange: the down pipe is not in the model |
 | 9 manifolds, turbo and breather | Wastegate rod end yoke | STC4615 | 1 | missing | not drawn: where the actuator's rod runs on the owner's turbo is not known |
+| 10 ancillaries and mounts | Bolt, M8 x 20, flanged | FS108207L | 5 | partly (4 of 5) | four drawn: the opening has six holes and the catalogue lists five bolts, but the model's breather drain hose and pipe (both estimates, sections 6 and 9) run down over the two front holes; which hole the fifth takes waits on a photo |
 | 10 ancillaries and mounts | Bolt, M8 x 30, flanged | 1372612 | 1 | missing | the second fixing (M8 x 30): not drawn, where it goes is not known |
 | 10 ancillaries and mounts | Nut and washer set, M5 | AMR2217 | 3 | missing | terminal nuts and washers: not drawn |
 | 10 ancillaries and mounts | Nut, M5, flanged, D terminal | FN105041L / FN105047L | 1 | missing | terminal nut: not drawn |
@@ -131,17 +132,28 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 | 9 manifolds, turbo and breather | Heat shield | ESR2422 | 1 | inlet manifold heat shield | the catalogue calls it the exhaust manifold's heat shield; the manual takes it off the rear of the inlet manifold, so it is drawn under the inlet manifold's rear end, over the rear exhaust pipe |
 | 9 manifolds, turbo and breather | Exhaust manifold, rear pipe | ERR4000 | 1 | exhaust manifold rear | the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing |
 | 9 manifolds, turbo and breather | Exhaust manifold, front pipe | ERR4001 | 1 | exhaust manifold front | the cast pipe from port 1 into the turbine housing, with a slip joint there |
-| 9 manifolds, turbo and breather | Turbocharger (stock: Garrett T250-04 | ERR4802 / ERR4802E | 1 | turbine housing / turbo outlet elbow / turbo outlet elbow stud ? / turbo outlet elbow nut ? / turbo bearing housing / compressor housing / compressor wheel / compressor wheel nut / turbine wheel and shaft / turbo clamp bolt ? / turbo clamp plate ? / turbo compressor clamp bolt ? / turbo compressor clamp plate ? / wastegate actuator bracket / wastegate actuator bracket bolt |  the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; how far below the manifold it hangs and every size are estimates; the owner's is a TurboTechnics replacement, drawn with the features his photo shows and the stock unit's sizes: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe, and its wastegate can faces outboard on a bent bracket bolted to the manifold (drawn as his, from his photo); the wastegate lever is not drawn: it does not show from outboard on his turbo |
-| 9 manifolds, turbo and breather | Wastegate actuator | STC3084 | 1 | wastegate actuator | the owner's can: it lies across the engine, closed face outboard, above the compressor (his photo); its rod is not drawn, because where it runs on his turbo is not known |
+| 9 manifolds, turbo and breather | Turbocharger (stock: Garrett T250-04 | ERR4802 / ERR4802E | 1 | turbine housing / turbo outlet elbow / turbo outlet elbow stud ? / turbo outlet elbow nut ? / turbo bearing housing / compressor housing / compressor wheel / compressor wheel nut / turbine wheel and shaft / turbo V-band clamp / turbo V-band clamp bolt / turbo V-band clamp nut / turbo compressor clamp bolt ? / turbo compressor clamp plate ? / wastegate actuator bracket / wastegate actuator bracket bolt |  the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; the owner's is a TurboTechnics replacement, placed from his walk-round video (shaft, outlet joint, EGR flange, wastegate can and the compressor inlet's length measured in three or four frames each); sizes the video does not give are the stock unit's or estimates; the turbine housing joins the bearing housing by a V-band clamp; its compressor outlet comes out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe; its wastegate can sits high on the outboard side on a zinc plate, whose fixing does not show (drawn bolted to the compressor housing); the wastegate lever is not drawn: it is out of the video's sight |
+| 9 manifolds, turbo and breather | Wastegate actuator | STC3084 | 1 | wastegate actuator | the owner's can: high on the outboard side under the inlet manifold, its face tilted 43 degrees up and outboard (his walk-round video; drawn 8 mm lower down its face so its back clears the inlet manifold); its rod is not drawn, because it is out of the video's sight |
 | 9 manifolds, turbo and breather | Turbo oil feed pipe | ERR4894 | 1 | turbo oil feed pipe / turbo oil feed union nut | braided; its route is an estimate |
 | 9 manifolds, turbo and breather | Turbo oil feed adaptor in the block | ETC8820 | 1 | turbo oil feed adaptor | in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine |
-| 9 manifolds, turbo and breather | EGR blanking plate | ERR4698 | 1 | EGR blanking plate | the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it |
+| 9 manifolds, turbo and breather | EGR blanking plate | ERR4698 | 1 | EGR blanking plate | the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on top of the turbine housing, its face tilted 40 degrees up and outboard (his walk-round video) |
 | 9 manifolds, turbo and breather | Crankcase breather hose | LLH500170 | 1 | crankcase breather hose | from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short |
 | 9 manifolds, turbo and breather | Oil separator (breather cyclone) | ERR1471 | 1 | breather cyclone / breather cyclone outlet | black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed by the photo check of 2026-12-10 (about 10 mm); how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen |
 | 9 manifolds, turbo and breather | Bolt, M6 x 55, flanged | FB106111L | 1 | breather cyclone bolt | through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen |
 | 9 manifolds, turbo and breather | Drain hose from the cyclone | LLH500190 | 1 | breather drain hose | down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate |
+| 10 ancillaries and mounts | Ring dowel, 15.0 mm | FRC2482 | 2 | flywheel housing dowel ? | on the rear face (the drawing): they locate the flywheel housing and come with it; drawn round two of the six bolts from behind (ancillaries v4, block v14's counterbores): which two is a choice |
+| 10 ancillaries and mounts | Flywheel housing | ERR4723 | 1 | flywheel housing | cast bell drawn from sellers' photos of ERR4723 / HRC2491 from both sides and photos from behind (ancillaries v4): the front wall with its D-shaped opening, the bell, the rim, the starter's boss high on the manifold side, the lobe over the camshaft's end, ribs round the bottom; every size is an estimate |
+| 10 ancillaries and mounts | Stud, M10 x 30 | TE110061L | 9 | flywheel housing stud ? | the gearbox studs, in the housing's rim: how they are spaced round it is an estimate |
+| 10 ancillaries and mounts | Stud, M10 x 25 | TE110051L | 1 | flywheel housing starter stud | in the starter's boss: the starter's third fixing, with the nut FN110046 (starter motor diagram) on it; which of the three fixings is the stud is a choice |
+| 10 ancillaries and mounts | Wading plug | UYP500090 | 1 | flywheel housing wading plug | in a boss at the bottom of the bell; its thread and where it sits are estimates |
+| 10 ancillaries and mounts | Bolt, M10 x 35, flanged | FB110071L | 6 | flywheel housing front bolt ? | from the front, through the block's flange into the housing's front wall: no photo shows them, where they are is a choice |
+| 10 ancillaries and mounts | Washer, M10, flat | WA110061L | 2 | flywheel housing bracket washer ? | drawn under the harness brackets: where is not known |
+| 10 ancillaries and mounts | Harness bracket | ERC9404 | 2 | flywheel housing harness bracket ? | drawn under two of the bolts from the front: where they go is not known |
 | 10 ancillaries and mounts | Ancillary belt tensioner | ERR4708 | 1 | belt tensioner body / belt tensioner arm / belt tensioner pulley / belt tensioner pulley bolt | drawn as four parts (fixed cup with its spring case, arm, pulley, pulley bolt); the pulley is black pressed steel with eight round holes, as the owner's photos show; sizes are estimates, the arm's angle is set so the belt is 1580 mm |
 | 10 ancillaries and mounts | Ancillary drive belt, 7PK1580 | ERR3287 / ERR5911 / HYM1174 / HYM895 | 1 | ancillary belt | the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165) |
+| 10 ancillaries and mounts | Brake vacuum pump | ERR3539 | 1 | vacuum pump / vacuum pump cover / vacuum pump cover screw ? / vacuum pump plunger / vacuum pump spring | on the cam side's rear opening over the camshaft's eccentric; drawn from sellers' photos: a flange over the opening on four of its six holes, a body, a round ribbed cover with six screws, two hose spigots on its face; the plunger and spring inside; sizes are estimates |
+| 10 ancillaries and mounts | Harness bracket | ERC9404 | 1 | vacuum pump harness bracket | under the pump's top bolt: where it goes and its shape are estimates |
+| 10 ancillaries and mounts | Starter motor (Bosch gear reduction) | ERR5009E / NAD500210 | 1 | starter motor drive end housing / starter motor output shaft / starter motor planet ? / starter motor gear ring / starter motor yoke / starter motor magnet ? / starter motor armature / starter motor commutator / starter motor brush ? / starter motor end cover / starter motor through bolt ? / starter motor engagement lever | drawn as its parts, every size inside an estimate (sellers' listings: 2.2 kW, 9-tooth pinion, 92 mm spigot, three fixings); its axis is 196 from the crank's at 36 degrees up on the manifold side, from a photo of a housing from behind; there it runs under the turbo, and in the model the turbo's compressor and the solenoid meet (see the section's notes) |
 | 10 ancillaries and mounts | Alternator | AMR3412E / AMR4249 / AMR4249E | 1 | alternator stator / alternator drive end bracket / alternator slip ring end bracket / alternator fan / alternator shaft / alternator output stud / alternator pulley nut / alternator rotor and windings / alternator rear cover / alternator through bolt ? | drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is from the owner's belt-drive photos (photo check 2026-12-10); it hangs from the pump housing's lug, as in his photo 10 |
 | 10 ancillaries and mounts | Heatshield, alternator | ERR4859 | 1 | alternator heat shield | over the outboard top quarter; where it sits is a guess |
 | 10 ancillaries and mounts | Power steering pump | ANR2157 / ANR2157E | 1 | power steering pump / power steering pump shaft / power steering outlet union | drawn as body, shaft and outlet union; its shape is an estimate; where it sits is the catalogue's belt drawing; photo 8 of the owner's engine agrees with where it sits, his photo 9 has it about 35 mm higher; the block's water port is in the way of raising it |
@@ -149,14 +161,15 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 
 ## Model parts with no catalogue line
 
-- boost T (09 manifolds/v7)
-- exhaust temperature probe (09 manifolds/v7)
-- fuel feed pipe end (08 fuel/v4)
-- heater rail (07 cooling/v4)
-- jacket plug 1 (01 block/v13)
-- jacket plug 2 (01 block/v13)
-- jacket plug 3 (01 block/v13)
-- skirt plug (01 block/v13)
+- boost T (09 manifolds/v8)
+- exhaust temperature probe (09 manifolds/v8)
+- exhaust temperature probe cable (09 manifolds/v8)
+- fuel feed pipe end (08 fuel/v5)
+- heater rail (07 cooling/v5)
+- jacket plug 1 (01 block/v14)
+- jacket plug 2 (01 block/v14)
+- jacket plug 3 (01 block/v14)
+- skirt plug (01 block/v14)
 
 ## 1 block
 
@@ -498,9 +511,9 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 | manifolds | 16 | Heat shield bolt, M5 | FS105101 / FS105101L / FS105107L |  | 2 |  | modelled | 2 of 2 |  |
 | manifolds | 17 | Exhaust manifold, rear pipe | ERR4000 |  | 1 |  | modelled, to check | 1 of 1 | the cast pipe from port 8 into the turbine housing; which of LH and RH is the rear one is read off the drawing |
 | manifolds | 18 | Exhaust manifold, front pipe | ERR4001 |  | 1 |  | modelled, to check | 1 of 1 | the cast pipe from port 1 into the turbine housing, with a slip joint there |
-| turbocharger | 1 | Turbocharger (stock: Garrett T250-04 | ERR4802 / ERR4802E |  | 1 |  | modelled, to check | 37 of 37 |  the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; how far below the manifold it hangs and every size are estimates; the owner's is a TurboTechnics replacement, drawn with the features his photo shows and the stock unit's sizes: its compressor outlet points out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe, and its wastegate can faces outboard on a bent bracket bolted to the manifold (drawn as his, from his photo); the wastegate lever is not drawn: it does not show from outboard on his turbo |
+| turbocharger | 1 | Turbocharger (stock: Garrett T250-04 | ERR4802 / ERR4802E |  | 1 |  | modelled, to check | 32 of 32 |  the owner's: TurboTechnics);drawn as its parts; the turbine housing is the middle of the exhaust manifold and bolts to ports 4 and 5, with the outlet elbow bolted to it by four studs; the owner's is a TurboTechnics replacement, placed from his walk-round video (shaft, outlet joint, EGR flange, wastegate can and the compressor inlet's length measured in three or four frames each); sizes the video does not give are the stock unit's or estimates; the turbine housing joins the bearing housing by a V-band clamp; its compressor outlet comes out of the side of the housing, with a brass T in it for the wastegate hose and the boost pipe; its wastegate can sits high on the outboard side on a zinc plate, whose fixing does not show (drawn bolted to the compressor housing); the wastegate lever is not drawn: it is out of the video's sight |
 | turbocharger | 2 | Down pipe stud | STC3159 |  | 3 |  | modelled | 3 of 3 |  |
-| turbocharger | 3 | Wastegate actuator | STC3084 |  | 1 |  | modelled, to check | 1 of 1 | the owner's can: it lies across the engine, closed face outboard, above the compressor (his photo); its rod is not drawn, because where it runs on his turbo is not known |
+| turbocharger | 3 | Wastegate actuator | STC3084 |  | 1 |  | modelled, to check | 1 of 1 | the owner's can: high on the outboard side under the inlet manifold, its face tilted 43 degrees up and outboard (his walk-round video; drawn 8 mm lower down its face so its back clears the inlet manifold); its rod is not drawn, because it is out of the video's sight |
 | turbocharger | 4 | Wastegate rod locknut | LR008722 | STC3592 | 1 |  | missing |  | not drawn: where the actuator's rod runs on the owner's turbo is not known |
 | turbocharger | 5 | Down pipe nut | STC4614 |  | 3 |  | missing |  | on the down pipe's flange: the down pipe is not in the model |
 | turbocharger | 6 | Wastegate rod end yoke | STC4615 |  | 1 |  | missing |  | not drawn: where the actuator's rod runs on the owner's turbo is not known |
@@ -514,7 +527,7 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 | turbocharger | 14 | Turbo oil drain adaptor in the block | ERR335 |  | 1 |  | modelled | 1 of 1 | in the middle of the two-bolt boss on the block's ledge |
 | turbocharger | 15 | Bolt, M8 x 20, flanged | FS108207L |  | 2 |  | modelled | 2 of 2 |  |
 | turbocharger | 16 | Turbo oil feed adaptor in the block | ETC8820 |  | 1 |  | modelled, to check | 1 of 1 | in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine |
-| turbocharger | 17 | EGR blanking plate | ERR4698 |  | 1 |  | modelled, to check | 1 of 1 | the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on the outboard face of the turbine housing, below the manifold, where his photo shows it |
+| turbocharger | 17 | EGR blanking plate | ERR4698 |  | 1 |  | modelled, to check | 1 of 1 | the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on top of the turbine housing, its face tilted 40 degrees up and outboard (his walk-round video) |
 | turbocharger | 18 | Gasket, EGR valve to pipe | ERR4852 |  | 1 |  | variant |  | EGR: blanked off on the owner's engine |
 | turbocharger | 19 | Screw, M8 x 20, socket head | SS108201 |  | 2 |  | modelled | 2 of 2 |  |
 | engine-breather | 6 | Crankcase breather hose | LLH500170 | ERR3084 / ERR7340 | 1 |  | modelled, to check | 1 of 1 | from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short |
@@ -531,15 +544,15 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 
 | diagram | ref | part | number | older numbers | qty | applies to | status | drawn | remark |
 |---|---|---|---|---|---|---|---|---|---|
-| cylinder-block | 10 | Ring dowel, 15.0 mm | FRC2482 |  | 2 |  | to do |  | on the rear face (the drawing): they locate the flywheel housing and come with it |
-| flywheel-clutch | 1 | Flywheel housing | ERR4723 |  | 1 |  | to do |  |  |
-| flywheel-clutch | 2 | Stud, M10 x 30 | TE110061L |  | 9 |  | to do |  | in the flywheel housing |
-| flywheel-clutch | 3 | Stud, M10 x 25 | TE110051L | TE110051 | 1 |  | to do |  | in the flywheel housing |
-| flywheel-clutch | 4 | Wading plug | UYP500090 | ERC7295 | 1 |  | to do |  | in the flywheel housing |
-| flywheel-clutch | 5 | Bolt, M10 x 30, flanged | FS110306 | FS110301L | 6 |  | to do |  | flywheel housing to block |
-| flywheel-clutch | 6 | Bolt, M10 x 35, flanged | FB110071L |  | 6 |  | to do |  | flywheel housing to block |
-| flywheel-clutch | 7 | Washer, M10, flat | WA110061L |  | 2 |  | to do |  |  |
-| flywheel-clutch | 8 | Harness bracket | ERC9404 |  | 2 |  | to do |  |  |
+| cylinder-block | 10 | Ring dowel, 15.0 mm | FRC2482 |  | 2 |  | modelled, to check | 2 of 2 | on the rear face (the drawing): they locate the flywheel housing and come with it; drawn round two of the six bolts from behind (ancillaries v4, block v14's counterbores): which two is a choice |
+| flywheel-clutch | 1 | Flywheel housing | ERR4723 |  | 1 |  | modelled, to check | 1 of 1 | cast bell drawn from sellers' photos of ERR4723 / HRC2491 from both sides and photos from behind (ancillaries v4): the front wall with its D-shaped opening, the bell, the rim, the starter's boss high on the manifold side, the lobe over the camshaft's end, ribs round the bottom; every size is an estimate |
+| flywheel-clutch | 2 | Stud, M10 x 30 | TE110061L |  | 9 |  | modelled, to check | 9 of 9 | the gearbox studs, in the housing's rim: how they are spaced round it is an estimate |
+| flywheel-clutch | 3 | Stud, M10 x 25 | TE110051L | TE110051 | 1 |  | modelled, to check | 1 of 1 | in the starter's boss: the starter's third fixing, with the nut FN110046 (starter motor diagram) on it; which of the three fixings is the stud is a choice |
+| flywheel-clutch | 4 | Wading plug | UYP500090 | ERC7295 | 1 |  | modelled, to check | 1 of 1 | in a boss at the bottom of the bell; its thread and where it sits are estimates |
+| flywheel-clutch | 5 | Bolt, M10 x 30, flanged | FS110306 | FS110301L | 6 |  | modelled | 6 of 6 | from behind, their heads inside the bell, where the photos from behind show them (tdi300.FLYWHEEL_HOUSING_BOLTS) |
+| flywheel-clutch | 6 | Bolt, M10 x 35, flanged | FB110071L |  | 6 |  | modelled, to check | 6 of 6 | from the front, through the block's flange into the housing's front wall: no photo shows them, where they are is a choice |
+| flywheel-clutch | 7 | Washer, M10, flat | WA110061L |  | 2 |  | modelled, to check | 2 of 2 | drawn under the harness brackets: where is not known |
+| flywheel-clutch | 8 | Harness bracket | ERC9404 |  | 2 |  | modelled, to check | 2 of 2 | drawn under two of the bolts from the front: where they go is not known |
 | cylinder-head | 20 | P clip | CP108251L |  | 1 |  | to do |  |  |
 | cylinder-head | 21 | Clipping bracket, steel | PRC2979 |  | 1 |  | to do |  |  |
 | cylinder-head | 22 | Bush | 390939 |  | 1 |  | to do |  |  |
@@ -549,22 +562,22 @@ The model has 935 part files; 927 of them stand for a catalogue line.
 | coolant-pump | 9 | Ancillary belt tensioner | ERR4708 |  | 1 |  | modelled, to check | 4 of 4 | drawn as four parts (fixed cup with its spring case, arm, pulley, pulley bolt); the pulley is black pressed steel with eight round holes, as the owner's photos show; sizes are estimates, the arm's angle is set so the belt is 1580 mm |
 | coolant-pump | 10 | Nut, M10, flanged | FN110047L |  | 1 |  | modelled | 1 of 1 |  |
 | cooling-fan-belt | 5 | Ancillary drive belt, 7PK1580 | ERR3287 / ERR5911 / HYM1174 / HYM895 |  | 1 | ERR3287: to engine 16L25164 (1995); ERR5911: from engine 16L25165 (1996); HYM1174: from engine 16L25165; HYM895: to engine 16L25164 | modelled, to check | 1 of 1 | the later belt (49 mm alternator pulley); its route is the catalogue's drawing ST3468: the power steering pump's pulley and the tensioner's run on its back. Which belt a given engine has goes by its engine number (the change came at 16L25165) |
-| vacuum-pump | 1 | Vacuum pump | ERR3539 |  | 1 |  | to do |  |  |
-| vacuum-pump | 2 | Bolt, M8 x 20, flanged | FS108207L |  | 5 |  | to do |  |  |
-| vacuum-pump | 3 | Gasket, vacuum pump | ERR2027 |  | 1 |  | to do |  |  |
-| vacuum-pump | 4 | Harness bracket | ERC9404 |  | 1 |  | to do |  |  |
-| starter-motor | 1 | Starter motor, Bosch, exchange | ERR5009E / NAD500210 | ERR5009 / LR005962 | 1 |  | to do |  |  |
-| starter-motor | 2 | Brush box, starter motor | STC1246 |  | 1 |  | to do |  |  |
-| starter-motor | 3 | Spring, coil | STC1254 |  | 4 |  | to do |  |  |
-| starter-motor | 4 | Guide, starter motor brush | STC1247 |  | 4 |  | to do |  |  |
-| starter-motor | 5 | Drive assembly, starter motor | STC1244 |  | 1 |  | to do |  |  |
-| starter-motor | 6 | Solenoid, starter motor | STC1245 / STC3715 |  | 1 |  | to do |  |  |
-| starter-motor | 7 | Bush, starter motor | STC1250 |  | 2 |  | to do |  |  |
-| starter-motor | 8 | Bush, starter motor, rear | STC1251 |  | 1 |  | to do |  |  |
-| starter-motor | 9 | Bush, starter motor, front | STC1255 |  | 1 |  | to do |  |  |
-| starter-motor | 10 | Nut, M10, flanged | FN110046 | FN110047 | 1 |  | to do |  |  |
-| starter-motor | 11 | Bolt, M10 x 30, flanged | FS110306 | FS110301L | 2 |  | to do |  |  |
-| starter-motor | 12 | Nut, M8, flanged | FN108046 | FN108047L | 1 |  | to do |  |  |
+| vacuum-pump | 1 | Brake vacuum pump | ERR3539 |  | 1 |  | modelled, to check | 10 of 10 | on the cam side's rear opening over the camshaft's eccentric; drawn from sellers' photos: a flange over the opening on four of its six holes, a body, a round ribbed cover with six screws, two hose spigots on its face; the plunger and spring inside; sizes are estimates |
+| vacuum-pump | 2 | Bolt, M8 x 20, flanged | FS108207L |  | 5 |  | partly (4 of 5) | 4 of 5 | four drawn: the opening has six holes and the catalogue lists five bolts, but the model's breather drain hose and pipe (both estimates, sections 6 and 9) run down over the two front holes; which hole the fifth takes waits on a photo |
+| vacuum-pump | 3 | Gasket, vacuum pump | ERR2027 |  | 1 |  | modelled | 1 of 1 |  |
+| vacuum-pump | 4 | Harness bracket | ERC9404 |  | 1 |  | modelled, to check | 1 of 1 | under the pump's top bolt: where it goes and its shape are estimates |
+| starter-motor | 1 | Starter motor (Bosch gear reduction) | ERR5009E / NAD500210 | ERR5009 / LR005962 | 1 |  | modelled, to check | 23 of 23 | drawn as its parts, every size inside an estimate (sellers' listings: 2.2 kW, 9-tooth pinion, 92 mm spigot, three fixings); its axis is 196 from the crank's at 36 degrees up on the manifold side, from a photo of a housing from behind; there it runs under the turbo, and in the model the turbo's compressor and the solenoid meet (see the section's notes) |
+| starter-motor | 2 | Brush box, starter motor | STC1246 |  | 1 |  | modelled | 1 of 1 |  |
+| starter-motor | 3 | Spring, coil | STC1254 |  | 4 |  | modelled | 4 of 4 |  |
+| starter-motor | 4 | Guide, starter motor brush | STC1247 |  | 4 |  | modelled | 4 of 4 |  |
+| starter-motor | 5 | Starter drive (pinion and roller clutch) | STC1244 |  | 1 |  | modelled | 1 of 1 |  |
+| starter-motor | 6 | Starter solenoid | STC1245 / STC3715 |  | 1 |  | modelled | 5 of 5 | with its plunger, the two terminals and the link to the motor; where it sits round the motor is an estimate |
+| starter-motor | 7 | Bush, starter motor | STC1250 |  | 2 |  | modelled | 2 of 2 | one in the wall between the lever's chamber and the gears, one in the gear ring's cover |
+| starter-motor | 8 | Bush, starter motor, rear | STC1251 |  | 1 |  | modelled | 1 of 1 |  |
+| starter-motor | 9 | Bush, starter motor, front | STC1255 |  | 1 |  | modelled | 1 of 1 |  |
+| starter-motor | 10 | Nut, M10, flanged | FN110046 | FN110047 | 1 |  | modelled | 1 of 1 | on the flywheel housing's stud |
+| starter-motor | 11 | Bolt, M10 x 30, flanged | FS110306 | FS110301L | 2 |  | modelled | 2 of 2 |  |
+| starter-motor | 12 | Nut, M8, flanged | FN108046 | FN108047L | 1 |  | modelled | 1 of 1 | on the solenoid's battery terminal |
 | alternator | 1 | Alternator | AMR3412E / AMR4249 / AMR4249E | AMR3412 | 1 | AMR3412E: to VIN MA969102 (1995); AMR4249: from VIN TA969103 (1996); AMR4249E: from VIN TA969103 (1996) | modelled, to check | 13 of 13 | drawn as the compact type in the owner's photo: two finned end brackets with slot grilles, the fan inside on the rotor, four through bolts, a black rear cover; sizes are estimates off that photo and sellers' photos; where it sits is from the owner's belt-drive photos (photo check 2026-12-10); it hangs from the pump housing's lug, as in his photo 10 |
 | alternator | 2 | Bolt, M8 x 125, flanged | FB108251 |  | 1 |  | modelled | 1 of 1 | the long bolt through the two top ears and the pump housing's lug between them; nut at the back |
 | alternator | 3 | Bolt, M8 x 30, flanged | 1372612 | FS108307L | 1 |  | missing |  | the second fixing (M8 x 30): not drawn, where it goes is not known |

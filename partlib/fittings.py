@@ -47,6 +47,7 @@ _TABLE = {
     "M10": (10.0, 14.0, 5.0, 17.0,   11.0,  14.0,      1.0, 14.0,   13.0),
     "M12": (12.0, 17.0, 6.0, 20.0,   13.0,  16.0,      1.5, 17.0,   15.0),
     "M14": (14.0, 19.0, 6.0, 22.0,   15.0,  18.0,      1.5, 19.0,   16.0),
+    "M16": (16.0, 22.0, 7.0, 26.0,   17.0,  22.0,      1.5, 22.0,   18.0),
 }
 
 
@@ -58,11 +59,13 @@ def banjo(size):
         raise KeyError(f"{size!r} is not in partlib.fittings; known: {', '.join(_TABLE)}. Add the row from the standard.") from None
 
 
-def hex_prism(af, length):
-    """Hexagonal bar standing on Z = 0, axis on Z, af across the flats, its top edge chamfered."""
+def hex_prism(af, length, both=False):
+    """Hexagonal bar standing on Z = 0, axis on Z, af across the flats, its top edge chamfered.
+    both=True chamfers the bottom edge as well, as on a body cut from hexagon bar and turned at each end."""
     body = extrude(RegularPolygon(af / 2, 6, major_radius=False), amount=length)
     cone = Cylinder(af / 2 / 0.866 - 0.02, length, align=(Align.CENTER, Align.CENTER, Align.MIN))
-    cone = chamfer(cone.edges().group_by(Axis.Z)[-1], min(af * 0.06, length / 3))
+    ends = cone.edges().group_by(Axis.Z)
+    cone = chamfer(ends[-1] + ends[0] if both else ends[-1], min(af * 0.06, length / 3))
     return body & cone
 
 
@@ -105,3 +108,41 @@ def union_nut(size, pipe_d, clearance=0.1):
     bore = Pos(0, 0, -1) * Cylinder(b.d / 2 + clearance / 2, b.nut_l - 3.0 + 1, align=(Align.CENTER, Align.CENTER, Align.MIN))
     hole = Pos(0, 0, -1) * Cylinder(pipe_d / 2 + 0.1, b.nut_l + 2, align=(Align.CENTER, Align.CENTER, Align.MIN))
     return body - bore - hole
+
+
+def cap_nut(size, thread_depth=None):
+    """Domed cap nut for a banjo or stem end: hexagon with a rounded closed top, a plain blind
+    hole of the nominal thread diameter. Bearing face at Z = 0, dome up. The hexagon is the
+    banjo bolt's size for this thread; height about 1.5 x the thread."""
+    import math
+
+    from . import features
+    b = banjo(size)
+    hex_h = b.d * 0.8
+    depth = b.d * 1.1 if thread_depth is None else thread_depth
+    r = b.hex_af / 2 - 0.5
+    arc = [(r * math.cos(math.radians(a)), hex_h + r * 0.75 * math.sin(math.radians(a))) for a in range(0, 90, 10)]
+    top = hex_h + r * 0.75                             # a small flat on top: a cone point does not mesh closed
+    dome = features.turned([(0, hex_h - 0.5), (r, hex_h - 0.5)] + arc + [(2.0, top), (0, top)])
+    body = hex_prism(b.hex_af, hex_h) + dome
+    return body - Pos(0, 0, -1) * Cylinder(b.d / 2, depth + 1, align=(Align.CENTER, Align.CENTER, Align.MIN))
+
+
+TYRE_VALVE_D = 7.747        # 0.305-32 NS: the outside thread of a tyre valve stem (TRA "8V1", ISO 4570)
+TYRE_VALVE_TPI = 32
+TYRE_VALVE_BORE = 5.2       # the bore the valve core screws into (0.209-36 tap drill; from memory)
+
+
+def tyre_valve_stem(height, hex_af=11.0, hex_h=4.0, shank_d=0.0, shank_l=0.0):
+    """Tyre-type (Schrader, 8V1) charging valve stem, as on shock absorbers, accumulators and
+    aircraft struts: a hexagon at Z = 0 with the 0.305-32 stem standing `height` above it, bored
+    for the valve core, and an optional plain shank below (-Z) that screws into its seat. The
+    thread is drawn plain at its outside diameter. The core is not drawn."""
+    from . import features
+    body = hex_prism(hex_af, hex_h) + features.turned(
+        [(0, hex_h - 0.2), (TYRE_VALVE_D / 2, hex_h - 0.2), (TYRE_VALVE_D / 2, hex_h + height - 0.4),
+         (TYRE_VALVE_D / 2 - 0.4, hex_h + height), (0, hex_h + height)])
+    if shank_d and shank_l:
+        body += features.cyl_z(shank_d, -shank_l, 0.1)
+    return body - features.cyl_z(TYRE_VALVE_BORE, hex_h + 1.0, hex_h + height + 1) - features.cyl_z(2.5, -shank_l - 1, hex_h + 2)
+

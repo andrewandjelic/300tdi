@@ -74,6 +74,7 @@ SYSTEMS = [
                "until the engine is warm, then sends it to the radiator."),
     dict(id="belt", name="Belt drive", sections=[10], diagrams=["alternator", "power-steering-pump"],
          names=[r"^(ancillary belt|crank pulley|coolant pump pulley|fan pulley|belt tensioner)"],
+         exclude=[r"^(flywheel housing|starter motor|vacuum pump)"],
          about="One ribbed belt from the crankshaft pulley turns the fan, the water pump, the alternator and the power steering pump; "
                "an automatic tensioner keeps it tight."),
     dict(id="oil", name="Lubrication", sections=[6], diagrams=["oil-filter", "sump", "jet-adaptors", "engine-breather"],
@@ -84,6 +85,12 @@ SYSTEMS = [
          names=[r"^(valve guide|inlet seat insert|exhaust seat insert)"],
          about="The camshaft's lobes lift roller followers and pushrods, the rockers above the head push the valves open, "
                "and the valve springs close them again."),
+    dict(id="starting", name="Starting", sections=[], diagrams=["starter-motor"], names=[r"^(starter ring gear|flywheel housing starter stud)$"],
+         about="The starter motor in the flywheel housing turns the engine over: its solenoid pushes a small pinion into the ring gear on the "
+               "flywheel, and planet gears inside multiply the motor's torque."),
+    dict(id="vacuum", name="Brake vacuum", sections=[], diagrams=["vacuum-pump"], names=[],
+         about="A diesel has no throttle to make vacuum for the brake servo, so a pump on the cam side makes it, "
+               "worked by an eccentric on the camshaft."),
     dict(id="crank", name="Crank and pistons", sections=[2], diagrams=["crankshaft-bearings", "piston-connecting-rod-bearings", "flywheel-clutch"],
          names=[r"^(main cap|main cap bolt|main cap dowel)\b"],
          about="The pistons and connecting rods turn the push of each power stroke into the crankshaft's rotation; "

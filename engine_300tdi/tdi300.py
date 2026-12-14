@@ -204,8 +204,12 @@ PORTS_X = tuple(PORT_PITCH * (3.5 - k) for k in range(8))            # front to 
 MANIFOLD_STUDS = (tuple((sx * x, PORT_H + 32.6) for x in (170.7, 106.0, 38.2) for sx in (1, -1))
                   + ((219.0, PORT_H - 31.0), (-219.0, PORT_H - 31.0), (113.5, PORT_H - 24.0), (-113.5, PORT_H - 24.0), (0.0, PORT_H - 31.0)))   # [P] eleven M8 studs: (X, height)
 INJECTOR_Y = -4.5           # [P] injector nozzle hole in the head face, from the bore centre toward the cam side (on the bore centre along the engine)
-INJECTOR_LEAN = 29.5        # [P] degrees the injector leans toward the cam side as it rises, +/- 4 (27 from the hole in the face and the bore mouth seen
-                            #     from above; 29.5 lets the bore come out just clear of the rocker cover joint, as the photo shows it does)
+INJECTOR_LEAN = 22.5        # [P video + E] degrees the injector leans toward the cam side as it rises (head v10, fuel v5; 2026-12-13). The owner's
+                            #     walk-round video puts the four pipe nuts at Y -62 to -64, Z 686 to 690 (three frames from above, checked in a
+                            #     fourth): from the nozzle hole that is 19.5 to 21 degrees. But the rocker cover's scallop can reach no further in
+                            #     than Y -40 (the rocker shaft springs and rocker 2's arm sit behind it), and the injector must pass that apex
+                            #     where it crosses the joint face: 22.5 is the least lean that does, and leaves the nuts at Y -72.5, 9 mm out
+                            #     (v9: 27). Head v1 to v9 and fuel v1 to v4: 29.5 (27 from the hole in the face and the bore mouth seen from above).
 GLOW_PLUG_HOLE = ((5.5, -16.0), (-4.0, -16.0), (5.5, -16.0), (-4.0, -16.0))   # [P] glow plug tip hole in the face, cylinder 1 to 4: along the engine and across, from the bore centre
 GLOW_PLUG = {"thread": "M10x1", "length": 125.0, "seat to tip": 26.0, "hex": 10.0}   # [C] Beru GV783 = Land Rover ETC8847
 HEAD_BOLT_HOLE_SPARE = 4.0  # [E] the block's holes are this much deeper than the bolts reach
@@ -476,3 +480,16 @@ INLET_SPIGOT_V2 = (232.0, 190.0, 414.0, 51.0)  # [P+E] intake spigot out of the 
 INLET_BOX_V3 = (-205.0, 160.0, 98.0, 220.0, 394.0, 442.0)   # [P] the finned box: X from, to; Y from, to; height from, to (above the crank), +/- 8
 INLET_SPIGOT_V3 = (236.0, 190.0, 408.0, 57.0)   # [P] hose spigot along +X: X of its end, Y, height above the crank, outside diameter (about half the box's width in the photos)
 INLET_NECK_V3 = 198.0                            # [P] X where the tapered neck has become the round spigot
+
+# ---- section 10 v4, the back of the engine: flywheel housing, starter, vacuum pump (2026-12-12) ------------
+# The flywheel housing ERR4723 is a cast bell bolted to the block's rear face before the flywheel goes on:
+# a front wall with a D-shaped opening round the rear oil seal housing, a bell round the flywheel, gearbox
+# studs on its rim, and a round boss high on the manifold side that the starter's nose goes through
+# (sellers' photos of ERR4723 / HRC2491 from both sides, LandyZone 190217's rear photos, a photo of an
+# engine on a stand with the flywheel fitted). The catalogue lists twelve bolts to the block, six M10 x 30
+# and six M10 x 35; six heads show inside the bell in the rear photos (FLYWHEEL_HOUSING_BOLTS).
+FLYWHEEL_HOUSING_BOLT_DEPTH = 20.0      # [E] (block v14) the six tapped holes for the bolts from behind: an M10 x 30 through the housing's 12 mm wall reaches 18 in (block v13: 12 deep). Where the flange stands free of the crankcase they come out through its front
+FLYWHEEL_HOUSING_FRONT_BOLTS = ((134.0, -20.0), (126.0, 66.0), (93.0, 104.0), (-138.0, -22.0), (-137.0, 8.0), (-128.0, 62.0))   # [E] (Y, Z above crank) the six M10 x 35 that are not seen from behind: drawn from the front, through the block's flange into the housing, where the flange stands free of the crankcase (found from slices of the block: room for the head in front, 26 from the bolts from behind, clear of the starter). No photo shows them
+FLYWHEEL_HOUSING_DOWELS = (2, 3)        # [E] which two of FLYWHEEL_HOUSING_BOLTS go through the ring dowels FRC2482 (the block's drawing has two on the rear face; which two is a choice)
+FLYWHEEL_HOUSING_DOWEL = (15.0, 10.6, 12.0)   # [C+E] ring dowel FRC2482: outside (catalogue: 15.0), inside, length [E]; half in the block, half in the housing
+STARTER_AXIS = (196.0, 36.0)            # [C+P] the starter's axis: its distance from the crank's (the 103-tooth ring gear and the 9-tooth pinion at module 3.5 mesh at 196), and its direction, degrees up from the manifold side (+Y): 36, from LandyZone 190217's rear photo fitted to the six traced housing bolts (+/- 5)
