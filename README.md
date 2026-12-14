@@ -7,15 +7,16 @@ the rest of the engine ghosts out.
 
 **Open it: [andrewandjelic.com/300tdi](https://andrewandjelic.com/300tdi/)**
 
-![The 300Tdi model, assembled: block, head, rocker cover, timing case, fan, injection pump and fuel pipes](media/engine.webp)
+![The 300Tdi model, assembled, from the front left: fan, belt drive, alternator, exhaust manifold, turbo and wastegate can](media/engine.webp)
 
 The engine is the 2.5 litre, four-cylinder, direct-injection turbo diesel that Land Rover fitted to the
 Defender, the Discovery and the Range Rover Classic from 1994. This one is drawn as it left the factory,
-from the one in a 1995 Defender 90.
+from the one in a 1995 Defender 90, except the turbo: that engine has a TurboTechnics replacement, and
+the model draws it.
 
-**Status: 8 of 10 sections drawn, 783 parts.** The manifolds, turbo and breather (section 9) and the
-ancillaries and mounts (section 10: flywheel housing, starter, alternator, power steering pump, vacuum
-pump, the ancillary belt) are still to come.
+**Status: all 10 sections drawn, 1,023 parts.** The turbo, the pulleys and the rocker cover were
+placed from a walk-round video of the engine, by lining the video up with the model. A few small
+catalogue parts are not drawn yet; the parts ledger lists them.
 
 ## What it is for
 
@@ -37,8 +38,8 @@ pump, the ancillary belt) are still to come.
 
 - **Close, not exact.** Shapes and positions come from the catalogue's exploded diagrams, the workshop
   manual, published photos and one real engine, not from drawings or a scan. Where a size or position
-  is an estimate, the part's card says so (53 catalogue lines are marked "to check").
-- **Stock only.** No EGR and no air conditioning parts.
+  is an estimate, the part's card says so (89 catalogue lines are marked "to check").
+- **Stock, apart from the turbo.** No EGR and no air conditioning parts.
 - **No workshop data.** The descriptions say what each part is and does. There are no torque
   figures, clearances or pressures beyond a few published facts; use the workshop manual.
 - **Check numbers before ordering.** Part numbers are from the parts catalogue and have been
