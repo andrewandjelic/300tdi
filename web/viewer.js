@@ -440,7 +440,7 @@ function renderCard() {
   html += '</dl>';
   const status = line ? (STATUS[line.status] || '') : 'Not a catalogue part on its own.';
   if (status || (line && line.remark)) {
-    html += `<p class="card-model">${esc(status)}${line && line.remark ? ` Notes: ${esc(line.remark)}.` : ''}</p>`;
+    html += `<p class="card-model">${esc(status)}${line && line.remark ? ` Notes: ${esc(line.remark.replace(/\.+$/, ''))}.` : ''}</p>`;
   }
   html += '<div class="card-actions">'
     + '<button type="button" data-act="zoom">Zoom to it</button>'
@@ -615,6 +615,7 @@ await Promise.all(data.sections.map((s) => new Promise((resolve) => {
         o.traverse((m) => { if (m.isMesh) meshes.push(m); });
         for (const m of meshes) { m.userData.pid = o.name; m.userData.material = m.material; pickables.push(m); }
         parts[o.name] = { pid: o.name, info: data.parts[o.name], node: o, meshes, section: s.id, base: o.position.clone() };
+        o.visible = cover || !isCover(o.name);   // the plastic cover stays off until its button is pressed
       }
     });
     root.updateMatrixWorld(true);

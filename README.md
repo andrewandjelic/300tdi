@@ -14,8 +14,10 @@ Defender, the Discovery and the Range Rover Classic from 1994. This one is drawn
 from the one in a 1995 Defender 90, except the turbo: that engine has a TurboTechnics replacement, and
 the model draws it.
 
-**Status: all 10 sections drawn, 1,023 parts.** The turbo, the pulleys and the rocker cover were
-placed from a walk-round video of the engine, by lining the video up with the model. A few small
+**Status: all 10 sections drawn, 1,068 parts.** The turbo, the pulleys and the rocker cover were
+placed from a walk-round video of the engine, by lining the video up with the model. In December 2026
+most of the outside castings were redrawn from photos of the bare parts, several photos of each solved
+together so that sizes could be measured, typically to 2 or 3 mm. A few small
 catalogue parts are not drawn yet; the parts ledger lists them.
 
 ## What it is for
@@ -38,7 +40,7 @@ catalogue parts are not drawn yet; the parts ledger lists them.
 
 - **Close, not exact.** Shapes and positions come from the catalogue's exploded diagrams, the workshop
   manual, published photos and one real engine, not from drawings or a scan. Where a size or position
-  is an estimate, the part's card says so (89 catalogue lines are marked "to check").
+  is an estimate, the part's card says so (83 catalogue lines are marked "to check").
 - **Stock, apart from the turbo.** No EGR and no air conditioning parts.
 - **No workshop data.** The descriptions say what each part is and does. There are no torque
   figures, clearances or pressures beyond a few published facts; use the workshop manual.

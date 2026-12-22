@@ -192,7 +192,7 @@ HEAD_REAR_X = -245.0        # [P] rear end, +/- 3
 HEAD_MANIFOLD_Y = 78.0      # [G] manifold face (the same as the block's head face edge)
 HEAD_BOLT_SEAT_H = 90.5     # [P] where the fourteen long bolts seat (M12 x 140 and M10 x 117): the shelf on the manifold side and the
                             #     pads in the rocker chamber, +/- 5 (seller's photo of the manifold side, scaled by the manifold studs)
-HEAD_BOLT_SEAT_LOW_H = 50.5  # [E] where the four M12 x 100 on the cam-side edge seat: the same thread depth in the block as the long M12
+HEAD_BOLT_SEAT_LOW_H = 59.5  # [Ph] where the four M12 x 100 on the cam-side edge seat: three photos of a bare head solved together, 588 to 592 absolute (head v12; v1 to v11: 50.5, an estimate)
 ROCKER_RAIL_H = 110.0       # [P] rocker cover joint face, +/- 4: about 2 mm below the valve spring caps in a seller's photo, and it has
                             #     to pass under the rocker shaft, which crosses the joint at each injector scallop
 SPRING_FLOOR_H = 66.65      # floor of the rocker chamber where the spring seats sit: follows from the valve length and the spring
@@ -360,6 +360,20 @@ PUMP_PORT_HOLE_DEPTH = 24.0             # [E] depth of the three holes (M8 x 120
 P_GASKET_T = 1.0                        # [C+E] P gasket PET100790 ("distance piece"): steel
 P_GASKET_FOOT = (74.0, 84.0)            # [E] lower end of the gasket's leg: the M8 x 52 stud [C]
 PUMP_HOUSING_BOLT = (66.0, 140.0)       # [E] the M8 x 65 bolt [C] of the pump housing
+# The same places measured on the bare pump housing (seven photos solved together with the pump shaft, the tensioner's stud and the steering
+# pump's place as anchors, leftover misfit up to 3 mm; December 2026; its bolt spacing checked on a photo of an engine with the bare
+# housing on it). They replace the four above from block v15, cooling v8 and ancillaries v7 on; cooling v8 holds the same numbers.
+PUMP_PORT_V8 = (85.5, 226.0)            # [Ph] middle of the water port, a four-sided opening with its narrow end up, about 28 to 34 wide, 39 high
+PUMP_PORT_BOLTS_V8 = ((63.6, 211.7), (105.7, 211.0), (85.3, 260.2))     # [Ph] its three bolts
+PUMP_LEG_BOLTS_V8 = ((67.5, 61.1), (109.7, 60.3))    # [Ph] the leg's two fixings on the block: the M8 stud and the M8 x 65 bolt (which is which is a guess)
+# The two side openings on the injection pump side and the lift pump's face, from two photos of bare blocks solved together (1 to 3 px per
+# 1000, December 2026); they replace block v14's WINDOW_XS, COVER_BOLTS, LIFT_PUMP_Z and LIFT_PUMP_SLOT_Z from block v15 on. (X, Z above the crank)
+SIDE_OPENING_X_V15 = (122.5, -115.0)    # [Ph] middle of the front opening (breather cover) and of the rear one (vacuum pump)
+SIDE_OPENING_Z_V15 = 180.8              # [Ph]
+SIDE_OPENING_FACE_V15 = (118.0, 97.0, 82.0, 63.0)    # [Ph] machined frame: length, height; opening: length, height
+SIDE_BOLTS_FRONT_V15 = ((-48.5, 26.3), (48.5, 26.3), (-48.5, -26.3), (48.5, -26.3), (3.5, 38.0), (-13.0, -38.0))    # [Ph] six M8 holes from its middle, +/- 1.5
+SIDE_BOLTS_REAR_V15 = ((-48.5, 26.3), (48.5, 26.3), (-48.5, -26.3), (48.5, -26.3), (-13.0, 38.0), (3.5, -38.0))     # [Ph] the same pattern upside down
+LIFT_PUMP_FACE_V15 = (-155.0, 2.0, 188.0, 23.0, 178.0)   # [Ph] the lift pump's face: Y (23 further out than the side openings' faces), X, height of its two studs, half their spacing, height of the lever's slot
 BLOCK_FRONT_HOLE_DEPTH = 22.0           # [E] depth of those two tapped holes in the block's front face
 WATER_PUMP = (177.0, 312.0)             # [P] water pump shaft, +/- 15: beside the head, outside the block's width
 BELT_TENSIONER_PAD = (-10.0, 285.0)     # [P] round pad on the pump housing that carries the ancillary belt tensioner (the tensioner comes with section 10)
@@ -368,7 +382,16 @@ ALTERNATOR_AT = (250.0, 180.0)          # [P] alternator shaft, +/- 20 (section 
 FAN_AXIS = (-82.0, 181.0)               # [P] the fan runs on the front cover's spindle (timing case v4 FAN_BOSS)
 THERMOSTAT_BOLTS = ((-32.0, 20.0), (20.0, 20.0), (-32.0, 58.0), (20.0, 58.0))   # [E] (Y, height above the head's bottom face): four M8 x 25 [C] in the head's front end; below the rocker chamber's floor, clear of the head bolts
 THERMOSTAT_PORT = (-6.0, 39.0, 28.0, 26.0)   # [E] the head's water outlet inside them: Y, height, width, height of the opening
+# The head's front face as the photo of a bare head shows it (reference/photos/bare parts/head/05.jpg) and the bare thermostat housing's flange confirms
+# (spacing +/- 2 mm, place +/- 4 mm); from head v12 and cooling v8 on. (Y, height above the head's bottom face)
+THERMOSTAT_BOLTS_V12 = ((-29.0, 18.5), (35.0, 18.5), (-29.0, 62.5), (35.0, 81.0))      # [Ph] a trapezoid, higher on the manifold side
+THERMOSTAT_OUTLET_V12 = ((-24.0, 21.0), (28.0, 21.0), (28.0, 67.0), (21.0, 78.0), (14.0, 76.0), (-6.0, 65.0), (-19.0, 56.0), (-24.0, 47.0))   # [Ph] the water outlet, corners well rounded
+FRONT_PAD_V12 = ((-41.0, 8.0), (37.0, 8.0), (45.0, 15.0), (47.0, 38.0), (53.0, 44.0), (77.0, 45.0), (77.0, 62.0), (67.0, 73.0), (66.0, 85.0),
+                 (52.0, 89.0), (25.0, 88.0), (8.0, 82.0), (-21.0, 78.0), (-36.0, 69.0), (-41.0, 57.0))     # [Ph] the raised machined pad round both, which also carries the front lifting bracket
+FRONT_LIFT_BOLTS_V12 = ((58.0, 81.0), (70.5, 55.5))                     # [Ph] the front lifting bracket's two holes
 HEAD_SENDER = (62.0, 38.0)              # [E] temperature gauge sender ERR2081 in the head's front end: Y, height (the catalogue lists it with the head; where is not known)
+HEAD_SENDER_TOP = (-18.0, 63.0)         # [V] (head v11, cooling v6; 2026-12-21) where it really is: upright in the bolt shelf, X, Y (his walk-round video; also on the Mahker engine). HEAD_SENDER above is the older versions' guess
+COOLANT_ADAPTOR = (-188.5, 62.0)        # [V] the coolant pipe adaptor 624091, the heater hose's tail, upright in the shelf near its rear end: X, Y
 
 
 # ---- section 8: fuel (injection pump, lift pump, injector pipes, spill return) ---------------------
@@ -454,6 +477,7 @@ AUX_BELT_X0 = AUX_BELT_X1 - AUX_BELT[0] * AUX_BELT[1]
 # unless marked.
 MANIFOLD_GASKET_T = 1.2                 # [E] ERR3785, one sheet for all eight ports
 EXHAUST_PIPE_LINE = (130.0, 280.0)      # [E] Y, height above the crank of the two exhaust pipes' straight runs: under the inlet runners' bends, outboard of their lower studs' nuts
+EXHAUST_PIPE_LINE_V9 = (166.0, 324.0)   # [V] (manifolds v9, 2026-12-21) where they really run: level with the ports; circles fitted to the video's points on both pipes (Y 161 to 168, 324)
 TURBO_AXIS = (160.0, 190.0)             # [P+E] Y, height above the crank of the turbo's shaft (RR4213: under the middle of the exhaust manifold)
 TURBO_TURBINE_X = 0.0                   # [P+E] the turbine wheel under the middle of ports 4 and 5
 INLET_PLENUM = (-232.0, 195.0, 104.0, 174.0, 362.0, 432.0)   # [P+E] the inlet manifold's box: X from, to; Y from, to; height from, to (above the crank)

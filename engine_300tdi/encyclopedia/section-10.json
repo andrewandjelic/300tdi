@@ -14,7 +14,7 @@
   "alternator;5": "A shield between the alternator and the hot exhaust manifold behind it.",
   "alternator;6": "Nuts and washers that hold the cables on the alternator's terminals.",
   "alternator;7": "The nut on the alternator's D terminal, which carries the charge warning light's wire.",
-  "alternator;900": "The alternator's ribbed pulley. The later, smaller 49 mm pulley spins the alternator faster, which helps it charge at idle; it goes with the 1580 mm belt.",
+  "alternator;900": "The alternator's ribbed pulley. This is the early 61 mm pulley, which goes with the 1595 mm belt. Later engines have a smaller 49 mm pulley, which spins the alternator faster and helps it charge at idle, with a 1580 mm belt.",
   "power-steering-pump;1": "The power steering pump. Turned by the ancillary belt, it pumps hydraulic fluid to the steering box to take most of the effort out of turning the wheel.",
   "power-steering-pump;2": "The bracket that holds the power steering pump to the front of the water pump housing.",
   "power-steering-pump;3": "Screws that hold the power steering pump to its bracket.",
@@ -23,15 +23,17 @@
   "power-steering-pump;6": "Bolts that hold the pulley to the power steering pump's shaft."
  },
  "notes": {
-  "coolant-pump;9": "Drawn as its fixed part, arm, pulley and pulley bolt, from the owner's photos of the front of his engine; the sizes are estimates. The arm is set to the angle at which the belt comes out at its catalogue length of 1580 mm.",
-  "cooling-fan-belt;5": "Its route is the one the catalogue's drawing shows, and it is drawn with its seven ribs sitting in the pulleys' grooves. Its length, measured along the belt's cord line, is 1580 mm, set by the tensioner's arm.",
-  "alternator;1": "Drawn as its parts: the two finned end brackets, the stator between them, the windings and rotor that show through the slots, the fan inside, four through bolts, the rear cover, the shaft and the pulley's nut. The shape follows the owner's photo of his alternator; the sizes are estimates. It hangs from the water pump housing on its long bolt, as in that photo, and where it sits was measured on his two photos of the belt drive (December 2026).",
-  "alternator;3": "The bolt is not drawn: what it screws into is not known. The ear it goes through is drawn low on the alternator's front bracket.",
+  "coolant-pump;9": "Drawn as its fixed part, arm, pulley and pulley bolt, from photos of the bare part. Its size and place were measured in a video of the owner's engine.",
+  "cooling-fan-belt;5": "Drawn as the early 1595 mm belt, which matches the pulleys measured on the owner's engine: laid round them, the drawn belt comes out within 1 percent of that length. Its route is the one the catalogue's drawing shows, with its seven ribs sitting in the pulleys' grooves.",
+  "alternator;1": "Drawn as the owner's type: two slotted, finned end brackets with the fan inside. The outside follows his photo and two photos of other engines; the insides are guesses. Its place was measured in a video of his engine.",
+  "alternator;3": "It goes into a tapped hole in the front of the water pump housing's leg.",
   "alternator;5": "Drawn over the top of the alternator on the manifold side. Where it sits is a guess.",
-  "power-steering-pump;1": "Drawn as its body, shaft and outlet union. The shape is an estimate. One of the owner's photos puts it where it is drawn, another about 35 mm higher; it cannot be drawn higher without running into the block's water inlet and its bolts, so that is still to check.",
-  "power-steering-pump;2": "Its shape is an estimate.",
-  "power-steering-pump;4": "Three of the four are drawn: in the model the water pump housing's arm covers the fourth fixing point, so where the fourth bolt goes is still to check.",
-  "power-steering-pump;5": "Drawn from the owner's photos: a dished pressing with its three bolts round the end of the pump's shaft. The sizes are estimates."
+  "power-steering-pump;1": "Drawn from seven photos of the bare pump, good to about 2 mm across and 4 mm along. A rear bolt to the water pump housing is a guess.",
+  "power-steering-pump;2": "Drawn from three photos of the bare bracket, within about 1.5 mm: a 6 mm steel claw with seven holes.",
+  "power-steering-pump;4": "Into the four tapped holes in the water pump housing's leg.",
+  "power-steering-pump;5": "Drawn from the owner's photos: a dished pressing with its three bolts round the end of the pump's shaft. The sizes are estimates.",
+  "alternator;6": "Taken to be nuts on the heat shield's studs.",
+  "alternator;7": "Taken to be the heat shield's fourth nut."
  },
  "parts": {
   "alternator stator": "The alternator's middle: the fixed windings where the charging current is made, clamped between the two end brackets.",

@@ -105,3 +105,25 @@ The FeatureScript-only lessons (syntax, Onshape API quirks) stay in
 - **Follow the air after the outlet too:** what it meets next (glass, a void, the dash top) decides
   whether the design works.
 
+- **bd_warehouse threads come as one solid per turn; fuse each piece straight into the body**
+  (`fittings.fuse_thread`). Fusing the pieces to each other first, or using "fade" at both ends,
+  made the whole thread vanish with no error and the volume unchanged (2026-12-17, NPT adapter).
+  Always check a threaded part's volume went up by about the thread's own volume.
+
+## Printed female threads droop on their 60 degree undersides (aquarium adapter, 2026-12-18)
+A female NPT/metric thread printed axis-up has each ridge's underside hanging 60 degrees from vertical.
+In ASA that printed as loose strands on one side of the bore, even with 0.5 mm flat crests and 0.16 mm
+layers (v3, v6). Use `fittings.npt_female_thread_printable` (bd_warehouse Thread with `apex_offset`):
+standard top flank, 45 degree underside. Run the mouth's 45 degree lead-in chamfer inside the ridge
+crests, or it leaves a flat ledge in mid-air at the thread start. A hand-made helix `sweep` of the
+profile was a valid solid but would not fuse into the body (the fuse silently dropped it).
+- **Surface texture = relief on a face that prints on the bed** (VHS box v7, 2026-12-18). Hatching,
+  holes and text recessed 0.4 mm (two 0.2 layers) into a bed face come out at first-layer sharpness,
+  and a textured plate adds the moulded grain round them. Grid ribs 0.8 mm (two lines) and cells
+  about 6 x 2.6 mm print clean; recessed bold text needs 4.5 mm size or more (3.2 mm blobs). Text on a
+  bed face is modelled as seen from outside the finished part (mirror it for an underside). Check by
+  drawing the sliced first layer: `.claude/skills/print-pack/scripts/first_layer.py plate_1.gcode out.png`
+  (handles Orca's arc moves; get the gcode with slice_check.py --keep DIR).
+- **A whole `Sphere` does not mesh closed** (2026-12-21, thermostat elbow): its STL comes out open at every
+  tolerance, and so does anything it is fused into. For a ball-shaped end use a cylinder and fillet its end
+  edge at a little under the radius.

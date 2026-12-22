@@ -30,7 +30,7 @@
   "vacuum-pump;4": "A bracket under one of the vacuum pump's bolts that holds the wiring harness."
  },
  "notes": {
-  "flywheel-clutch;1": "Drawn from sellers' photos of the housing from both sides and from photos of an engine from behind. The six bolts from behind are where those photos show their heads; the starter's boss is where a photo from behind puts the starter's opening. The shape of the casting and every size are estimates.",
+  "flywheel-clutch;1": "Drawn from photos of the bare housing from both sides. The opening, the rim and the bolt positions are measured; wall and rib depths are guesses. The bell is drawn about 6 % wider than the photos say, because the model's ring gear would not fit inside it otherwise.",
   "flywheel-clutch;2": "Nine studs evenly spread round the rim. How they are spaced is an estimate.",
   "flywheel-clutch;3": "Which of the starter's three fixings is the stud is a guess.",
   "flywheel-clutch;4": "Where it sits and its thread are estimates.",
@@ -38,10 +38,10 @@
   "flywheel-clutch;7": "Drawn under the two harness brackets. Where they really go is not known.",
   "flywheel-clutch;8": "Drawn under two of the bolts from the front, reaching outward past the edge of the block's flange. Where they really go is not known.",
   "cylinder-block;10": "Which two of the housing's bolts they sit round is a guess.",
-  "starter-motor;1": "Drawn as its parts from the sellers' listings (2.2 kW, a 9-tooth pinion, a 92 mm spigot, three fixings). Every size inside is an estimate. Its axis is where a 9-tooth pinion meets the 103-tooth ring gear, at the angle a photo of a housing from behind shows: about 36 degrees up on the manifold side. There it runs under the turbocharger, and in the model the turbo's compressor housing comes down into the starter's space by about 30 mm. One of the two is in the wrong place; a photo of the starter under the turbo would settle which.",
-  "starter-motor;6": "Drawn on top of the motor. Which way round the motor the solenoid really faces is a guess.",
-  "vacuum-pump;1": "Drawn from sellers' photos: a flange over the block's opening, a body, a round ribbed cover with six screws and two hose spigots on its face, the plunger and its spring inside. The sizes are estimates. The plunger's tip stops just short of the camshaft's eccentric.",
-  "vacuum-pump;2": "Four are drawn. The opening has six holes and the catalogue lists five bolts, but the model's breather drain hose and pipe, whose routes are guesses, run down over the two front holes. Which hole the fifth bolt takes is still to check.",
+  "starter-motor;1": "Its outside is drawn from photos of the bare motor. Every size inside is a guess. Its place is where a 9-tooth pinion meets the 103-tooth ring gear.",
+  "starter-motor;6": "Drawn beside the motor's body, as photos show.",
+  "vacuum-pump;1": "Drawn from photos of the bare pump: a pocketed flange over the block's opening, a round body and a larger head with a screwed cover, and a side chamber with the valve's nozzle. Its insides are guesses. The plunger's foot stops just short of the camshaft's eccentric.",
+  "vacuum-pump;2": "In the flange's holes, whose places were measured on bare blocks and on the bare pump, within about 2 mm of each other. The opening has six holes and the catalogue lists five bolts.",
   "vacuum-pump;4": "Where it goes and its shape are guesses."
  },
  "parts": {
