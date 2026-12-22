@@ -374,6 +374,9 @@ SIDE_OPENING_FACE_V15 = (118.0, 97.0, 82.0, 63.0)    # [Ph] machined frame: leng
 SIDE_BOLTS_FRONT_V15 = ((-48.5, 26.3), (48.5, 26.3), (-48.5, -26.3), (48.5, -26.3), (3.5, 38.0), (-13.0, -38.0))    # [Ph] six M8 holes from its middle, +/- 1.5
 SIDE_BOLTS_REAR_V15 = ((-48.5, 26.3), (48.5, 26.3), (-48.5, -26.3), (48.5, -26.3), (-13.0, 38.0), (3.5, -38.0))     # [Ph] the same pattern upside down
 LIFT_PUMP_FACE_V15 = (-155.0, 2.0, 188.0, 23.0, 178.0)   # [Ph] the lift pump's face: Y (23 further out than the side openings' faces), X, height of its two studs, half their spacing, height of the lever's slot
+LIFT_PUMP_FACE_V16 = (-155.0, 1.3, 185.3, 22.7)   # [Ph] v16: the same, read on its own face in photos 23 and 09 (they agree to 1 mm): Y, X, height of the studs, half their spacing
+LIFT_PUMP_OUTLINE_V16 = ((-22.7, 0.0, 10.5), (22.7, 0.0, 10.5), (0.0, 16.2, 11.0), (0.0, -28.5, 13.8))   # [Ph] the face's outline: circles (X, height from the studs, radius) with straight tangents
+LIFT_PUMP_SLOT_V16 = (-8.6, 11.6, 157.0, 201.0)   # [Ph] the slot the pump's arm goes in through: X from, to, height from, to (v15: 13 x 32)
 BLOCK_FRONT_HOLE_DEPTH = 22.0           # [E] depth of those two tapped holes in the block's front face
 WATER_PUMP = (177.0, 312.0)             # [P] water pump shaft, +/- 15: beside the head, outside the block's width
 BELT_TENSIONER_PAD = (-10.0, 285.0)     # [P] round pad on the pump housing that carries the ancillary belt tensioner (the tensioner comes with section 10)
@@ -404,7 +407,13 @@ COOLANT_ADAPTOR = (-188.5, 62.0)        # [V] the coolant pipe adaptor 624091, t
 # everything below is measured along it from the nozzle tip, off the sharp photo, scaled by the
 # 7 mm nozzle the sealing washer fits [C]. +/- 5 % on the lengths.
 INJECTOR_D = 17.0                       # [P] body and nozzle nut
+INJECTOR_LEAN_V14 = 19.5                # [Ph + V] the lean from head v14 and fuel v9 on (INJECTOR_LEAN, 22.5, is what head v10 to v13 and fuel v5 to v8 had). The pipes enter their
+#   nuts at Y -61 +/- 1, 166 to 170 above the head's face, in four photos of two engines, and the walk-round video has the nuts at Y -62 to -64. The
+#   joint face is 20 higher than those versions had it, so the injector passes the scallop's end (Y -40) well further out.
 INJECTOR_L = 181.0                      # [P] nozzle tip to the end of the pipe thread
+INJECTOR_L_V14 = 179.0                  # [Ph] head v14, fuel v9: measured again along a seller's photo (its 7 mm nozzle and 17 mm body give the scale):
+INJECTOR_BANJO_V14 = (152.3, "M6")      #   length, spill hole,
+INJECTOR_THREAD_V14 = (164.5, 14.0)     #   where the pipe thread starts and its diameter (twice the nozzle's)
 INJECTOR_NOZZLE_L = 26.5                # [P] nozzle standing out of the nozzle nut (the sealing washer sits against the nut's end)
 INJECTOR_NUT = (35.0, 66.5, 69.5)       # [P] nozzle nut: end of its hexagon, its top end, top of the collar above it
 INJECTOR_HOLES = (94.0, 4.5)            # [P] two small cross holes in the body: where, diameter

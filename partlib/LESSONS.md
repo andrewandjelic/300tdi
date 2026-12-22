@@ -127,3 +127,12 @@ profile was a valid solid but would not fuse into the body (the fuse silently dr
 - **A whole `Sphere` does not mesh closed** (2026-12-21, thermostat elbow): its STL comes out open at every
   tolerance, and so does anything it is fused into. For a ball-shaped end use a cylinder and fillet its end
   edge at a little under the radius.
+
+## Sculpted castings with `partlib.casting` (2026-12-22)
+- **CAD fillets cannot make a rough casting.** Dozens of ribs meeting at odd angles fail or look like stuck-on strips. Sculpt the outside with
+  `casting.Casting`, soften it as a whole, then cut every machined face, bore and hole with build123d shapes. A 480 mm block takes 20 to 30 s.
+- **Leave 2 to 3 mm of stock on machined faces** in the skin and plane it off exactly, or the face keeps the grid's roundness at its edge.
+- **Ribs come from pockets:** draw the pockets between the ribs, their mouths exact at the rib tops (`exact=`), walls leaning 15 to 40 degrees. A rib
+  narrower than twice the `convex` radius disappears.
+- **Letters that touch themselves leave the mesh open.** Use `casting.raised` for cast lettering.
+- **A check that prints nothing has not passed.** An open mesh is skipped by the clash test, and a filter that hides "0 problems" also hides the totals line.

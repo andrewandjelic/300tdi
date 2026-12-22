@@ -69,7 +69,7 @@ SYSTEMS = [
          about="The turbocharger's turbine, spun by the exhaust, drives a compressor that pushes air through the intercooler into the "
                "inlet manifold; a wastegate caps the boost, and a pipe tells the injection pump how much boost there is."),
     dict(id="cooling", name="Cooling", sections=[7], diagrams=["coolant-pump", "cooling-fan-belt", "thermostat-housing"],
-         names=[r"core plug", r"^(jacket plug|coolant drain plug|head gasket)"],
+         names=[r"core plug", r"^(coolant drain plug|head gasket)"],
          about="The water pump pushes coolant through the jackets in the block and head; the thermostat holds it back "
                "until the engine is warm, then sends it to the radiator."),
     dict(id="belt", name="Belt drive", sections=[10], diagrams=["alternator", "power-steering-pump"],

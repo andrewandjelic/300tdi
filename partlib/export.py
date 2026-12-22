@@ -91,6 +91,8 @@ def save(name, shape, folder, step=True, stl=True, tolerance=0.01, angular_toler
     """
     from build123d import export_step, export_stl
 
+    if hasattr(shape, "trimesh"):
+        return _save_mesh(name, shape, folder)
     solids = shape.solids()
     if not solids:
         raise RuntimeError(f"{name}: no solid to save")
@@ -110,6 +112,19 @@ def save(name, shape, folder, step=True, stl=True, tolerance=0.01, angular_toler
     print(f"{name:24s} {info['volume_cm3']:8.3f} cm3   "
           f"X {b[0]:.2f}..{b[3]:.2f}  Y {b[1]:.2f}..{b[4]:.2f}  Z {b[2]:.2f}..{b[5]:.2f}{note}")
     return info
+
+
+def _save_mesh(name, shape, folder):
+    """Write a partlib.casting.MeshSolid. It is a mesh, so there is an STL and no STEP."""
+    pieces = shape.solids()
+    if not shape.is_valid or len(pieces) != 1:
+        raise RuntimeError(f"{name}: the mesh is not one closed solid ({len(pieces)} pieces)")
+    m = pieces[0].trimesh()
+    os.makedirs(folder, exist_ok=True)
+    m.export(os.path.join(folder, name + ".stl"))
+    b = [round(float(v), 3) for v in m.bounds.ravel()]
+    print(f"{name:24s} {shape.volume / 1000:8.3f} cm3   X {b[0]:.2f}..{b[3]:.2f}  Y {b[1]:.2f}..{b[4]:.2f}  Z {b[2]:.2f}..{b[5]:.2f}   (mesh, {len(m.faces)} triangles, no STEP)")
+    return {"name": name, "solids": 1, "volume_cm3": round(shape.volume / 1000.0, 3), "bbox": b}
 
 
 def only():

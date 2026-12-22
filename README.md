@@ -14,10 +14,11 @@ Defender, the Discovery and the Range Rover Classic from 1994. This one is drawn
 from the one in a 1995 Defender 90, except the turbo: that engine has a TurboTechnics replacement, and
 the model draws it.
 
-**Status: all 10 sections drawn, 1,068 parts.** The turbo, the pulleys and the rocker cover were
+**Status: all 10 sections drawn, 1,070 parts.** The turbo, the pulleys and the rocker cover were
 placed from a walk-round video of the engine, by lining the video up with the model. In December 2026
 most of the outside castings were redrawn from photos of the bare parts, several photos of each solved
-together so that sizes could be measured, typically to 2 or 3 mm. A few small
+together so that sizes could be measured, typically to 2 or 3 mm. The block, the
+cylinder head and the inlet manifold are sculpted to look like sand castings. A few small
 catalogue parts are not drawn yet; the parts ledger lists them.
 
 ## What it is for

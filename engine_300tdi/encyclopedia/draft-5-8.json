@@ -192,8 +192,7 @@
     "pump rear plate": "A plate on the injection pump where its support bracket is fixed.",
     "pump stop solenoid boot": "A rubber boot over the stop solenoid's electrical terminal, keeping water and dirt off the connection.",
     "fuel feed pipe end": "The end of the fuel feed pipe that brings filtered fuel from the fuel filter to the injection pump. Its banjo eye is clamped to the pump's inlet by a hollow banjo bolt, with a copper washer each side.",
-    "jacket plug": "A small plug that closes a hole in the cylinder block's water jacket. Holes like this are left from casting or machining and are sealed afterwards.",
-    "skirt plug": "A small plug that closes a hole in the cylinder block's skirt, the lower walls of the block around the crankshaft."
+    "fuel lift pump lever cap": "The red plastic cap on the end of the lift pump's hand lever. Working the lever by hand pumps fuel up to the filter after the system has been opened."
   },
   "sections": {
     "5": "The timing case at the front of the engine holds the toothed belt that turns the camshaft and the injection pump in step with the crankshaft, both at half engine speed. The timing gear housing bolts to the block and carries the oil pump, the front oil seals, the belt's tensioner and idler, and the injection pump on its back face. The camshaft and pump gears bolt to their hubs through slotted holes, so the valve and injection timing can be set exactly whenever a belt is fitted. The front cover closes the dry belt case against dirt and water and also carries the bearing for the cooling fan's pulley.",

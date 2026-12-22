@@ -1,7 +1,7 @@
 ﻿section,section name,catalogue diagram,ref,part number,older numbers,name,quantity,applies to,status,model parts,drawn,remark
 1,block,cylinder-block,1,ERR6242,ERR1919,Cylinder block with its five main caps,1,,modelled,cylinder block | main cap ?,6 of 6,
 1,block,cylinder-block,2,501593,,Ring dowel round each main cap bolt,10,,modelled,main cap dowel *,10 of 10,where they sit is from the catalogue's drawing; the size is an estimate
-1,block,cylinder-block,3,ERC4996,,Core plug,6,,partly (4 of 6),core plug ? | block front core plug,4 of 6,three on the manifold side and one in the front face (its hole is drawn 44 mm against the plug's 52: to check on an engine); where the other two sit is not known
+1,block,cylinder-block,3,ERC4996,,Core plug,6,,modelled,core plug ? | block front core plug,6 of 6,"three on the manifold side, one in the front face, two in the rear face (behind the camshaft, and level with the front one): seen in photos of a bare block and of a complete engine from behind; the front one and its twin at the rear are drawn 44 mm against the plug's 52"
 1,block,cylinder-block,4,ETC8442,,"Camshaft bearing, front",1,,modelled,cam bearing 1,1 of 1,
 1,block,cylinder-block,5,90519055,,"Camshaft bearing, rear",3,,modelled,cam bearing [234],3 of 3,
 1,block,cylinder-block,6,ETC8074,,Main cap bolt,8,,modelled,main cap bolt [1-6] | main cap bolt 9 | main cap bolt 10,8 of 8,
@@ -10,7 +10,7 @@
 1,block,cylinder-block,9,247127,,"Plug, cylinder block oil way",2,,partly (1 of 2),front gallery plug 1,1 of 2,the drawing shows both at the front end; the one seen in photos is drawn
 10,ancillaries and mounts,cylinder-block,10,FRC2482,,"Ring dowel, 15.0 mm",2,,"modelled, to check",flywheel housing dowel ?,2 of 2,"on the rear face (the drawing): they locate the flywheel housing and come with it; drawn round two of the six bolts from behind (ancillaries v4, block v14's counterbores): which two is a choice"
 1,block,cylinder-block,11,ETC4922,,"Plug, gallery pipe",2,,missing,,,"the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now"
-1,block,cylinder-block,12,ERR5034,,"Plug, camshaft blanking",3,,missing,,,"a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as ""jacket plug"""
+1,block,cylinder-block,12,ERR5034,,"Plug, camshaft blanking",3,,"modelled, to check",camshaft blanking plug ?,3 of 3,rubber plugs in the three small holes along the sloping top of the cam housing: a photo of a bare block shows two in place and the third hole open
 1,block,cylinder-block,13,ETC8352,,"Ring dowel, head to block",2,,"modelled, to check",head dowel ?,2 of 2,which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block
 1,block,cylinder-block,14,ERR913,,Side seal of the rear main cap (T seal),2,,modelled,T seal ?,2 of 2,in a groove down each side of the rear cap; its section is an estimate
 1,block,cylinder-block,15,ERR4179 / LUF100430,ERR6818,Crankshaft rear oil seal with its housing,1,ERR4179: to engine 16L39342A; LUF100430: from VIN WA138480 (1998),modelled,rear oil seal | rear oil seal housing,2 of 2,
@@ -101,7 +101,7 @@
 4,head,cylinder-head,3,ERR2396,,"Insert, inlet valve seat",4,from engine 16L00088L,modelled,inlet seat insert ?,4 of 4,
 4,head,cylinder-head,4,ERR3753,,"Insert, exhaust valve seat",4,,modelled,exhaust seat insert ?,4 of 4,
 4,head,cylinder-head,5,525497,,Core plug,1,,modelled,head core plug,1 of 1,
-4,head,cylinder-head,6,524765,,Core plug,1,,"modelled, to check",head rear core plug,1 of 1,in the rear end face (a seller); where on that face is a guess
+4,head,cylinder-head,6,524765,,Core plug,1,,modelled,head rear core plug,1 of 1,"in the rear end, low and a little to the pump side, between the two bosses for the lifting bracket (two photos, about 4 mm)"
 4,head,cylinder-head,7,TE108052,TE108051L,"Stud, M8 x 25",2,,"modelled, to check",manifold stud [78],2 of 2,"which of the eleven holes take the two M8 studs is reasoned from where the ports lie, not known"
 4,head,cylinder-head,8,TE110071,,"Stud, M10 x 35",10,,partly (7 of 10),manifold stud [1-6] | manifold stud 9,7 of 10,"seven are drawn, the ones that hold the exhaust manifold; where the other three go is not known"
 4,head,cylinder-head,9,ETC8808,,"Bolt, cylinder head",4,,"modelled, to check",head bolt 1[1-4],4 of 4,four M10 x 117 and four M12 x 100 are drawn; which is ETC8808 and which ETC8810 is not confirmed
@@ -113,7 +113,7 @@
 4,head,cylinder-head,15,WA104002,WA104001L,"Washer, M4, plain",4,,modelled,glow plug washer ?,4 of 4,
 4,head,cylinder-head,16,WE104001L,,"Washer, M4, shakeproof",4,,modelled,glow plug lock washer ?,4 of 4,drawn as a second plain washer
 4,head,cylinder-head,17,ETC8847,,Glow plug,4,,modelled,glow plug ?,4 of 4,
-4,head,cylinder-head,18,ETC8036,,Rear lifting bracket,1,,"modelled, to check",rear lifting bracket,1 of 1,"a zinc plate with an oval eye on the head's rear face, pump side, placed from the photo check of 2026-12-10 (eye within about 3 mm in two photos); where its two bolts sit is an estimate"
+4,head,cylinder-head,18,ETC8036,,Rear lifting bracket,1,,modelled,rear lifting bracket,1 of 1,"a flat zinc plate on two square bosses set diagonally on the head's rear end; the bosses placed from two photos (about 4 mm), the eye from the photo check of 2026-12-10"
 4,head,cylinder-head,19,FS108256,FS108257L,"Bolt, M8 x 25, flanged",2,,modelled,rear lifting bracket bolt ?,2 of 2,
 10,ancillaries and mounts,cylinder-head,20,CP108251L,,P clip,1,,to do,,,
 10,ancillaries and mounts,cylinder-head,21,PRC2979,,"Clipping bracket, steel",1,,to do,,,
@@ -248,7 +248,7 @@
 7,cooling,thermostat-housing,10,AMR1425 / AMR3321,,"Temperature sensor, green",1,AMR1425: VIN XA159807 to 6A999999 (1999 to 2006); AMR3321: VIN MA939976 to WA159806 (1995 to 1998),modelled,temperature sensor,1 of 1,
 7,cooling,thermostat-housing,900,ERR3479,ERR4821,Thermostat housing,1,,duplicate,,,second listing of ref 1
 7,cooling,thermostat-housing,901,PRC3359 / PRC3505,,"Thermostat switch, green",1,,variant,,,the fan switch of cars with air conditioning
-8,fuel,fuel-pump,1,ERR5057,,Fuel lift pump with its insulating block,1,,modelled,fuel lift pump | lift pump spacer,2 of 2,the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes
+8,fuel,fuel-pump,1,ERR5057,,Fuel lift pump with its insulating block,1,,modelled,fuel lift pump | fuel lift pump lever cap | lift pump spacer,3 of 3,the red cap on the hand lever belongs to the pump; the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes
 8,fuel,fuel-pump,2,ERR2028,,"Gasket, fuel lift pump",1,,"modelled, to check",lift pump gasket ?,2 of 2,"the drawing shows a gasket each side of the insulating block, the list has one"
 8,fuel,fuel-pump,3,1372612,FS108307L,"Bolt, M8 x 30, flanged",2,,modelled,lift pump bolt ?,2 of 2,
 8,fuel,injection-pump,1,ERR4046 / ERR4046E / ERR4419 / ERR4419E,,Fuel injection pump (Bosch VE) with its drive hub and nut,1,ERR4046: with EGR; ERR4046E: with EGR; ERR4419: without EGR; ERR4419E: without EGR,"modelled, to check",injection pump | injection pump hub | pump hub nut | pump governor cover* | pump compensator * | pump throttle * | pump full load screw* | pump idle screw* | pump max speed screw* | pump timing cover * | pump delivery valve ? | pump rear plate | pump nameplate | pump distributor head | pump distributor plug | pump head screw ? | pump housing screw | pump overflow bolt | pump overflow washer | pump rear plate screw ? | pump boost pipe | pump boost pipe bolt | pump boost pipe washer ?,68 of 68,"drawn as the pump without EGR; its outside from ten photos of bare pumps (fuel v7), measured to about 1.5 mm; the governor cover, the boost compensator and the throttle linkage part by part; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. The short boost pipe on top is a guess. How far it leans (41 degrees) is an open point: its flange holes and one engine photo say 37 to 38"
@@ -274,7 +274,7 @@
 8,fuel,injection-pump,21,ERC9404,,Harness bracket,1,,"modelled, to check",harness bracket,1 of 1,under the outer flange nut; shape from the catalogue's drawing
 8,fuel,injection-pump,22,ERR894,,"Washer, copper",2,,modelled,pump banjo washer [34],2 of 2,
 8,fuel,injection-pump,23,ERR1125 / ERR886,,Banjo bolt of the pump's return union,1,,"modelled, to check",pump return banjo bolt,1 of 1,it holds the end of the injectors' spill return pipe; where the union sits is an estimate
-8,fuel,injectors-pipes,1,MJN100910,,"Pipe, spill return",1,from engine 16L77713B,"modelled, to check",spill return pipe,1 of 1,"hose between a banjo eye on each injector, in shallow arches, and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it dips under the breather cyclone's fixing and rises over the crankcase breather hose"
+8,fuel,injectors-pipes,1,MJN100910,,"Pipe, spill return",1,from engine 16L77713B,"modelled, to check",spill return pipe,1 of 1,"hose between a banjo eye on each injector, in arches (lower than in the photos, to fit under the plastic top cover), and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it rises over the crankcase breather hose and the breather cyclone's arm"
 8,fuel,injectors-pipes,2,STC1694,,"High pressure pipe, cylinder 1",1,,"modelled, to check",injector pipe 1,1 of 1,"pipes 1 and 2 drop side by side in front of the lift pump and run back level to the pump, their bends located from two photos to about 15 mm (section 8 v6); the four lengths agree to 5 %"
 8,fuel,injectors-pipes,3,STC1695,,"High pressure pipe, cylinder 2",1,,"modelled, to check",injector pipe 2,1 of 1,see cylinder 1
 8,fuel,injectors-pipes,4,STC1696,,"High pressure pipe, cylinder 3",1,,"modelled, to check",injector pipe 3,1 of 1,see cylinder 1
@@ -286,7 +286,7 @@
 4,head,injectors-pipes,10,FN108046,FN108047L,"Nut, M8, flanged",4,,modelled,injector clamp nut ?,4 of 4,
 8,fuel,injectors-pipes,11,STC1738,,Pipe clip,2,,"modelled, to check",pipe clip [12],2 of 2,folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
 8,fuel,injectors-pipes,12,STC1739,,Pipe clip,2,,"modelled, to check",pipe clip [34],2 of 2,folded steel strap round two pipes with a bolt and nut; where the clips sit is an estimate
-4,head,injectors-pipes,13,ERR3468,,Roll pin,4,,modelled,injector roll pin ?,4 of 4,under the heel of each injector clamp (the drawing); size estimated
+4,head,injectors-pipes,13,ERR3468,,Roll pin,4,,modelled,injector roll pin ?,4 of 4,under the heel of each injector clamp (the drawing); size from photos
 4,head,injectors-pipes,14,ERR4621,,"Washer, sealing, injector to cylinder head",4,,modelled,injector washer ?,4 of 4,
 8,fuel,injectors-pipes,15,DCP7384L,,Cable clip,1,,missing,,,
 8,fuel,injectors-pipes,900,ERR1304,,"Washer, sealing",8,,duplicate,,,second listing of ref 9
@@ -334,8 +334,8 @@
 1,block,engine-breather,5,79027,,"Bolt, M8 x 25",1,,"modelled, to check",breather baffle bolt,1 of 1,taken to be the bolt that holds the baffle to the cover
 9,"manifolds, turbo and breather",engine-breather,6,LLH500170,ERR3084 / ERR7340,Crankcase breather hose,1,,"modelled, to check",crankcase breather hose,1 of 1,"from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short"
 9,"manifolds, turbo and breather",engine-breather,7,CN100258L,,"Hose clip, 25 mm",2,,modelled,crankcase breather hose clip ?,2 of 2,
-9,"manifolds, turbo and breather",engine-breather,8,ERR1471,,Oil separator (breather cyclone),1,,"modelled, to check",breather cyclone | breather cyclone outlet,2 of 2,"black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed by the photo check of 2026-12-10 (about 10 mm); how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen"
-9,"manifolds, turbo and breather",engine-breather,9,FB106111L,,"Bolt, M6 x 55, flanged",1,,"modelled, to check",breather cyclone bolt,1 of 1,"through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen"
+9,"manifolds, turbo and breather",engine-breather,8,ERR1471,,Oil separator (breather cyclone),1,,"modelled, to check",breather cyclone | breather cyclone outlet,2 of 2,"black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed from three photos (manifolds v13); its spigot goes into the hood on the rocker cover, the bolt beside it (seen in photos of the bare cover)"
+9,"manifolds, turbo and breather",engine-breather,9,FB106111L,,"Bolt, M6 x 55, flanged",1,,"modelled, to check",breather cyclone bolt,1 of 1,through a sleeve on the canister into the tapped hole beside the port in the cover's hood (photos of the bare cover)
 9,"manifolds, turbo and breather",engine-breather,10,LLH500190,ERR1351,Drain hose from the cyclone,1,,"modelled, to check",breather drain hose,1 of 1,"down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate"
 9,"manifolds, turbo and breather",engine-breather,11,CN100208L,,"Hose clip, 20 mm",2,,modelled,breather drain hose clip ?,2 of 2,
 9,"manifolds, turbo and breather",engine-breather,12,LLH500200,ERR4926,"Hose, cyclone to air cleaner",1,,outside the plan,,,hose from the cyclone to the air cleaner: it leaves the engine

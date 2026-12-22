@@ -21,10 +21,10 @@ One row is one place on the engine: old and new part numbers, early and late eng
 
 | section | places | modelled | modelled, to check | partly | missing | to do | unclear | variant | duplicate | outside the plan | not a part |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 block (built) | 22 | 15 | 3 | 2 | 2 |  |  |  |  |  |  |
+| 1 block (built) | 22 | 16 | 4 | 1 | 1 |  |  |  |  |  |  |
 | 2 crank and pistons (built) | 30 | 22 | 1 |  |  |  |  |  | 1 | 5 | 1 |
 | 3 valve gear (built) | 33 | 30 | 2 |  |  |  |  |  | 1 |  |  |
-| 4 head (built) | 36 | 24 | 9 | 1 | 2 |  |  |  |  |  |  |
+| 4 head (built) | 36 | 26 | 7 | 1 | 2 |  |  |  |  |  |  |
 | 5 timing case (built) | 45 | 35 | 6 | 1 |  |  |  |  | 2 |  | 1 |
 | 6 oil system (built) | 42 | 33 | 6 |  | 1 |  |  |  | 1 |  | 1 |
 | 7 cooling (built) | 36 | 22 | 8 | 1 | 3 |  |  | 1 | 1 |  |  |
@@ -32,18 +32,16 @@ One row is one place on the engine: old and new part numbers, early and late eng
 | 9 manifolds, turbo and breather (built) | 46 | 21 | 16 |  | 2 |  |  | 3 | 2 | 2 |  |
 | 10 ancillaries and mounts (partly built) | 65 | 23 | 19 | 1 |  | 5 |  |  |  | 17 |  |
 |  not engine parts | 4 |  |  |  |  |  |  |  |  |  | 4 |
-| all | 393 | 237 | 83 | 6 | 11 | 5 | 1 | 9 | 10 | 24 | 7 |
+| all | 393 | 240 | 82 | 5 | 10 | 5 | 1 | 9 | 10 | 24 | 7 |
 
-The model has 1068 part files; 1059 of them stand for a catalogue line.
+The model has 1070 part files; 1065 of them stand for a catalogue line.
 
 ## Not drawn in the sections already built
 
 | section | part | number | quantity | status | remark |
 |---|---|---|---|---|---|
-| 1 block | Core plug | ERC4996 | 6 | partly (4 of 6) | three on the manifold side and one in the front face (its hole is drawn 44 mm against the plug's 52: to check on an engine); where the other two sit is not known |
 | 1 block | Plug, cylinder block oil way | 247127 | 2 | partly (1 of 2) | the drawing shows both at the front end; the one seen in photos is drawn |
 | 1 block | Plug, gallery pipe | ETC4922 | 2 | missing | the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now |
-| 1 block | Plug, camshaft blanking | ERR5034 | 3 | missing | a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as "jacket plug" |
 | 4 head | Stud, M10 x 35 | TE110071 | 10 | partly (7 of 10) | seven are drawn, the ones that hold the exhaust manifold; where the other three go is not known |
 | 4 head | Drain plug | ETC5577 | 1 | missing | on top of the head in the catalogue's drawing; where exactly is not known |
 | 4 head | Washer, sealing | FRC4808 | 1 | missing | for the plug in ref 29 |
@@ -63,18 +61,17 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 
 | section | part | number | quantity | model parts | remark |
 |---|---|---|---|---|---|
+| 1 block | Plug, camshaft blanking | ERR5034 | 3 | camshaft blanking plug ? | rubber plugs in the three small holes along the sloping top of the cam housing: a photo of a bare block shows two in place and the third hole open |
 | 1 block | Ring dowel, head to block | ETC8352 | 2 | head dowel ? | which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block |
 | 1 block | Baffle, oil separator, side cover | ERR874 | 1 | breather baffle | a plain plate inside the opening: its real shape is not known |
 | 1 block | Bolt, M8 x 25 | 79027 | 1 | breather baffle bolt | taken to be the bolt that holds the baffle to the cover |
 | 2 crank and pistons | Mud flinger, crankshaft pulley | ERR2100 | 1 | mud flinger | sellers' photos show a dished ring; drawn on the pulley hub behind the pulley, over the cover's seal boss (the catalogue draws it in front); sizes estimated |
 | 3 valve gear | Washer, sealing | 273069 | 8 | guide bolt washer ? | eight washers are drawn under the guide bolts; that they are this line is a guess from the count |
 | 3 valve gear | Spacer | ERR2732 | 2 | rocker washer 1 / rocker washer 8 | at the two end pedestals (the drawing); drawn the same as the other six |
-| 4 head | Core plug | 524765 | 1 | head rear core plug | in the rear end face (a seller); where on that face is a guess |
 | 4 head | Stud, M8 x 25 | TE108052 | 2 | manifold stud [78] | which of the eleven holes take the two M8 studs is reasoned from where the ports lie, not known |
 | 4 head | Bolt, cylinder head | ETC8808 | 4 | head bolt 1[1-4] | four M10 x 117 and four M12 x 100 are drawn; which is ETC8808 and which ETC8810 is not confirmed |
 | 4 head | Bolt, cylinder head | ETC8810 | 4 | head bolt 1[5-8] | as ref 9 |
 | 4 head | Glow plug cable | AMR2425 | 1 | glow plug cable | a thin yellow lead hanging in a loop from plug to plug, as photos show it; its exact run is an estimate |
-| 4 head | Rear lifting bracket | ETC8036 | 1 | rear lifting bracket | a zinc plate with an oval eye on the head's rear face, pump side, placed from the photo check of 2026-12-10 (eye within about 3 mm in two photos); where its two bolts sit is an estimate |
 | 4 head | Front lifting bracket | ETC8031 | 1 | front lifting bracket | an upright zinc plate with a round eye on the head's front face, measured in the owner's walk-round video (head v11) |
 | 4 head | Engine top cover, with its Land Rover badge | ERR4632 | 1 | engine top cover / engine top cover badge / engine top cover badge lettering | the plastic cover over the rocker cover and the inlet manifold, on the owner's engine (not every 300Tdi has one; the web viewer shows it with its Engine cover button); shaped from his photos and the seller's photos of the bare part (Rovers North PLX339, which replaces ERR4632), sized from the parts under it: +/- 10; how it is held is reasoned |
 | 4 head | Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar) | ERR3339 / ERR3339E | 4 | injector body ? / injector nozzle nut ? / injector nozzle ? / injector needle ? / injector intermediate disc ? / injector stop sleeve ? / injector lower spring ? / injector guide piece ? / injector pressure pin ? / injector upper spring ? / injector shim ? / injector edge filter ? | drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate |
@@ -104,7 +101,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | 8 fuel | Banjo bolt of the pump's inlet union | ERR1125 | as required | pump inlet banjo bolt | where the two unions sit on the pump is an estimate; the bolt holds the end of the car's feed pipe (the pipe itself, the filter and the return to the tank are the car's, not drawn) |
 | 8 fuel | Harness bracket | ERC9404 | 1 | harness bracket | under the outer flange nut; shape from the catalogue's drawing |
 | 8 fuel | Banjo bolt of the pump's return union | ERR1125 / ERR886 | 1 | pump return banjo bolt | it holds the end of the injectors' spill return pipe; where the union sits is an estimate |
-| 8 fuel | Pipe, spill return | MJN100910 | 1 | spill return pipe | hose between a banjo eye on each injector, in shallow arches, and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it dips under the breather cyclone's fixing and rises over the crankcase breather hose |
+| 8 fuel | Pipe, spill return | MJN100910 | 1 | spill return pipe | hose between a banjo eye on each injector, in arches (lower than in the photos, to fit under the plastic top cover), and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it rises over the crankcase breather hose and the breather cyclone's arm |
 | 8 fuel | High pressure pipe, cylinder 1 | STC1694 | 1 | injector pipe 1 | pipes 1 and 2 drop side by side in front of the lift pump and run back level to the pump, their bends located from two photos to about 15 mm (section 8 v6); the four lengths agree to 5 % |
 | 8 fuel | High pressure pipe, cylinder 2 | STC1695 | 1 | injector pipe 2 | see cylinder 1 |
 | 8 fuel | High pressure pipe, cylinder 3 | STC1696 | 1 | injector pipe 3 | see cylinder 1 |
@@ -124,8 +121,8 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | 9 manifolds, turbo and breather | Turbo oil feed adaptor in the block | ETC8820 | 1 | turbo oil feed adaptor | in the hex-plugged hole low on the skirt, which block v13 leaves open for it: a reading of the catalogue and photos, not seen on an engine |
 | 9 manifolds, turbo and breather | EGR blanking plate | ERR4698 | 1 | EGR blanking plate | the owner's engine has its EGR blanked off with a plate, his exhaust temperature probe in it (the probe is drawn too, as a generic one: his is not known); the flange is on top of the turbine housing, its face tilted 40 degrees up and outboard (his walk-round video) |
 | 9 manifolds, turbo and breather | Crankcase breather hose | LLH500170 | 1 | crankcase breather hose | from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short |
-| 9 manifolds, turbo and breather | Oil separator (breather cyclone) | ERR1471 | 1 | breather cyclone / breather cyclone outlet | black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed by the photo check of 2026-12-10 (about 10 mm); how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen |
-| 9 manifolds, turbo and breather | Bolt, M6 x 55, flanged | FB106111L | 1 | breather cyclone bolt | through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen |
+| 9 manifolds, turbo and breather | Oil separator (breather cyclone) | ERR1471 | 1 | breather cyclone / breather cyclone outlet | black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed from three photos (manifolds v13); its spigot goes into the hood on the rocker cover, the bolt beside it (seen in photos of the bare cover) |
+| 9 manifolds, turbo and breather | Bolt, M6 x 55, flanged | FB106111L | 1 | breather cyclone bolt | through a sleeve on the canister into the tapped hole beside the port in the cover's hood (photos of the bare cover) |
 | 9 manifolds, turbo and breather | Drain hose from the cyclone | LLH500190 | 1 | breather drain hose | down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate |
 | 10 ancillaries and mounts | Ring dowel, 15.0 mm | FRC2482 | 2 | flywheel housing dowel ? | on the rear face (the drawing): they locate the flywheel housing and come with it; drawn round two of the six bolts from behind (ancillaries v4, block v14's counterbores): which two is a choice |
 | 10 ancillaries and mounts | Flywheel housing | ERR4723 | 1 | flywheel housing | cast bell drawn from sellers' photos of ERR4723 / HRC2491 from both sides and photos from behind (ancillaries v4): the front wall with its D-shaped opening, the bell, the rim, the starter's boss high on the manifold side, the lobe over the camshaft's end, ribs round the bottom; every size is an estimate |
@@ -149,15 +146,11 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 
 ## Model parts with no catalogue line
 
-- boost T (09 manifolds/v11)
-- exhaust temperature probe (09 manifolds/v11)
-- exhaust temperature probe cable (09 manifolds/v11)
-- fuel feed pipe end (08 fuel/v7)
+- boost T (09 manifolds/v13)
+- exhaust temperature probe (09 manifolds/v13)
+- exhaust temperature probe cable (09 manifolds/v13)
+- fuel feed pipe end (08 fuel/v9)
 - heater rail (07 cooling/v8)
-- jacket plug 1 (01 block/v15)
-- jacket plug 2 (01 block/v15)
-- jacket plug 3 (01 block/v15)
-- skirt plug (01 block/v15)
 
 ## 1 block
 
@@ -165,14 +158,14 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 |---|---|---|---|---|---|---|---|---|---|
 | cylinder-block | 1 | Cylinder block with its five main caps | ERR6242 | ERR1919 | 1 |  | modelled | 6 of 6 |  |
 | cylinder-block | 2 | Ring dowel round each main cap bolt | 501593 |  | 10 |  | modelled | 10 of 10 | where they sit is from the catalogue's drawing; the size is an estimate |
-| cylinder-block | 3 | Core plug | ERC4996 |  | 6 |  | partly (4 of 6) | 4 of 6 | three on the manifold side and one in the front face (its hole is drawn 44 mm against the plug's 52: to check on an engine); where the other two sit is not known |
+| cylinder-block | 3 | Core plug | ERC4996 |  | 6 |  | modelled | 6 of 6 | three on the manifold side, one in the front face, two in the rear face (behind the camshaft, and level with the front one): seen in photos of a bare block and of a complete engine from behind; the front one and its twin at the rear are drawn 44 mm against the plug's 52 |
 | cylinder-block | 4 | Camshaft bearing, front | ETC8442 |  | 1 |  | modelled | 1 of 1 |  |
 | cylinder-block | 5 | Camshaft bearing, rear | 90519055 |  | 3 |  | modelled | 3 of 3 |  |
 | cylinder-block | 6 | Main cap bolt | ETC8074 |  | 8 |  | modelled | 8 of 8 |  |
 | cylinder-block | 7 | Main cap bolt with a tapped head | ERR3419 |  | 2 |  | modelled | 2 of 2 | the two bolts of main cap 4: the bracket of the oil pick-up pipe bolts into their heads (the manual; which cap is from a photo) |
 | cylinder-block | 9 | Plug, cylinder block oil way | 247127 |  | 2 |  | partly (1 of 2) | 1 of 2 | the drawing shows both at the front end; the one seen in photos is drawn |
 | cylinder-block | 11 | Plug, gallery pipe | ETC4922 |  | 2 |  | missing |  | the drawing shows them at the rear end; block v3 to v12 drew one as the hex plug seen on the skirt in photos, but block v13 reads that hole as the turbo's oil feed (the feed adaptor turbocharger 16 screws in there), so neither is drawn now |
-| cylinder-block | 12 | Plug, camshaft blanking | ERR5034 |  | 3 |  | missing |  | a rubber plug (a seller); where the three go is not known. They may be the three small cup plugs drawn as "jacket plug" |
+| cylinder-block | 12 | Plug, camshaft blanking | ERR5034 |  | 3 |  | modelled, to check | 3 of 3 | rubber plugs in the three small holes along the sloping top of the cam housing: a photo of a bare block shows two in place and the third hole open |
 | cylinder-block | 13 | Ring dowel, head to block | ETC8352 |  | 2 |  | modelled, to check | 2 of 2 | which two head bolts they sit round is a choice; the manual only says two dowels are fitted in the block |
 | cylinder-block | 14 | Side seal of the rear main cap (T seal) | ERR913 |  | 2 |  | modelled | 2 of 2 | in a groove down each side of the rear cap; its section is an estimate |
 | cylinder-block | 15 | Crankshaft rear oil seal with its housing | ERR4179 / LUF100430 | ERR6818 | 1 | ERR4179: to engine 16L39342A; LUF100430: from VIN WA138480 (1998) | modelled | 2 of 2 |  |
@@ -268,7 +261,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | cylinder-head | 3 | Insert, inlet valve seat | ERR2396 |  | 4 | from engine 16L00088L | modelled | 4 of 4 |  |
 | cylinder-head | 4 | Insert, exhaust valve seat | ERR3753 |  | 4 |  | modelled | 4 of 4 |  |
 | cylinder-head | 5 | Core plug | 525497 |  | 1 |  | modelled | 1 of 1 |  |
-| cylinder-head | 6 | Core plug | 524765 |  | 1 |  | modelled, to check | 1 of 1 | in the rear end face (a seller); where on that face is a guess |
+| cylinder-head | 6 | Core plug | 524765 |  | 1 |  | modelled | 1 of 1 | in the rear end, low and a little to the pump side, between the two bosses for the lifting bracket (two photos, about 4 mm) |
 | cylinder-head | 7 | Stud, M8 x 25 | TE108052 | TE108051L | 2 |  | modelled, to check | 2 of 2 | which of the eleven holes take the two M8 studs is reasoned from where the ports lie, not known |
 | cylinder-head | 8 | Stud, M10 x 35 | TE110071 |  | 10 |  | partly (7 of 10) | 7 of 10 | seven are drawn, the ones that hold the exhaust manifold; where the other three go is not known |
 | cylinder-head | 9 | Bolt, cylinder head | ETC8808 |  | 4 |  | modelled, to check | 4 of 4 | four M10 x 117 and four M12 x 100 are drawn; which is ETC8808 and which ETC8810 is not confirmed |
@@ -280,7 +273,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | cylinder-head | 15 | Washer, M4, plain | WA104002 | WA104001L | 4 |  | modelled | 4 of 4 |  |
 | cylinder-head | 16 | Washer, M4, shakeproof | WE104001L |  | 4 |  | modelled | 4 of 4 | drawn as a second plain washer |
 | cylinder-head | 17 | Glow plug | ETC8847 |  | 4 |  | modelled | 4 of 4 |  |
-| cylinder-head | 18 | Rear lifting bracket | ETC8036 |  | 1 |  | modelled, to check | 1 of 1 | a zinc plate with an oval eye on the head's rear face, pump side, placed from the photo check of 2026-12-10 (eye within about 3 mm in two photos); where its two bolts sit is an estimate |
+| cylinder-head | 18 | Rear lifting bracket | ETC8036 |  | 1 |  | modelled | 1 of 1 | a flat zinc plate on two square bosses set diagonally on the head's rear end; the bosses placed from two photos (about 4 mm), the eye from the photo check of 2026-12-10 |
 | cylinder-head | 19 | Bolt, M8 x 25, flanged | FS108256 | FS108257L | 2 |  | modelled | 2 of 2 |  |
 | cylinder-head | 23 | Front lifting bracket | ETC8031 |  | 1 |  | modelled, to check | 1 of 1 | an upright zinc plate with a round eye on the head's front face, measured in the owner's walk-round video (head v11) |
 | cylinder-head | 24 | Bolt, M8 x 20, flanged | FS108207L |  | 2 |  | modelled | 2 of 2 |  |
@@ -297,7 +290,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | injectors-pipes | 6 | Injector (Bosch two-spring nozzle holder, listed against Bosch 0 432 193 835, opening 201 to 211 bar) | ERR3339 / ERR3339E |  | 4 |  | modelled, to check | 48 of 48 | drawn as its twelve parts (head v6). The outside is from a sharp photo of ERR3339; the layout inside follows Bosch's and VW's sectional drawings of a two-spring holder; every size inside is an estimate |
 | injectors-pipes | 7 | Clamp, fuel injector | ERR3780 |  | 4 |  | modelled | 4 of 4 |  |
 | injectors-pipes | 10 | Nut, M8, flanged | FN108046 | FN108047L | 4 |  | modelled | 4 of 4 |  |
-| injectors-pipes | 13 | Roll pin | ERR3468 |  | 4 |  | modelled | 4 of 4 | under the heel of each injector clamp (the drawing); size estimated |
+| injectors-pipes | 13 | Roll pin | ERR3468 |  | 4 |  | modelled | 4 of 4 | under the heel of each injector clamp (the drawing); size from photos |
 | injectors-pipes | 14 | Washer, sealing, injector to cylinder head | ERR4621 |  | 4 |  | modelled | 4 of 4 |  |
 
 ## 5 timing case
@@ -442,7 +435,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 
 | diagram | ref | part | number | older numbers | qty | applies to | status | drawn | remark |
 |---|---|---|---|---|---|---|---|---|---|
-| fuel-pump | 1 | Fuel lift pump with its insulating block | ERR5057 |  | 1 |  | modelled | 2 of 2 | the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes |
+| fuel-pump | 1 | Fuel lift pump with its insulating block | ERR5057 |  | 1 |  | modelled | 3 of 3 | the red cap on the hand lever belongs to the pump; the block between pump and engine is in the drawing but not sold on its own; its thickness is set so that the catalogue's M8 x 30 bolts fit the block's holes |
 | fuel-pump | 2 | Gasket, fuel lift pump | ERR2028 |  | 1 |  | modelled, to check | 2 of 2 | the drawing shows a gasket each side of the insulating block, the list has one |
 | fuel-pump | 3 | Bolt, M8 x 30, flanged | 1372612 | FS108307L | 2 |  | modelled | 2 of 2 |  |
 | injection-pump | 1 | Fuel injection pump (Bosch VE) with its drive hub and nut | ERR4046 / ERR4046E / ERR4419 / ERR4419E |  | 1 | ERR4046: with EGR; ERR4046E: with EGR; ERR4419: without EGR; ERR4419E: without EGR | modelled, to check | 68 of 68 | drawn as the pump without EGR; its outside from ten photos of bare pumps (fuel v7), measured to about 1.5 mm; the governor cover, the boost compensator and the throttle linkage part by part; the pump's own insides (governor, cam plate, plunger, timing piston) are not drawn. The short boost pipe on top is a guess. How far it leans (41 degrees) is an open point: its flange holes and one engine photo say 37 to 38 |
@@ -465,7 +458,7 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | injection-pump | 21 | Harness bracket | ERC9404 |  | 1 |  | modelled, to check | 1 of 1 | under the outer flange nut; shape from the catalogue's drawing |
 | injection-pump | 22 | Washer, copper | ERR894 |  | 2 |  | modelled | 2 of 2 |  |
 | injection-pump | 23 | Banjo bolt of the pump's return union | ERR1125 / ERR886 |  | 1 |  | modelled, to check | 1 of 1 | it holds the end of the injectors' spill return pipe; where the union sits is an estimate |
-| injectors-pipes | 1 | Pipe, spill return | MJN100910 |  | 1 | from engine 16L77713B | modelled, to check | 1 of 1 | hose between a banjo eye on each injector, in shallow arches, and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it dips under the breather cyclone's fixing and rises over the crankcase breather hose |
+| injectors-pipes | 1 | Pipe, spill return | MJN100910 |  | 1 | from engine 16L77713B | modelled, to check | 1 of 1 | hose between a banjo eye on each injector, in arches (lower than in the photos, to fit under the plastic top cover), and on round the front of injector 1 down to the pump's return union; its run down to the pump is an estimate; it rises over the crankcase breather hose and the breather cyclone's arm |
 | injectors-pipes | 2 | High pressure pipe, cylinder 1 | STC1694 |  | 1 |  | modelled, to check | 1 of 1 | pipes 1 and 2 drop side by side in front of the lift pump and run back level to the pump, their bends located from two photos to about 15 mm (section 8 v6); the four lengths agree to 5 % |
 | injectors-pipes | 3 | High pressure pipe, cylinder 2 | STC1695 |  | 1 |  | modelled, to check | 1 of 1 | see cylinder 1 |
 | injectors-pipes | 4 | High pressure pipe, cylinder 3 | STC1696 |  | 1 |  | modelled, to check | 1 of 1 | see cylinder 1 |
@@ -520,8 +513,8 @@ The model has 1068 part files; 1059 of them stand for a catalogue line.
 | turbocharger | 19 | Screw, M8 x 20, socket head | SS108201 |  | 2 |  | modelled | 2 of 2 |  |
 | engine-breather | 6 | Crankcase breather hose | LLH500170 | ERR3084 / ERR7340 | 1 |  | modelled, to check | 1 of 1 | from the pipe on the block's side cover up to a pipe on the rocker cover's wall between cylinders 1 and 2; the ends are from the catalogue and a photo of an engine from above, the route between them is an estimate; it sits only 6 mm onto the block's pipe, which is drawn too short |
 | engine-breather | 7 | Hose clip, 25 mm | CN100258L |  | 2 |  | modelled | 2 of 2 |  |
-| engine-breather | 8 | Oil separator (breather cyclone) | ERR1471 |  | 1 |  | modelled, to check | 2 of 2 | black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed by the photo check of 2026-12-10 (about 10 mm); how it is fixed (spigot and bolt side by side) is reasoned from its one bolt and one O ring, not seen |
-| engine-breather | 9 | Bolt, M6 x 55, flanged | FB106111L |  | 1 |  | modelled, to check | 1 of 1 | through a sleeve on the canister into a boss on the rocker cover: reasoned, not seen |
+| engine-breather | 8 | Oil separator (breather cyclone) | ERR1471 |  | 1 |  | modelled, to check | 2 of 2 | black plastic canister beside the rocker cover on the pump side, 54 across under a 65 cap, its silver barbed outlet just under the cap; placed from three photos (manifolds v13); its spigot goes into the hood on the rocker cover, the bolt beside it (seen in photos of the bare cover) |
+| engine-breather | 9 | Bolt, M6 x 55, flanged | FB106111L |  | 1 |  | modelled, to check | 1 of 1 | through a sleeve on the canister into the tapped hole beside the port in the cover's hood (photos of the bare cover) |
 | engine-breather | 10 | Drain hose from the cyclone | LLH500190 | ERR1351 | 1 |  | modelled, to check | 1 of 1 | down from the canister, back round the lift pump's flange, onto the breather drain pipe on the block; the route is an estimate |
 | engine-breather | 11 | Hose clip, 20 mm | CN100208L |  | 2 |  | modelled | 2 of 2 |  |
 | engine-breather | 12 | Hose, cyclone to air cleaner | LLH500200 | ERR4926 | 1 |  | outside the plan |  | hose from the cyclone to the air cleaner: it leaves the engine |
