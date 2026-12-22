@@ -126,6 +126,7 @@ class ORing:
 _AS568 = {
     #        ID      CS    dynamic static width
     "224": (44.04, 3.53, 3.10,  2.84,  4.80),
+    "232": (69.44, 3.53, 3.10,  2.84,  4.80),     # 2.734 x 0.139 in (size read on two makers' listings, 2026-12-22): 3.000 in bore
 }
 
 

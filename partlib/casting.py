@@ -186,6 +186,87 @@ def box(x0, x1, y0, y1, z0, z1, round=0.0):
     return prism("Z", [(x0, y0, round), (x1, y0, round), (x1, y1, round), (x0, y1, round)], z0, z1, round=round)
 
 
+def turned(p0, p1, profile):
+    """A turned body round the line from p0 toward p1: profile = [(distance along the line from p0, radius) or with a corner
+    radius], a closed outline on one side of the line (end it on radius 0 where the body is solid to its middle)."""
+    p0, p1 = np.array(p0, float), np.array(p1, float)
+    n = (p1 - p0) / np.linalg.norm(p1 - p0)
+    P = outline(profile, step=6.0)
+    t0, t1, r = P[:, 0].min(), P[:, 0].max(), P[:, 1].max()
+    ext = r * np.sqrt(np.maximum(0.0, 1.0 - n * n))
+    a, b = p0 + n * t0, p0 + n * t1
+    low = P[:, 1].min() < 1e-6                                       # the outline touches the axis: mirror it so the axis is not a face
+    P = _open_at_axis(P) if low else P
+
+    def f(x, y, z):
+        dx, dy, dz = x - p0[0], y - p0[1], z - p0[2]
+        s = dx * n[0] + dy * n[1] + dz * n[2]
+        rad = cp.sqrt(cp.maximum(dx * dx + dy * dy + dz * dz - s * s, 0.0))
+        return _poly_field(P, s, rad)
+    return Shape(np.minimum(a, b) - ext, np.maximum(a, b) + ext, f)
+
+
+def _open_at_axis(P):
+    """The outline with its points on the axis pushed below it, so the axis itself does not count as a surface."""
+    Q = P.copy()
+    Q[Q[:, 1] < 1e-6, 1] = -200.0
+    return Q
+
+
+def tube(points, radii):
+    """A bent bar through 3D points (give plenty along a curve); radii: one number, or one per point (it swells and tapers).
+    Round ends. For runners, elbows, scrolls and long curved ribs: no bumps where the pieces meet."""
+    P = np.array(points, float)
+    R = np.full(len(P), float(radii)) if np.isscalar(radii) else np.array(radii, float)
+    lo, hi = (P - R[:, None]).min(0), (P + R[:, None]).max(0)
+
+    def f(x, y, z):
+        d = None
+        for a, b, r0, r1 in zip(P[:-1], P[1:], R[:-1], R[1:]):
+            e = b - a
+            L2 = float(e @ e)
+            if L2 < 1e-9:
+                continue
+            dx, dy, dz = x - a[0], y - a[1], z - a[2]
+            s = cp.clip((dx * e[0] + dy * e[1] + dz * e[2]) / L2, 0.0, 1.0)
+            q = cp.sqrt((dx - s * e[0]) ** 2 + (dy - s * e[1]) ** 2 + (dz - s * e[2]) ** 2) - r0 - (r1 - r0) * s
+            d = q if d is None else cp.minimum(d, q)
+        return d
+    return Shape(lo, hi, f)
+
+
+@wp.kernel
+def _signed(mesh: wp.uint64, p: wp.array(dtype=wp.vec3), reach: float, out: wp.array(dtype=wp.float32)):
+    i = wp.tid()
+    q = wp.mesh_query_point_sign_winding_number(mesh, p[i], reach)
+    if q.result:
+        out[i] = q.sign * wp.length(wp.mesh_eval_position(mesh, q.face, q.u, q.v) - p[i])
+    else:
+        out[i] = reach
+
+
+def part(shape, grow=0.0, tolerance=0.05):
+    """An existing solid (a build123d shape, a list of them, or a MeshSolid) as something to add, carve or blend. The way to turn a
+    part already drawn in CAD into a casting: take it before its machined faces and holes are cut, add ribs, soften, then cut those."""
+    m = to_manifold(shape, tolerance).to_mesh()
+    v, t = np.asarray(m.vert_properties)[:, :3].astype(np.float32), np.asarray(m.tri_verts).astype(np.int32)
+    mesh = wp.Mesh(points=wp.array(v, dtype=wp.vec3, device="cuda:0"), indices=wp.array(t.ravel(), dtype=wp.int32, device="cuda:0"), support_winding_number=True)
+
+    def f(x, y, z):
+        x, y, z = cp.broadcast_arrays(x, y, z)
+        dims, n = x.shape, x.size
+        out = cp.empty(n, cp.float32)
+        for k in range(0, n, 4_000_000):
+            pts = cp.ascontiguousarray(cp.stack([c.ravel()[k:k + 4_000_000] for c in (x, y, z)], 1).astype(cp.float32))
+            cp.cuda.get_current_stream().synchronize()
+            r = wp.zeros(pts.shape[0], dtype=wp.float32, device="cuda:0")
+            wp.launch(_signed, dim=pts.shape[0], inputs=[mesh.id, wp.array(ptr=pts.data.ptr, dtype=wp.vec3, shape=(pts.shape[0],), device="cuda:0"), FAR, r], device="cuda:0")
+            wp.synchronize()
+            out[k:k + 4_000_000] = cp.asarray(r)
+        return out.reshape(dims) - grow
+    return Shape(v.min(0) - grow, v.max(0) + grow, f)
+
+
 def both(a, b, round=0.0):
     """What two shapes share."""
     def f(x, y, z):
@@ -312,6 +393,7 @@ class Casting:
         from skimage.measure import marching_cubes
         a = cp.asnumpy(self.d)
         a[[0, -1]] = a[:, [0, -1]] = a[:, :, [0, -1]] = FAR
+        a[np.abs(a) < 1e-3 * self.h] = 1e-3 * self.h                 # a face lying exactly on the grid would leave the mesh open
         v, f, _, _ = marching_cubes(a, 0.0, spacing=(self.h,) * 3, allow_degenerate=False)
         v = v.astype(np.float64) + self.lo
         if np.einsum("ij,ij->", v[f[:, 0]], np.cross(v[f[:, 1]], v[f[:, 2]])) < 0:

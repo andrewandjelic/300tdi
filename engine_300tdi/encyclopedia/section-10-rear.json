@@ -30,7 +30,7 @@
   "vacuum-pump;4": "A bracket under one of the vacuum pump's bolts that holds the wiring harness."
  },
  "notes": {
-  "flywheel-clutch;1": "Drawn from photos of the bare housing from both sides. The opening, the rim and the bolt positions are measured; wall and rib depths are guesses. The bell is drawn about 6 % wider than the photos say, because the model's ring gear would not fit inside it otherwise.",
+  "flywheel-clutch;1": "Sculpted from photos of bare housings, both sides, and of one on an engine. The opening, the rim and the bolt positions are measured; wall and rib depths are guesses. The bell is drawn about 6 % wider than the photos say, because the model's ring gear would not fit inside it otherwise.",
   "flywheel-clutch;2": "Nine studs evenly spread round the rim. How they are spaced is an estimate.",
   "flywheel-clutch;3": "Which of the starter's three fixings is the stud is a guess.",
   "flywheel-clutch;4": "Where it sits and its thread are estimates.",
@@ -38,9 +38,9 @@
   "flywheel-clutch;7": "Drawn under the two harness brackets. Where they really go is not known.",
   "flywheel-clutch;8": "Drawn under two of the bolts from the front, reaching outward past the edge of the block's flange. Where they really go is not known.",
   "cylinder-block;10": "Which two of the housing's bolts they sit round is a guess.",
-  "starter-motor;1": "Its outside is drawn from photos of the bare motor. Every size inside is a guess. Its place is where a 9-tooth pinion meets the 103-tooth ring gear.",
+  "starter-motor;1": "Its nose casting is sculpted from three photos of the bare motor. Every size inside is a guess. Its place is where a 9-tooth pinion meets the 103-tooth ring gear.",
   "starter-motor;6": "Drawn beside the motor's body, as photos show.",
-  "vacuum-pump;1": "Drawn from photos of the bare pump: a pocketed flange over the block's opening, a round body and a larger head with a screwed cover, and a side chamber with the valve's nozzle. Its insides are guesses. The plunger's foot stops just short of the camshaft's eccentric.",
+  "vacuum-pump;1": "Body and cover are sculpted from photos of the bare pump and one on an engine: a pocketed flange over the block's opening, a round body, a larger head with a ribbed cover, and a side chamber with the valve's nozzle. Its insides are guesses. The plunger's foot stops just short of the camshaft's eccentric.",
   "vacuum-pump;2": "In the flange's holes, whose places were measured on bare blocks and on the bare pump, within about 2 mm of each other. The opening has six holes and the catalogue lists five bolts.",
   "vacuum-pump;4": "Where it goes and its shape are guesses."
  },
