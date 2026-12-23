@@ -52,7 +52,7 @@
   },
   "notes": {
     "manifolds;1": "The box was measured in a video of the owner's engine, and its underside and legs from photos of the bare part: a deep box with ribs underneath and two broad legs. The legs are drawn about 6 mm lower at the box than the photos show, to leave room for the heater pipe.",
-    "manifolds;9": "On the owner's TurboTechnics turbo it starts at a brass T screwed into the compressor outlet (a stock engine has a banjo on the compressor housing), runs back, across behind the cylinder head and forward along the pump side to the compensator's connection, which points toward the engine. Its two ends are placed from photos; its run between them is an estimate.",
+    "manifolds;9": "On the owner's TurboTechnics turbo it starts at a brass T screwed into the compressor outlet (a stock engine has a banjo on the compressor housing), runs back, across behind the cylinder head and forward along the pump side to the compensator's connection. Its two ends are placed from photos; the run behind the engine is an estimate.",
     "manifolds;15": "Drawn as the curved plate that hangs from two bosses under the inlet manifold's outer edge, as photos of the bare manifold show. How far it curves is a guess.",
     "manifolds;17": "Which of the catalogue's LH and RH pipes is the rear one is read off its drawing.",
     "turbocharger;1": "Drawn as its parts: turbine housing with the EGR flange, outlet elbow on three studs, bearing housing, compressor housing, both wheels and the shaft. The owner's turbo is a TurboTechnics replacement, whose castings differ from the stock Garrett's. The castings are sculpted from photos and a walk-round video of that engine, and the turbo's place was measured in the video. Sides the camera never saw, the wheels and the scrolls' insides are estimates.",
@@ -67,8 +67,8 @@
     "turbocharger;6": "Not drawn: where the actuator's rod runs on the owner's turbo is not known.",
     "engine-breather;8": "Its place and size come from photos of whole engines. Its spigot pushes into the hood on the rocker cover, beside the one bolt that holds it: photos of the bare cover show the port and the bolt's hole side by side in one flat face.",
     "engine-breather;9": "It goes through a sleeve on the canister into the tapped hole beside the breather's port in the rocker cover, as photos of the bare cover show.",
-    "engine-breather;6": "Its two ends are known: the pipe on the block's side cover and, from a photo of an engine from above, the rocker cover's wall between cylinders 1 and 2. The route between them is an estimate. It sits only 6 mm onto the block's pipe, which the model draws too short.",
-    "engine-breather;10": "Drawn down from the canister, back round the rear of the lift pump's flange, and onto the breather drain pipe on the block. The route is an estimate.",
+    "engine-breather;6": "It sweeps round from the pipe on the rocker cover to the one on the block's side cover, along a curve fitted to two photos of engines. It sits only 6 mm onto the block's pipe, which the model draws too short.",
+    "engine-breather;10": "It drops from the canister, passes behind the lift pump and ends on the breather drain pipe on the block. Its upper part follows a photo of an engine; the lower part is an estimate.",
     "engine-breather;12": "Not drawn: it leaves the engine for the air intake hose.",
     "engine-breather;13": "Not drawn: they belong to the hose to the air intake.",
     "manifolds;18": "Its place was measured in a walk-round video of the owner's engine: it runs level with the exhaust ports."

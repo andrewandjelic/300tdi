@@ -11,7 +11,7 @@ gentlest curve that joins the two, leaning on whatever is in the way. `settle` f
     print(line.report)
 
 Bent steel pipe is different: straight runs with bends of one radius. Keep FilletPolyline for that.
-Needs an NVIDIA card (warp) for `avoid`, like casting.py.
+Runs on the processor (warp's CPU device), so it leaves the graphics card alone.
 """
 import math
 
@@ -40,7 +40,7 @@ class Obstacles:
         wp.config.quiet = True
         self.wp = wp
         self.v, self.f = np.asarray(v, np.float32), np.asarray(f, np.int32)
-        self.mesh = wp.Mesh(points=wp.array(self.v, dtype=wp.vec3, device="cuda:0"), indices=wp.array(self.f.ravel(), dtype=wp.int32, device="cuda:0"), support_winding_number=True)
+        self.mesh = wp.Mesh(points=wp.array(self.v, dtype=wp.vec3, device="cpu"), indices=wp.array(self.f.ravel(), dtype=wp.int32, device="cpu"), support_winding_number=True)
 
     @classmethod
     def from_files(cls, files, lo=None, hi=None, skip=()):
@@ -63,8 +63,8 @@ class Obstacles:
         """(signed distance, unit vector the point should move along to get further away) for points [n, 3]."""
         wp = self.wp
         p = np.asarray(p, np.float32)
-        d, q = wp.zeros(len(p), dtype=wp.float32, device="cuda:0"), wp.zeros(len(p), dtype=wp.vec3, device="cuda:0")
-        wp.launch(_kernel(wp), dim=len(p), inputs=[self.mesh.id, wp.array(p, dtype=wp.vec3, device="cuda:0"), d, q], device="cuda:0")
+        d, q = wp.zeros(len(p), dtype=wp.float32, device="cpu"), wp.zeros(len(p), dtype=wp.vec3, device="cpu")
+        wp.launch(_kernel(wp), dim=len(p), inputs=[self.mesh.id, wp.array(p, dtype=wp.vec3, device="cpu"), d, q], device="cpu")
         d, q = d.numpy(), q.numpy()
         g = (p - q) * np.sign(d)[:, None]
         return d, g / np.maximum(np.linalg.norm(g, axis=1), 1e-6)[:, None]
@@ -123,6 +123,7 @@ def settle(start, leaves, end, arrives, via=(), seen=(), od=10.0, avoid=None, cl
     L = np.linalg.norm(np.diff(x, axis=0), axis=1).sum()
     free = np.arange(2, n - 2)
     col = {int(i): k for k, i in enumerate(free)}
+    stiff = np.ones(n - 2)
     for it in range(rounds):
         h = L / (n - 1)
         x[0], x[1], x[-1], x[-2] = a, a + t0 * h, b, b - t1 * h
@@ -144,8 +145,10 @@ def settle(start, leaves, end, arrives, via=(), seen=(), od=10.0, avoid=None, cl
         # bending: second differences, heavier where the bend is tighter than allowed
         d2 = x[:-2] - 2 * x[1:-1] + x[2:]
         k = np.linalg.norm(d2, axis=1) / h ** 2
+        stiff = np.clip(stiff * (1.0 + 0.25 * np.clip(k * r_min - 0.9, -0.2, 1.0)), 1.0, 60.0)          # grows where the bend stays too tight, eases off where it is not
+        stiff = np.convolve(np.pad(stiff, 1, mode="edge"), (0.2, 0.6, 0.2), mode="valid")
         for i in range(1, n - 1):
-            w = 30.0 / h ** 1.5 * (1.0 + 6.0 * max(0.0, k[i - 1] * r_min - 0.85))
+            w = 30.0 / h ** 1.5 * stiff[i - 1]
             row({i - 1: I, i: -2 * I, i + 1: I}, np.zeros(3), w)
         # even spacing at the present length
         d1 = np.diff(x, axis=0)
@@ -196,7 +199,8 @@ def settle(start, leaves, end, arrives, via=(), seen=(), od=10.0, avoid=None, cl
             L = 0.5 * L + 0.5 * now * (1.0 - 0.002) if it < rounds * 0.6 else L * (1.0 + slack / (rounds * 0.4))
         if big < 0.01 and it > rounds * 0.7:
             break
-    pts = np.vstack([p0, x, p1])
+    lead = np.linspace(0, 1, 7)[:-1, None]                                       # the cuffs stay dead straight: several points along each
+    pts = np.vstack([p0 + (a - p0) * lead, x, (b + (p1 - b) * (1 - lead))[::-1]])
     keep = np.r_[True, np.linalg.norm(np.diff(pts, axis=0), axis=1) > 0.05]
     pts = pts[keep]
     s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]

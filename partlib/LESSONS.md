@@ -139,3 +139,10 @@ profile was a valid solid but would not fuse into the body (the fuse silently dr
   `turned` makes bosses and noses, `tube` runners, elbows and scrolls that swell and taper. Softening alone is not enough: move the forms to match the photos too.
 - **A cutter that stops at a slanting face leaves a paper-thin skin** (ports, leaning bores). Run it 10 mm or more past. `engine_300tdi/tools/castcheck.py` finds skins and thin walls.
 - **A check that prints nothing has not passed.** An open mesh is skipped by the clash test, and a filter that hides "0 problems" also hides the totals line.
+
+## Hoses and cables (2026-12-22)
+- **A rubber hose drawn as straight runs with rounded corners looks wrong at once.** Settle it with `partlib.hoses`; keep straight runs with one bend radius for steel pipe.
+- **A hose has no corners to match between photos.** Pick points along its middle in two photos and pass them as `seen=`; the curve is fitted to both. For steel pipe, match
+  the bends themselves: two photos gave them to about 5 mm.
+- **When a settled hose wiggles or kinks, an end is wrong:** the fitting points another way on the real part. Try the end directions, not a heavier smoothing.
+- **Hose ends must stay dead straight on their fittings** (`cuffs=`) and the bore needs 0.2 of air over the pipe, or the facets clash.
